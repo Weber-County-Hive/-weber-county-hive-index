@@ -1,522 +1,289 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Legislative Docket — The Weber County Hive</title>
+<title>The Weber County Hive — Master Index</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Source+Serif+4:ital,wght@0,400;1,400&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
   :root{
-    --navy:#14213D;
-    --navy-deep:#0D1728;
-    --manila:#D9C9A3;
-    --manila-dark:#C4B389;
-    --paper:#EDE7D8;
-    --paper-light:#F5F1E6;
-    --ink:#1F1B16;
-    --ink-soft:#4A443A;
-    --red:#A5301E;
-    --green:#3F6B3B;
-    --gold:#A9822F;
-    --rule:#B7AC91;
+    --paper:#f4f0e6;
+    --paper-card:#faf7ef;
+    --paper-card-2:#f0ecdf;
+    --ink:#1c1c1a;
+    --ink-dim:#5b5850;
+    --ink-dimmer:#8c8878;
+    --rust:#c0572e;
+    --amber:#d9a441;
+    --teal:#2e5f5a;
+    --blue:#3a5f7d;
+    --border:#ddd6c4;
+    --hive-dark:#17130c;
+    --hive-dark-2:#2a2013;
+    --gold:#d4af37;
   }
-  *{box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
+  *{box-sizing:border-box;margin:0;padding:0;}
   body{
-    margin:0;
-    background:var(--navy);
-    background-image:
-      radial-gradient(circle at 15% 0%, rgba(255,255,255,0.04), transparent 45%),
-      radial-gradient(circle at 85% 100%, rgba(255,255,255,0.03), transparent 50%);
-    color:var(--paper);
-    font-family:'Source Serif 4', Georgia, serif;
-    -webkit-font-smoothing:antialiased;
-  }
-  a{color:inherit;}
-
-  .masthead{
-    max-width:960px;
-    margin:0 auto;
-    padding:56px 28px 34px;
-    border-bottom:1px solid rgba(217,201,163,0.25);
-  }
-  .eyebrow{
-    font-family:'Special Elite', monospace;
-    font-size:12px;
-    letter-spacing:0.22em;
-    text-transform:uppercase;
-    color:var(--manila);
-    opacity:0.85;
-    margin:0 0 10px;
-  }
-  .masthead h1{
-    font-size:clamp(34px, 5vw, 54px);
-    line-height:1.05;
-    margin:0 0 14px;
-    font-weight:600;
-    letter-spacing:-0.01em;
-    color:var(--paper-light);
-  }
-  .masthead p{
-    max-width:56ch;
-    font-size:17px;
-    line-height:1.6;
-    color:rgba(237,231,216,0.72);
-    margin:0;
-  }
-  .masthead .pub{
-    display:inline-flex;
-    align-items:center;
-    gap:8px;
-    margin-top:22px;
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12px;
-    letter-spacing:0.04em;
-    color:var(--gold);
-  }
-  .pub::before{
-    content:"";
-    width:7px;height:7px;border-radius:50%;
-    background:var(--gold);
-    display:inline-block;
-  }
-
-  .full-tracker-link{
-    display:flex;
-    width:fit-content;
-    align-items:center;
-    gap:8px;
-    margin-top:20px;
-    font-family:'IBM Plex Mono', monospace;
-    font-weight:600;
-    font-size:14px;
-    letter-spacing:0.04em;
-    text-transform:uppercase;
-    color:var(--navy-deep);
-    text-decoration:none;
-    border:none;
-    border-radius:6px;
-    padding:14px 24px;
-    background:var(--gold);
-    box-shadow:0 6px 16px -4px rgba(169,130,47,0.5);
-    transition:background 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
-  }
-  .full-tracker-link:hover{
-    background:#C29A3D;
-    transform:translateY(-1px);
-    box-shadow:0 10px 22px -4px rgba(169,130,47,0.6);
-  }
-
-  .session-link{
-    display:flex;width:fit-content;align-items:center;gap:8px;margin-top:14px;
-    font-family:'IBM Plex Mono', monospace;font-weight:600;font-size:14px;letter-spacing:0.04em;text-transform:uppercase;
-    color:#fff;text-decoration:none;border-radius:6px;padding:14px 24px;background:#1F5FAD;
-    box-shadow:0 6px 16px -4px rgba(31,95,173,0.45);transition:background 0.15s ease, transform 0.15s ease;
-  }
-  .session-link:hover{background:#174A87;transform:translateY(-1px);}
-  .obit-link{
-    display:flex;
-    width:fit-content;
-    align-items:center;
-    gap:8px;
-    margin-top:12px;
-    font-family:'IBM Plex Mono', monospace;
-    font-size:13px;
-    letter-spacing:0.03em;
-    color:var(--manila);
-    text-decoration:none;
-    border-bottom:1px solid rgba(217,201,163,0.4);
-    padding-bottom:2px;
-    transition:color 0.15s ease, border-color 0.15s ease;
-  }
-  .obit-link:hover{
-    color:var(--gold);
-    border-color:var(--gold);
-  }
-
-  .stat-block{
-    max-width:960px;
-    margin:26px auto 0;
-    padding:22px 28px 0;
-    border-top:1px solid rgba(217,201,163,0.2);
-    text-align:left;
-  }
-  .stat-number{
-    font-family:'Special Elite', monospace;
-    font-weight:400;
-    font-size:clamp(40px, 7vw, 64px);
-    line-height:1;
-    color:var(--gold);
-    letter-spacing:-0.01em;
-  }
-  .stat-label{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12px;
-    letter-spacing:0.14em;
-    text-transform:uppercase;
-    color:var(--paper-light);
-    margin-top:8px;
-  }
-  .stat-sub{
-    font-family:'Source Serif 4', Georgia, serif;
-    font-style:italic;
-    font-size:14px;
-    color:rgba(237,231,216,0.55);
-    margin-top:4px;
-  }
-  .stat-updated{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:11px;
-    letter-spacing:0.06em;
-    color:rgba(237,231,216,0.45);
-    margin-top:12px;
-  }
-
-  .search-wrap{
-    margin-top:26px;
-    position:relative;
-    max-width:460px;
-  }
-  .search-wrap input{
-    width:100%;
-    font-family:'IBM Plex Mono', monospace;
-    font-size:14px;
-    padding:12px 40px 12px 16px;
-    border:1.5px solid rgba(217,201,163,0.35);
-    border-radius:4px;
-    background:rgba(255,255,255,0.05);
-    color:var(--paper-light);
-    outline:none;
-  }
-  .search-wrap input::placeholder{
-    color:rgba(237,231,216,0.4);
-  }
-  .search-wrap input:focus{
-    border-color:var(--gold);
-    background:rgba(255,255,255,0.08);
-  }
-  .search-wrap .search-icon,
-  .search-wrap .clear-btn{
-    position:absolute;
-    right:14px;
-    top:50%;
-    transform:translateY(-50%);
-    font-family:'IBM Plex Mono', monospace;
-    font-size:14px;
-  }
-  .search-wrap .search-icon{
-    color:var(--gold);
-    pointer-events:none;
-  }
-  .search-wrap .clear-btn{
-    color:var(--manila);
-    background:none;
-    border:none;
-    cursor:pointer;
-    display:none;
-    opacity:0.7;
-    padding:2px 4px;
-  }
-  .search-wrap .clear-btn:hover{opacity:1;}
-  .search-meta{
-    margin-top:10px;
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12px;
-    color:rgba(237,231,216,0.5);
-    min-height:16px;
-  }
-  .no-results{
-    border:1.5px dashed rgba(217,201,163,0.35);
-    border-radius:2px;
-    padding:34px 32px;
-    color:rgba(237,231,216,0.55);
-    font-family:'IBM Plex Mono', monospace;
-    font-size:13px;
-    text-align:center;
-  }
-  mark.hit{
-    background:var(--gold);
-    color:var(--navy-deep);
-    padding:0 2px;
-    border-radius:2px;
-  }
-
-  .docket{
-    max-width:960px;
-    margin:0 auto;
-    padding:44px 28px 100px;
-  }
-
-  .year-section{
-    margin-bottom:38px;
-  }
-  .year-head{
-    display:flex;
-    justify-content:space-between;
-    align-items:baseline;
-    margin-bottom:22px;
-    border-bottom:2px solid var(--gold);
-    padding-bottom:10px;
-  }
-
-  .pinned-section{
-    margin-bottom:44px;
-  }
-  .pinned-head{
-    display:flex;
-    align-items:baseline;
-    gap:10px;
-    margin-bottom:22px;
-    border-bottom:2px solid var(--red);
-    padding-bottom:10px;
-  }
-  .pinned-head h2{
-    font-family:'Special Elite', monospace;
-    font-size:15px;
-    letter-spacing:0.18em;
-    text-transform:uppercase;
-    color:var(--red);
-    margin:0;
-    font-weight:400;
-  }
-  .pinned-head span{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:11px;
-    color:rgba(237,231,216,0.45);
-  }
-  .year-head h2{
-    font-family:'Special Elite', monospace;
-    font-size:15px;
-    letter-spacing:0.18em;
-    text-transform:uppercase;
-    color:var(--manila);
-    margin:0;
-    font-weight:400;
-  }
-  .year-head span{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12px;
-    color:rgba(237,231,216,0.5);
-  }
-
-  details.year-section{
-    margin-bottom:38px;
-  }
-  details.year-section > summary{
-    list-style:none;
-    cursor:pointer;
-  }
-  details.year-section > summary::-webkit-details-marker{
-    display:none;
-  }
-  details.year-section .year-head{
-    display:flex;
-    justify-content:space-between;
-    align-items:baseline;
-  }
-  details.year-section .year-head::after{
-    content:"▸";
-    font-family:'IBM Plex Mono', monospace;
-    color:var(--gold);
-    margin-left:10px;
-    transition:transform 0.15s ease;
-  }
-  details.year-section[open] .year-head::after{
-    transform:rotate(90deg);
-  }
-
-  .docket-head{
-    display:flex;
-    justify-content:space-between;
-    align-items:baseline;
-    margin-bottom:8px;
-    padding-bottom:10px;
-  }
-  .docket-head h2{
-    font-family:'Special Elite', monospace;
-    font-size:13px;
-    letter-spacing:0.18em;
-    text-transform:uppercase;
-    color:var(--manila);
-    margin:0;
-    font-weight:400;
-    opacity:0.6;
-  }
-
-  .case-row{
-    display:block;
-    text-decoration:none;
     background:var(--paper);
     color:var(--ink);
-    border-radius:2px;
-    margin-bottom:18px;
-    box-shadow:0 14px 30px -14px rgba(0,0,0,0.55);
+    font-family:'Source Serif 4', serif;
+    line-height:1.5;
+  }
+
+  /* ===== HIVE HERO ===== */
+  .hive-hero{
     position:relative;
+    background:linear-gradient(160deg, var(--hive-dark-2) 0%, var(--hive-dark) 70%);
+    padding:90px 24px 110px;
     overflow:hidden;
-    transition:transform 0.18s ease, box-shadow 0.18s ease;
+    text-align:center;
+    border-bottom:4px solid var(--gold);
   }
-  .case-row:hover{
-    transform:translateY(-3px);
-    box-shadow:0 20px 38px -14px rgba(0,0,0,0.65);
-  }
-  .case-row::before{
-    content:attr(data-case);
+  .hive-hero::before{
+    content:"";
     position:absolute;
-    top:0; left:28px;
-    background:var(--manila-dark);
-    color:var(--ink);
-    font-family:'IBM Plex Mono', monospace;
-    font-size:11px;
-    letter-spacing:0.08em;
-    padding:5px 14px 4px;
-    border-radius:0 0 4px 4px;
-    box-shadow:0 3px 6px rgba(0,0,0,0.25);
+    inset:0;
+    opacity:0.16;
+    background-image:
+      linear-gradient(30deg, var(--gold) 12%, transparent 12.5%, transparent 87%, var(--gold) 87.5%, var(--gold)),
+      linear-gradient(150deg, var(--gold) 12%, transparent 12.5%, transparent 87%, var(--gold) 87.5%, var(--gold)),
+      linear-gradient(30deg, var(--gold) 12%, transparent 12.5%, transparent 87%, var(--gold) 87.5%, var(--gold)),
+      linear-gradient(150deg, var(--gold) 12%, transparent 12.5%, transparent 87%, var(--gold) 87.5%, var(--gold)),
+      linear-gradient(60deg, #77571f 25%, transparent 25.5%, transparent 75%, #77571f 75%, #77571f),
+      linear-gradient(60deg, #77571f 25%, transparent 25.5%, transparent 75%, #77571f 75%, #77571f);
+    background-size:44px 76px;
+    background-position:0 0, 0 0, 22px 38px, 22px 38px, 0 0, 22px 38px;
+    mask-image:radial-gradient(ellipse at center, black 0%, transparent 75%);
+    pointer-events:none;
   }
-  .case-body{
-    padding:40px 32px 26px;
-    display:grid;
-    grid-template-columns:1fr auto;
-    gap:24px;
-    align-items:start;
+  .hex-mark{
+    position:relative;
+    width:96px; height:96px;
+    margin:0 auto 22px;
   }
-  .case-main h3{
-    font-size:24px;
-    margin:0 0 6px;
-    font-weight:700;
-    letter-spacing:-0.005em;
-  }
-  .case-main .bill-name{
-    display:block;
+  .hex-mark svg{width:100%; height:100%;}
+  .hive-eyebrow{
     font-family:'IBM Plex Mono', monospace;
     font-size:12px;
-    letter-spacing:0.06em;
-    color:var(--ink-soft);
+    letter-spacing:3px;
+    color:#c9a96a;
     text-transform:uppercase;
-    margin-bottom:8px;
+    margin-bottom:14px;
+    position:relative;
   }
-  .case-main p{
-    margin:0;
-    font-size:15.5px;
-    line-height:1.55;
-    color:var(--ink-soft);
-    max-width:56ch;
+  .hive-title{
+    font-family:'Playfair Display', serif;
+    font-weight:800;
+    font-size:clamp(2.4rem, 5vw, 3.6rem);
+    color:var(--gold);
+    letter-spacing:0.5px;
+    position:relative;
+    margin-bottom:10px;
   }
-  .tags{
-    margin-top:16px;
-    display:flex;
-    gap:8px;
-    flex-wrap:wrap;
+  .hive-title .small{
+    display:block;
+    font-size:0.32em;
+    font-weight:700;
+    color:#e8dbb5;
+    letter-spacing:6px;
+    margin-top:6px;
   }
-  .tag{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:10.5px;
-    letter-spacing:0.05em;
-    text-transform:uppercase;
-    padding:4px 9px;
-    border:1px solid var(--rule);
-    border-radius:2px;
-    color:var(--ink-soft);
+  .hive-sub{
+    position:relative;
+    font-family:'Source Serif 4', serif;
+    font-style:italic;
+    font-size:1.05rem;
+    color:#cbb98c;
+    max-width:560px;
+    margin:0 auto;
   }
 
-  .stamp{
-    font-family:'Special Elite', monospace;
-    text-transform:uppercase;
-    font-size:15px;
-    letter-spacing:0.06em;
+  /* ===== BODY ===== */
+  .wrap{max-width:1180px;margin:0 auto;padding:56px 24px 100px;}
+  .intro{
+    text-align:center;
+    max-width:680px;
+    margin:0 auto 48px;
+  }
+  .intro h2{
+    font-family:'Playfair Display', serif;
+    font-size:1.5rem;
+    color:var(--ink);
+    margin-bottom:10px;
+  }
+  .intro p{
+    color:var(--ink-dim);
+    font-size:1rem;
+  }
+
+  /* ===== HONEYCOMB CARD GRID ===== */
+  .comb{
+    display:grid;
+    grid-template-columns:repeat(auto-fill, minmax(250px, 1fr));
+    gap:16px;
+  }
+
+  /* ===== SEARCH ===== */
+  .search-row{max-width:620px;margin:0 auto 40px;display:flex;gap:10px;align-items:center;}
+  .search-row input{flex:1;font-family:'Inter',sans-serif;font-size:1rem;padding:12px 16px;border:1px solid var(--border);border-radius:6px;background:var(--paper-card);color:var(--ink);}
+  .search-row input:focus{outline:2px solid var(--amber);outline-offset:1px;}
+  .search-count{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--ink-dimmer);white-space:nowrap;}
+  .no-results{text-align:center;color:var(--ink-dim);padding:30px 0;display:none;}
+
+  /* ===== LATEST STRIP ===== */
+  .latest{margin-bottom:52px;}
+  .shelf-head{display:flex;align-items:baseline;gap:14px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:18px;}
+  .shelf-head h2{font-family:'Playfair Display',serif;font-size:1.35rem;color:var(--ink);}
+  .shelf-head .shelf-note{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--ink-dimmer);letter-spacing:.5px;}
+  .latest-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(185px,1fr));gap:12px;}
+  .latest-card{display:flex;flex-direction:column;gap:6px;background:var(--hive-dark);color:#efe6cc;border-radius:6px;padding:16px 16px 14px;text-decoration:none;border-top:3px solid var(--gold);transition:transform .15s ease;}
+  .latest-card:hover{transform:translateY(-3px);}
+  .latest-all{margin-top:16px;}
+  .latest-all summary{cursor:pointer;font-family:'Inter',sans-serif;font-weight:600;font-size:1.05rem;color:var(--hive-dark);padding:12px 16px;border:2px solid var(--gold);border-radius:6px;background:#fff8e6;}
+  .latest-all[open] summary{margin-bottom:14px;}
+  .latest-card .lc-meta{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1px;text-transform:uppercase;color:#c9a96a;}
+  .latest-card .lc-title{font-family:'Playfair Display',serif;font-size:1rem;font-weight:700;line-height:1.3;color:#fff;flex-grow:1;}
+  .latest-card .lc-go{font-family:'Inter',sans-serif;font-size:.78rem;font-weight:600;color:var(--gold);}
+
+  /* ===== SHELVES ===== */
+  .shelf{margin-bottom:46px;}
+
+  .card{
+    background:var(--paper-card);
+    border:1px solid var(--border);
     border-radius:6px;
-    padding:8px 14px;
-    transform:rotate(-7deg);
-    white-space:nowrap;
-    mix-blend-mode:multiply;
-    filter:url(#roughen);
-  }
-  .stamp.law{color:var(--green); border:3px solid var(--green);}
-  .stamp.vetoed{color:var(--red); border:3px solid var(--red);}
-  .stamp.failed{color:var(--red); border:3px solid var(--red);}
-  .stamp.pending{color:var(--gold); border:3px solid var(--gold);}
-
-  .stamp-col{
-    justify-self:end;
+    padding:18px 18px 16px;
+    text-decoration:none;
+    color:inherit;
+    position:relative;
+    transition:transform 0.15s ease, box-shadow 0.15s ease;
     display:flex;
     flex-direction:column;
-    align-items:flex-end;
-    gap:10px;
+    gap:6px;
   }
-  .grade-chip{
-    font-family:'Special Elite', monospace;
-    font-size:20px;
-    line-height:1;
-    border-radius:6px;
-    padding:5px 12px;
-    white-space:nowrap;
+  .card:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 28px rgba(28,24,20,0.12);
   }
-  .grade-chip.a,.grade-chip.b{color:var(--green); border:2px solid var(--green);}
-  .grade-chip.c{color:var(--gold); border:2px solid var(--gold);}
-  .grade-chip.d,.grade-chip.f{color:var(--red); border:2px solid var(--red);}
-
-  .case-foot{
-    border-top:1px dashed var(--rule);
-    padding:12px 32px 16px;
-    display:flex;
-    justify-content:space-between;
-    align-items:baseline;
-    flex-wrap:wrap;
-    gap:6px 16px;
+  .card-top{display:flex;align-items:center;gap:10px;}
+  .card-badge{
+    width:30px; height:30px;
+    flex-shrink:0;
+  }
+  .card-badge svg{width:100%; height:100%;}
+  .card-eyebrow{
     font-family:'IBM Plex Mono', monospace;
-    font-size:11.5px;
-    color:var(--ink-soft);
+    font-size:10px;
+    letter-spacing:1.5px;
+    text-transform:uppercase;
+    color:var(--ink-dimmer);
   }
-  .case-foot .foot-left{
-    display:flex;
-    flex-direction:column;
-    gap:3px;
+  .card h3{
+    font-family:'Playfair Display', serif;
+    font-size:1.1rem;
+    font-weight:700;
+    color:var(--ink);
+    line-height:1.25;
   }
-  .case-foot .updated{
-    font-size:10.5px;
-    letter-spacing:0.03em;
-    color:rgba(74,68,58,0.65);
+  .card p{
+    color:var(--ink-dim);
+    font-size:0.88rem;
+    line-height:1.5;
+    max-height:4.5em;
+    display:-webkit-box;
+    -webkit-line-clamp:3;
+    -webkit-box-orient:vertical;
+    overflow:hidden;
   }
-  .case-foot .open{
-    color:var(--red);
+  .card .card-link{
+    align-self:flex-start;
+    margin-top:auto;
+    padding-top:10px;
+    font-family:'Inter', sans-serif;
+    font-size:0.82rem;
     font-weight:600;
-    white-space:nowrap;
-  }
-
-  .ghost-row{
-    border:1.5px dashed rgba(217,201,163,0.35);
-    border-radius:2px;
-    padding:26px 32px;
-    color:rgba(237,231,216,0.45);
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12.5px;
-    letter-spacing:0.03em;
-    display:flex;
+    color:var(--rust);
+    text-decoration:none;
+    border-bottom:1px solid transparent;
+    display:inline-flex;
     align-items:center;
-    justify-content:space-between;
+    gap:6px;
+  }
+  .card:hover .card-link{border-bottom-color:var(--rust);}
+  @media (max-width:560px){
+    .hive-hero{padding:60px 20px 70px;}
+    .wrap{padding:36px 16px 70px;}
+    .search-row{flex-direction:column;align-items:stretch;}
+    .search-count{text-align:right;}
+  }
+  .bee-icon{
+    width:14px; height:14px;
+    display:inline-block;
+    flex-shrink:0;
+    opacity:0.85;
   }
 
   footer{
-    max-width:960px;
-    margin:0 auto;
-    padding:0 28px 60px;
-    font-family:'IBM Plex Mono', monospace;
-    font-size:11.5px;
-    color:rgba(237,231,216,0.4);
-    border-top:1px solid rgba(217,201,163,0.15);
-    padding-top:22px;
+    text-align:center;
+    padding:50px 24px 60px;
+    color:var(--ink-dimmer);
+    font-family:'Inter', sans-serif;
+    font-size:0.82rem;
   }
-
-  @media (max-width:600px){
-    .case-body{grid-template-columns:1fr;}
-    .stamp-col{justify-self:start; align-items:flex-start;}
-    .case-foot{flex-direction:column; align-items:flex-start;}
+  .footer-hive{
+    width:34px; height:34px;
+    margin:0 auto 16px;
+    opacity:0.55;
+  }
+  footer a{
+    color:var(--rust);
+    text-decoration:none;
+    font-weight:600;
+  }
+  footer a:hover{text-decoration:underline;}
+  footer .footer-sub{
+    margin-top:6px;
+    font-size:0.78rem;
   }
 </style>
-<link rel="icon" type="image/png" href="hive-bee.png">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&display=swap" rel="stylesheet">
 <style>
+.tm-list{max-height:620px;overflow-y:auto;}
+.tm-log{font-size:.95rem;margin-left:8px;color:#5b5850;}
+.tm-send{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-top:14px;background:#17130c;color:#efe6cc;border-radius:6px;padding:14px 16px;font-size:1.05rem;}
+.tm-send b{color:#fff;}
+.tm-send-btns{display:flex;gap:10px;flex-wrap:wrap;}
+.tm-btn-gold{background:#d4af37;color:#17130c;font-family:'Inter',sans-serif;font-weight:700;padding:12px 18px;border-radius:6px;text-decoration:none;}
+.tm-btn-line{border:2px solid #d4af37;color:#d4af37;font-family:'Inter',sans-serif;font-weight:700;padding:10px 16px;border-radius:6px;text-decoration:none;}
+.tm-wrap{max-width:900px;margin:0 auto 40px;background:var(--paper-card,#faf7ef);border:1px solid var(--border,#ddd6c4);border-top:3px solid var(--gold,#d4af37);border-radius:8px;padding:22px 22px 16px;}
+.tm-wrap h2{font-family:'Playfair Display',serif;font-size:1.7rem;color:#17130c;margin-bottom:4px;}
+.tm-wrap .tm-dek{font-size:1.1rem;color:#5b5850;margin-bottom:14px;}
+.tm-stats{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:16px;}
+.tm-stats div{flex:1 1 180px;background:#17130c;color:#efe6cc;border-radius:6px;padding:12px 14px;}
+.tm-stats b{display:block;font-family:'Inter',sans-serif;font-size:2.2rem;color:#d4af37;line-height:1.1;}
+.tm-stats span{font-size:1.02rem;}
+.tm-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:20px;align-items:start;}
+@media(max-width:720px){.tm-grid{grid-template-columns:1fr;}}
+.tm-map svg{width:100%;height:auto;display:block;}
+.tm-map path:focus{outline:none;stroke:#17130c;stroke-width:3;}
+.tm-key{font-family:'Inter',sans-serif;font-size:.95rem;color:#5b5850;margin-top:8px;}
+.tm-key span{display:inline-block;width:16px;height:16px;border-radius:3px;vertical-align:-3px;margin:0 4px 0 10px;}
+.tm-help{font-size:1.08rem;margin-bottom:10px;}
+.tm-btns{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;}
+.tm-btns button{font-family:'Inter',sans-serif;font-size:1rem;padding:9px 14px;border-radius:6px;border:2px solid #17130c;background:#fff;color:#17130c;cursor:pointer;}
+.tm-btns button.on{background:#17130c;color:#fff;}
+.tm-btns button b{color:#c99a1e;margin-left:4px;}
+.tm-out{font-family:'Inter',sans-serif;font-size:.95rem;color:#5b5850;align-self:center;}
+.tm-list h4{font-family:'Playfair Display',serif;font-size:1.3rem;margin:4px 0 8px;}
+.tm-card{background:#fff;border:1px solid #ddd6c4;border-left:5px solid #d4af37;border-radius:6px;padding:12px 14px;margin-bottom:10px;}
+.tm-meta{font-family:'IBM Plex Mono',monospace;font-size:.8rem;color:#5b5850;margin-bottom:4px;}
+.tm-claim{font-size:1.12rem;line-height:1.4;margin-bottom:8px;}
+.tm-res{font-family:'Inter',sans-serif;font-size:1rem;}
+.tm-res a{color:#3a5f7d;font-weight:600;}
+.tm-badge{display:inline-block;color:#fff;font-size:.85rem;font-weight:700;padding:3px 9px;border-radius:4px;margin-right:6px;}
+.tm-note{font-size:.98rem;color:#5b5850;margin-top:12px;}
+/* Utah Hive Politics branding bars (top and bottom) */
 .hb-bar{background:#0d0b0a;border-bottom:1px solid #3a2f1c;padding:10px 20px;}
 .hb-bar a{display:flex;align-items:center;gap:12px;max-width:1100px;margin:0 auto;text-decoration:none;}
 .hb-bar img{width:52px;height:52px;border-radius:4px;display:block;flex:none;}
@@ -527,269 +294,351 @@
 .hb-foot .hb-name{font-size:14px;}
 .hb-foot .hb-tag{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#8a7650;margin-top:8px;display:block;}
 @media(max-width:600px){.hb-bar{padding:8px 16px}.hb-bar img{width:38px;height:38px}.hb-name{font-size:13px}.hb-sub{font-size:11.5px}}
+
+.hb-line-top{display:block;font-family:Georgia,serif;color:#e8d9b5;font-size:13px;margin-top:4px}
+.hb-line{max-width:720px;margin:14px auto 0;color:#e8d9b5;font-size:15.5px;line-height:1.5}
+.hb-tips{margin:16px 0 4px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.hb-btn{display:inline-block;border:2px solid #d4af37;background:#d4af37;color:#0d0b0a;font:700 15px Georgia,serif;padding:10px 18px;border-radius:6px;text-decoration:none}
+.hb-btn2{background:transparent;color:#d4af37}
+.hb-small{font-size:12.5px;color:#8a7650;margin:6px 0 0}
+@media(max-width:600px){.hb-line-top{font-size:11.5px}}
+
+.hl-slim{background:#17130c;color:#c9a96a;padding:9px 20px;font:600 13px 'IBM Plex Mono',monospace;letter-spacing:.06em;text-transform:uppercase;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 14px;border-bottom:1px solid #3a2f1c}
+.hl-slim a{color:#efe6cc;text-decoration:none}
+.hl-dates{position:relative;font-family:'IBM Plex Mono',monospace;font-size:13px;color:#c9a96a;margin-top:14px;letter-spacing:.04em}
+.hl-ww{max-width:900px;margin:26px auto 6px;padding:0 20px}
+.hl-where{border:3px solid #17130c;border-radius:10px;overflow:hidden;background:#fff}
+.hl-where-h{background:#17130c;color:#efe6cc;padding:12px 18px}
+.hl-lbl{font:600 12.5px 'IBM Plex Mono',monospace;letter-spacing:.14em;color:#d4af37}
+.hl-where-h .pl{font-family:'Playfair Display',serif;font-size:1.35rem;color:#fff;margin-top:2px}
+.hl-who{margin:14px 16px 16px;border:2px solid #9c7620;border-radius:8px}
+.hl-who-h{background:#f3e7c4;color:#6d520f;padding:6px 12px;font:600 12.5px 'IBM Plex Mono',monospace;letter-spacing:.14em;border-bottom:2px solid #9c7620}
+.hl-who ul{margin:0;padding:10px 16px 12px 34px;font-size:1.02rem;line-height:1.5}
+.hl-who li{margin:4px 0}
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="hive-bee.png">
 </head>
 <body>
-<div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="uhp-badge.png" alt="Utah Hive Politics logo"><span><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span></span></a></div>
+<div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="uhp-badge.png" alt="Utah Hive Politics logo"><span><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-line-top">The people's publication. We investigate what's best for the public as a whole, not any party or special interest.</span></span></a></div>
+<div class="hl-slim"><span>Hive library · HL 000.00 · Master index</span><span><a href="tips.html">Tips we checked</a> · <a href="tips.html#send">Send a tip</a> · <a href="ethics.html">Code of ethics</a></span></div>
 
-<svg width="0" height="0" style="position:absolute">
-  <filter id="roughen">
-    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" result="noise"/>
-    <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.4"/>
-  </filter>
-</svg>
-
-<header class="masthead">
-  <p class="eyebrow">The Weber County Hive</p>
-  <h1>The Legislative Docket</h1>
-  <p>Every bill filed here gets the same treatment a case file gets: what it actually did, who paid for it, who voted which way, and what it still doesn't tell you. No spin either direction — just the record.</p>
-  <div class="pub" id="pub-line">Utah Legislature</div>
-  <a class="full-tracker-link" href="water-land-property-rights-local-power-bills.html">See the full 101-bill research tracker →</a>
-  <a class="session-link" href="weber-hive-2027-bill-files.html">2027 session: bill files to watch →</a>
-  <a class="obit-link" href="weber-hive-good-bills-died.html">The Ones That Didn't Make It — good bills that died →</a>
-
-  <div class="search-wrap">
-    <input type="text" id="search-input" placeholder="Search bill number, title, sponsor, tag…" autocomplete="off">
-    <span class="search-icon" id="search-icon">⌕</span>
-    <button class="clear-btn" id="clear-btn" aria-label="Clear search">✕</button>
+  <div class="hive-hero">
+    <div class="hex-mark">
+      <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="hexFill" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#e8c766"/>
+            <stop offset="55%" stop-color="#d4af37"/>
+            <stop offset="100%" stop-color="#9c7620"/>
+          </linearGradient>
+          <filter id="hexShadow" x="-40%" y="-40%" width="180%" height="180%">
+            <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000" flood-opacity="0.45"/>
+          </filter>
+        </defs>
+        <polygon points="50,3 93,26 93,74 50,97 7,74 7,26"
+          fill="url(#hexFill)" stroke="#1a1508" stroke-width="2" filter="url(#hexShadow)"/>
+        <polygon points="50,14 84,32.5 84,67.5 50,86 16,67.5 16,32.5"
+          fill="none" stroke="#1a1508" stroke-width="1" stroke-opacity="0.35"/>
+        <!-- bee -->
+        <g id="logoBee" transform="translate(50,55)">
+          <!-- wings -->
+          <ellipse cx="-13" cy="-14" rx="11" ry="16" fill="rgba(250,247,239,0.65)" stroke="#1a1508" stroke-width="1.2" transform="rotate(-18 -13 -14)"/>
+          <ellipse cx="13" cy="-14" rx="11" ry="16" fill="rgba(250,247,239,0.65)" stroke="#1a1508" stroke-width="1.2" transform="rotate(18 13 -14)"/>
+          <!-- body -->
+          <defs>
+            <clipPath id="beeBody"><ellipse cx="0" cy="4" rx="14" ry="17"/></clipPath>
+          </defs>
+          <ellipse cx="0" cy="4" rx="14" ry="17" fill="#f2c94c" stroke="#1a1508" stroke-width="2"/>
+          <g clip-path="url(#beeBody)">
+            <rect x="-16" y="-6" width="32" height="4.2" fill="#1a1508"/>
+            <rect x="-16" y="3" width="32" height="4.2" fill="#1a1508"/>
+            <rect x="-16" y="12" width="32" height="4.2" fill="#1a1508"/>
+          </g>
+          <ellipse cx="0" cy="4" rx="14" ry="17" fill="none" stroke="#1a1508" stroke-width="2"/>
+          <!-- head -->
+          <circle cx="0" cy="-16" r="7.5" fill="#1a1508"/>
+          <!-- antennae -->
+          <path d="M-4,-22 C-7,-28 -9,-30 -8,-33" stroke="#1a1508" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+          <path d="M4,-22 C7,-28 9,-30 8,-33" stroke="#1a1508" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+          <circle cx="-8" cy="-33" r="1.8" fill="#1a1508"/>
+          <circle cx="8" cy="-33" r="1.8" fill="#1a1508"/>
+        </g>
+      </svg>
+    </div>
+    <div class="hive-eyebrow">Weber County Hive · Master Index</div>
+    <h1 class="hive-title">THE HIVE
+      <span class="small">EVERY THREAD, ONE HOME</span>
+    </h1>
+    <p class="hive-sub">Every investigation, docket, and interactive built by The Weber County Hive — one place to find any of it.</p>
+    <p class="hive-sub" style="font-weight:700;margin-top:6px">The people's publication. We investigate what's best for the public as a whole, not any party or special interest.</p>
+    <div class="hl-dates">Posted Aug. 25, 2026 · Updated Nov. 24, 2026 · Call number HL 000.00</div>
   </div>
-  <div class="search-meta" id="search-meta"></div>
+<div class="hl-ww"><div class="hl-where"><div class="hl-where-h"><div class="hl-lbl">WHERE</div><div class="pl">Utah — statewide, with Weber County at home</div></div><div class="hl-who"><div class="hl-who-h">WHO</div><ul><li><b>The Weber County Hive</b> — Weber County government, elections, money and development</li><li><b>Utah Hive Politics</b> — the statewide work: the Legislature, state boards and other counties</li><li><b>Every Hive project</b> — shelved below by subject; each card opens that project's own index</li><li><b>Readers</b> — <a href="tips.html">tips and comments we checked</a>; tipster names are never published</li><li><b>Our standards</b> — <a href="ethics.html">our code of ethics</a>: public records first, public corrections, and no money for coverage</li></ul></div></div></div>
 
-  <div class="stat-block">
-    <div class="stat-number" id="bill-counter" data-target="0">0</div>
-    <div class="stat-label">Bills Tracked &mdash; And Counting</div>
-    <div class="stat-sub">Every one gets the same treatment: what it did, who voted, what it still doesn't tell you</div>
-    <div class="stat-updated" id="stat-updated-line"></div>
+  <div class="wrap">
+    <div class="search-row">
+      <input type="search" id="hive-search" placeholder="Search projects, case files or a call number — try Meta, PID, Schultz, UP 200.02" aria-label="Search projects and case files">
+      <span class="search-count" id="search-count"></span>
+    </div>
+    <p style="text-align:center;margin:-22px auto 30px;font-family:'Inter',sans-serif;font-size:1rem"><a id="google-all" href="https://www.google.com/search?q=site%3Aweber-county-hive.github.io+OR+site%3Awebercountyhive-coder.github.io" target="_blank" rel="noopener" style="color:#8a6d1f;font-weight:600">Search every Hive page on Google &rarr;</a> <span style="color:#6b6455;font-size:.9rem">(Google can take a few weeks to add new pages)</span></p>
+    <p id="hl-callhit" style="display:none;max-width:620px;margin:-28px auto 32px;font-family:'Inter',sans-serif;font-size:1rem;background:#faf7ef;border:1px solid #ddd6c4;border-left:5px solid #d4af37;border-radius:6px;padding:10px 14px"></p>
+
+    <section id="start-here" style="max-width:900px;margin:0 auto 40px;background:#fff;border:2px solid #1a1508;border-top:6px solid #d4af37;border-radius:10px;padding:22px 24px">
+<div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:2px;color:#8a6d1f;text-transform:uppercase">New here? Start here</div>
+<h2 style="font-family:'Playfair Display',serif;font-size:1.7rem;margin:4px 0 6px">What do you want to know?</h2>
+<p style="font-size:1.05rem;margin:0 0 16px">Pick a door. Each one takes you to the right shelf, so you don't need to know any project names.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px">
+<a href="#shelf-people" style="display:block;text-decoration:none;color:#1a1508;background:#faf7ef;border:1px solid #ddd6c4;border-left:6px solid #3a4a2a;border-radius:8px;padding:14px 16px"><b style="font-size:1.15rem">Look up a person</b><br><span style="font-size:.95rem">Lawmakers, county officials, and the families and firms connected to them</span></a>
+<a href="#shelf-money" style="display:block;text-decoration:none;color:#1a1508;background:#faf7ef;border:1px solid #ddd6c4;border-left:6px solid #5c2e5c;border-radius:8px;padding:14px 16px"><b style="font-size:1.15rem">Follow the money</b><br><span style="font-size:.95rem">Who paid which candidate or PAC, and where the money went</span></a>
+<a href="#shelf-land" style="display:block;text-decoration:none;color:#1a1508;background:#faf7ef;border:1px solid #ddd6c4;border-left:6px solid #1f4d6b;border-radius:8px;padding:14px 16px"><b style="font-size:1.15rem">What's being built near me</b><br><span style="font-size:.95rem">Developments, PIDs, water and land deals</span></a>
+<a href="#shelf-legislature" style="display:block;text-decoration:none;color:#1a1508;background:#faf7ef;border:1px solid #ddd6c4;border-left:6px solid #1f4d2f;border-radius:8px;padding:14px 16px"><b style="font-size:1.15rem">What the Legislature did</b><br><span style="font-size:.95rem">Bills, votes, committees and taxes</span></a>
+<a href="#shelf-history" style="display:block;text-decoration:none;color:#1a1508;background:#faf7ef;border:1px solid #ddd6c4;border-left:6px solid #115e59;border-radius:8px;padding:14px 16px"><b style="font-size:1.15rem">How we got here</b><br><span style="font-size:.95rem">The history behind today's decisions, and how we traced each case</span></a>
+</div></section>
+
+<section class="latest" id="latest">
+      <div class="shelf-head"><h2>Latest case files</h2><span class="shelf-note">NEWEST FIRST</span></div>
+      <div class="latest-grid" id="latest-grid"></div>
+      <details class="latest-all" id="latest-all"><summary>See all case files, newest first (<span id="latest-more-n"></span> more)</summary>
+        <div class="latest-grid" id="latest-grid-more"></div>
+      </details>
+    </section>
+
+    <div class="intro">
+      <h2>Browse by project</h2>
+      <p>Each card opens that project's own index, where the full list of published pieces lives.</p>
+    </div>
+
+    <div id="shelves"></div>
+    <p class="no-results" id="no-results">Nothing matches that search. Try a shorter word.</p>
+
+<div style="margin-top:48px"></div>
+<section style="margin:0 auto 40px;max-width:900px;background:var(--hive-dark);border-top:3px solid var(--gold);border-radius:8px;padding:22px 24px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;">
+      <div style="color:#efe6cc;max-width:560px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:2px;color:#c9a96a;text-transform:uppercase;">Reader tips</div>
+        <div style="font-family:'Playfair Display',serif;font-size:1.3rem;color:#fff;margin:4px 0;">Tips and comments we checked</div>
+        <div style="font-size:.95rem;color:#d9ccaa;">What readers sent, what we checked, and what held up. Tipster names are never published.</div>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="tips.html" style="background:var(--gold);color:var(--hive-dark);font-family:'Inter',sans-serif;font-weight:700;padding:12px 18px;border-radius:6px;text-decoration:none;">See the log →</a>
+        <a href="tips.html#send" style="border:2px solid var(--gold);color:var(--gold);font-family:'Inter',sans-serif;font-weight:700;padding:10px 16px;border-radius:6px;text-decoration:none;">Send a tip</a>
+      </div>
+    </section>
+        <section class="tm-wrap" id="tips-map">
+      <h2>Where the tips point</h2>
+      <p class="tm-dek">Readers send tips, and people post claims in public. Here is where each one was about, what we checked, and what came of it.</p>
+      <div id="tips-map-root"><noscript>See the full list on the <a href="tips.html">tips log</a>.</noscript></div>
+    </section>
   </div>
-</header>
 
-<main class="docket">
-  <div class="docket-head">
-    <h2 id="case-count">— filed</h2>
-  </div>
+<div class="hl-shelfwrap"><div class="in"><div id="hive-shelf"></div></div></div>
+<div class="hb-foot"><img src="hive-bee.png" alt=""><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-tag">Independent · Accountability · Journalism</span><p class="hb-line">The Weber County Hive and Utah Hive Politics: the people's publication. We investigate what's best for the public as a whole, not for any party or special interest group. We report public records. You decide.</p><p class="hb-tips"><a class="hb-btn" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">Send a tip</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html">Tips we checked</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">See a mistake? Tell us</a></p><p class="hb-small" style="max-width:720px;margin-left:auto;margin-right:auto">Public records, primary sources, no speculation.</p><p class="hb-small">We never name tipsters. When we correct a page, the fix and its date are shown on the page.</p><p class="hb-small"><a href="index.html" style="color:#d4af37">Hive library</a> · <a href="ethics.html" style="color:#d4af37">Code of ethics</a> · <a href="https://webercountyhive.substack.com/" style="color:#d4af37">Read on Substack</a></p></div>
 
-  <div id="pinned-group"></div>
-
-  <div id="year-groups"></div>
-
-  <div class="no-results" id="no-results" style="display:none;">No cases match that search.</div>
-
-  <div class="ghost-row" id="ghost-row">
-    <span>Next case pending review</span>
-    <span>—</span>
-  </div>
-</main>
-
-<footer>
-  Sourced from official Utah Legislature bill text, floor votes, and fiscal notes. Compiled by The Weber County Hive.
-</footer>
-<div class="hb-foot"><img src="hive-bee.png" alt=""><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-tag">Independent · Accountability · Journalism</span></div>
-
-
-<script src="weber-hive-bills-data.js?v=19"></script>
+<script src="weber-hive-master-data.js?v=16"></script>
 <script>
-  const STAMP_TEXT = {
-    law: "Became Law",
-    vetoed: "Vetoed",
-    failed: "Failed",
-    pending: "Pending"
-  };
-  const COLLAPSE_THRESHOLD = 5;
+const SHELVES = [
+  { key:"money",       title:"Money & Elections",          note:"CAMPAIGNS, PACS, DONORS, BALLOT FIGHTS" },
+  { key:"people",      title:"People & Pedigrees",         note:"WHO HOLDS POWER, AND HOW THEY'RE CONNECTED" },
+  { key:"legislature", title:"The Legislature",            note:"BILLS, COMMITTEES, VOTES, TAXES" },
+  { key:"land",        title:"Land, Water & Energy",       note:"DEVELOPMENT, THE LAKE, DATA CENTERS" },
+  { key:"oversight",   title:"Oversight & Power",          note:"WHO DECIDES, WHO CHECKS THEM, AND WHAT THEY WATCH" },
+  { key:"history",     title:"How We Got Here",            note:"THE HISTORY, THE TRAIL, AND THE BASICS" },
+  { key:"hive",        title:"From the Hive",              note:"NEWSLETTER, ESSAYS, PICTURES, CALENDAR" }
+];
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function bee(color, id){
+  return `<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <polygon points="50,4 92,27 92,73 50,96 8,73 8,27" fill="${color}" stroke="#1a1508" stroke-width="2.5"/>
+    <g transform="translate(50,56)">
+      <ellipse cx="-12" cy="-13" rx="9.5" ry="13.5" fill="rgba(255,255,255,0.55)" stroke="#1a1508" stroke-width="1" transform="rotate(-18 -12 -13)"/>
+      <ellipse cx="12" cy="-13" rx="9.5" ry="13.5" fill="rgba(255,255,255,0.55)" stroke="#1a1508" stroke-width="1" transform="rotate(18 12 -13)"/>
+      <defs><clipPath id="beeBody${id}"><ellipse cx="0" cy="4" rx="12.5" ry="15"/></clipPath></defs>
+      <ellipse cx="0" cy="4" rx="12.5" ry="15" fill="#f2c94c" stroke="#1a1508" stroke-width="1.6"/>
+      <g clip-path="url(#beeBody${id})">
+        <rect x="-14" y="-5" width="28" height="3.7" fill="#1a1508"/>
+        <rect x="-14" y="2.6" width="28" height="3.7" fill="#1a1508"/>
+        <rect x="-14" y="10.2" width="28" height="3.7" fill="#1a1508"/>
+      </g>
+      <ellipse cx="0" cy="4" rx="12.5" ry="15" fill="none" stroke="#1a1508" stroke-width="1.6"/>
+      <circle cx="0" cy="-14" r="6.6" fill="#1a1508"/>
+    </g>
+  </svg>`;
+}
 
-  const groupsEl = document.getElementById('year-groups');
-  const pinnedEl = document.getElementById('pinned-group');
-  const noResultsEl = document.getElementById('no-results');
-  const ghostRowEl = document.getElementById('ghost-row');
-  const searchMetaEl = document.getElementById('search-meta');
-  const searchInput = document.getElementById('search-input');
-  const clearBtn = document.getElementById('clear-btn');
-  const searchIcon = document.getElementById('search-icon');
+// Latest strip
+const latestGrid = document.getElementById('latest-grid');
+const latestMore = document.getElementById('latest-grid-more');
+const LATEST_SHOW = 6;
+const latestCards = (typeof LATEST !== 'undefined' ? LATEST : []).map((e, i) => {
+  const a = document.createElement('a');
+  a.className = 'latest-card';
+  a.href = e.url;
+  a.innerHTML = `<div class="lc-meta">${esc(e.project)} · ${esc(e.date)}</div>
+    <div class="lc-title">${esc(e.title)}</div>
+    <div class="lc-go">Read the case file →</div>`;
+  a.dataset.hay = [e.title, e.project, ...(e.tags||[])].join(' ').toLowerCase();
+  (i < LATEST_SHOW ? latestGrid : latestMore).appendChild(a);
+  return a;
+});
+document.getElementById('latest-more-n').textContent = Math.max(0, latestCards.length - LATEST_SHOW);
+if (latestCards.length <= LATEST_SHOW) document.getElementById('latest-all').style.display = 'none';
+if (!latestCards.length) document.getElementById('latest').style.display = 'none';
 
-  const allYears = [...new Set(BILLS.map(b => b.year || 'Undated'))]
-    .filter(y => y !== 'Undated')
-    .sort((a, b) => Number(b) - Number(a));
-  if (allYears.length) {
-    document.getElementById('pub-line').textContent = allYears[0] + ' General Session · Utah Legislature';
-  }
-
-  (function(){
-    const el = document.getElementById('bill-counter');
-    const target = BILLS.length;
-    el.setAttribute('data-target', target);
-    const duration = 1400;
-    let start = null;
-    function step(ts){
-      if(!start) start = ts;
-      const progress = Math.min((ts - start) / duration, 1);
-      const eased = 1 - Math.pow(1 - progress, 3);
-      el.textContent = Math.floor(eased * target);
-      if(progress < 1){
-        requestAnimationFrame(step);
-      } else {
-        el.textContent = target;
-      }
+// Shelves
+const shelvesEl = document.getElementById('shelves');
+const repoCards = [];
+const shelfEls = [];
+const COMBINE = [
+  { title:"Utah Legislators", group:"people", color:"#2c3e5c", members:["Utah House","Utah Senators"], desc:"One profile per lawmaker: committee seats, voting record, donors and disclosed conflicts. House and Senate together." },
+  { title:"The 2026 Election", group:"money", color:"#1f5a8a", members:["Candidates 2026","Voter Quick Scan 2026"], desc:"Every 2026 race we covered: candidate case files, campaign money and the ballot flip cards." },
+  { title:"PAC Money", group:"money", color:"#5c2e5c", members:["PAC Money-Flow Ledger","PAC"], desc:"Who runs Utah's PACs, who funds them, and where the money goes, with the money-flow chart and numbered case files." },
+  { title:"Great Salt Lake", group:"land", color:"#1f6b7a", members:["Great Salt Lake","GSL-Votes"], desc:"The fight over the lake's future, and how each lawmaker voted on lake and water bills." },
+  { title:"Utah Counties", group:"oversight", color:"#4a3f2a", members:["County Watch","County Officials"], desc:"County-by-county coverage across Utah: the deals and decisions, and the officials who made them." },
+  { title:"The Sunday Buzz", group:"hive", color:"#b8860b", members:["The Sunday Buzz","Utah Hive News Spotlights"], desc:"The weekly recap of every story and case file, plus short spotlights on local news from towns across Utah." },
+  { title:"Bills", group:"legislature", color:"#1f4d2f", members:["Bill-Tracker","Bait and Switch"], desc:"" },
+  { title:"Hive Pictures", group:"hive", color:"#7a4a8a", members:["Graphics Library","Drawn From the Record"], desc:"" },
+  { title:"Challenging Government", group:"oversight", color:"#6b2f2f", members:["Referendums","Government in Court"], desc:"" },
+  { title:"Who's Behind It", group:"people", color:"#3d5a40", members:["Follow the Deed","Both Sides of the Table"], desc:"" },
+  { title:"Accountability Checks", group:"oversight", color:"#2f4a6b", members:["Transparency","Audits"], desc:"" },
+  { title:"Utah Maps", group:"land", color:"#2f6b3a", members:["Utah Maps","Developments"], desc:"Interactive maps of public money and land decisions, including the Weber County developments map. Every pin links to the record." }
+];
+const SHORT = {"Political Pedigrees": "Family trees of Utah power: office, lobbying and staff jobs passed between relatives.", "Utah Legislators": "One profile per lawmaker: committees, votes, donors and conflicts, House and Senate.", "Who's Behind It": "Tracing the LLCs, agents and firms behind Utah land and projects.", "The 2026 Election": "Every 2026 race we covered: candidate money and the ballot flip cards.", "PAC Money": "Who runs Utah's PACs, who funds them, and where the money goes.", "Bills": "Bills followed through the Legislature, including bills that changed along the way.", "Committees": "Who sits on which legislative committee, and what that overlap means.", "Taxation": "Utah tax bills and policy: what's changing and who it affects.", "PIDS-Utah": "What public infrastructure districts really cost homeowners.", "UIPA": "The Utah Inland Port Authority: its projects, the wetlands, and how it works.", "Data-Centers": "Utah's data center boom: the bills, the hearings and the big campuses.", "Great Salt Lake": "The fight over the lake, and how each lawmaker voted on water.", "Public Lands": "How public land, minerals and water rights change hands in Utah.", "Utah Maps": "Maps of public money and land decisions. Every pin links to the record.", "Nuclear Energy": "The laws, permits, boards and sites behind Utah's nuclear buildout.", "Accountability Checks": "Audits, and side-by-side checks of whether officials are held to the same standard.", "Unelected Power": "Appointed officials and how they got there, plus the party's postage program.", "Utah Counties": "County-by-county deals and decisions, and the officials who made them.", "Ogden City": "Ogden City government from the record: land sales, RDA areas, water rates.", "Challenging Government": "Referendums and court cases challenging Utah government decisions.", "Surveillance": "Flock cameras, plate readers and tracking tech: what's deployed and how it's used.", "Education": "School tech contracts, AI vendors and student data privacy, district by district.", "Then and Now": "The history behind today's decisions on water, land, towns and taxes.", "How We Found It": "The trail behind each case: where we looked and what each record showed.", "Politics for Beginners": "Plain-language explainers of political terms and how things work.", "The Sunday Buzz": "The weekly recap of every story, plus local news spotlights.", "Letters & Essays to the Collective": "Signed letters and essays, with every fact checked against the record.", "Hive Pictures": "Every Hive share card, chart and political cartoon in one place.", "Community Calendar": "Election dates, deadlines, public hearings and community events."};
+const inCombo = {}; COMBINE.forEach(c => c.members.forEach(m => inCombo[m] = c));
+SHELVES.forEach(sh => {
+  let items = REPOS.filter(r => !inCombo[r.title] && (r.group || 'oversight') === sh.key);
+  COMBINE.filter(c => c.group === sh.key).forEach(c => items.push({ combo:c, title:c.title }));
+  const FIRST = ['Political Pedigrees','Utah Legislators',"Who's Behind It",'Bills','Accountability Checks','Unelected Power','Then and Now','How We Found It','Politics for Beginners','The 2026 Election','PAC Money'];
+  items.sort((a,b)=>{const x=FIRST.indexOf(a.title),y=FIRST.indexOf(b.title);return (x<0?99:x)-(y<0?99:y);});
+  if (!items.length) return;
+  const sec = document.createElement('section');
+  sec.className = 'shelf'; sec.id = 'shelf-' + sh.key;
+  sec.innerHTML = `<div class="shelf-head"><h2>${sh.title}</h2><span class="shelf-note">${sh.note}</span></div><div class="comb"></div>`;
+  const grid = sec.querySelector('.comb');
+  items.forEach(r => {
+    const i = repoCards.length;
+    let card;
+    if (r.combo) {
+      const c = r.combo, mem = c.members.map(t => REPOS.find(x => x.title === t)).filter(Boolean);
+      card = document.createElement('div');
+      card.className = 'card';
+      card.innerHTML = `
+        <div class="card-top"><div class="card-badge">${bee(c.color, i)}</div><h3>${esc(c.title)}</h3></div>
+        <p>${esc(SHORT[c.title]||c.desc)}</p>
+        <div style="display:flex;flex-direction:column;gap:6px;margin-top:6px">${mem.map(m => `<a class="card-link" href="${m.url}" style="text-decoration:none">Open ${esc(m.title)} →</a>`).join('')}</div>`;
+      card.dataset.hay = [c.title, c.desc, ...mem.map(m => m.title + ' ' + m.desc)].join(' ').toLowerCase();
+    } else {
+      card = document.createElement('a');
+      card.className = 'card';
+      card.href = r.url;
+      card.innerHTML = `
+      <div class="card-top"><div class="card-badge">${bee(r.color, i)}</div><h3>${esc(r.title)}</h3></div>
+      <p>${esc(SHORT[r.title]||r.desc)}</p>
+      <span class="card-link">Open project →</span>`;
+      card.dataset.hay = [r.title, r.desc].join(' ').toLowerCase();
     }
-    requestAnimationFrame(step);
-
-    const dated = BILLS.map(b => b.lastUpdated).filter(Boolean);
-    const updatedLine = document.getElementById('stat-updated-line');
-    if (dated.length) {
-      const mostRecent = dated.sort((a, b) => new Date(b) - new Date(a))[0];
-      updatedLine.textContent = 'Last updated: ' + mostRecent;
-    }
-  })();
-
-  function escapeHtml(s){
-    return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-  }
-
-  function highlight(text, query){
-    const escaped = escapeHtml(text);
-    if (!query) return escaped;
-    const escapedQuery = query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    return escaped.replace(new RegExp('(' + escapedQuery + ')', 'ig'), '<mark class="hit">$1</mark>');
-  }
-
-  function matches(bill, query){
-    if (!query) return true;
-    const haystack = [bill.bill, bill.title, bill.summary, bill.voteLine, bill.lastUpdated, ...(bill.tags || [])]
-      .filter(Boolean)
-      .join(' ')
-      .toLowerCase();
-    return haystack.includes(query.toLowerCase());
-  }
-
-  function buildCaseRow(b, query){
-    const a = document.createElement('a');
-    a.className = 'case-row';
-    a.href = b.link;
-    a.setAttribute('data-case', b.caseNumber);
-
-    const tagsHtml = (b.tags || [])
-      .map(t => `<span class="tag">${highlight(t, query)}</span>`)
-      .join('');
-    const stampClass = b.status || 'pending';
-    const stampText = STAMP_TEXT[stampClass] || 'Pending';
-    const updatedHtml = b.lastUpdated
-      ? `<span class="updated">Updated ${highlight(b.lastUpdated, query)}</span>`
-      : '';
-    const gradeHtml = b.grade
-      ? `<span class="grade-chip ${b.grade.toLowerCase()}">${highlight(b.grade, query)}</span>`
-      : '';
-
-    a.innerHTML = `
-      <div class="case-body">
-        <div class="case-main">
-          <span class="bill-name">${highlight(b.bill, query)}</span>
-          <h3>${highlight(b.title, query)}</h3>
-          <p>${highlight(b.summary, query)}</p>
-          <div class="tags">${tagsHtml}</div>
-        </div>
-        <div class="stamp-col">
-          <div class="stamp ${stampClass}">${stampText}</div>
-          ${gradeHtml}
-        </div>
-      </div>
-      <div class="case-foot">
-        <div class="foot-left">
-          <span>${highlight(b.voteLine || '', query)}</span>
-          ${updatedHtml}
-        </div>
-        <span class="open">Open case file →</span>
-      </div>
-    `;
-    return a;
-  }
-
-  function render(){
-    const query = searchInput.value.trim();
-    clearBtn.style.display = query ? 'block' : 'none';
-    searchIcon.style.display = query ? 'none' : 'block';
-
-    const filtered = BILLS.filter(b => matches(b, query));
-
-    document.getElementById('case-count').textContent =
-      query
-        ? filtered.length + ' of ' + BILLS.length + ' cases'
-        : BILLS.length + (BILLS.length === 1 ? ' case filed' : ' cases filed');
-
-    searchMetaEl.textContent = query
-      ? `Searching "${query}"`
-      : '';
-
-    groupsEl.innerHTML = '';
-    pinnedEl.innerHTML = '';
-    ghostRowEl.style.display = query ? 'none' : 'flex';
-
-    if (query && filtered.length === 0) {
-      noResultsEl.style.display = 'block';
-      return;
-    }
-    noResultsEl.style.display = 'none';
-
-    const pinned = filtered.filter(b => b.pinned);
-    const rest = filtered.filter(b => !b.pinned);
-
-    if (pinned.length) {
-      const section = document.createElement('section');
-      section.className = 'pinned-section';
-      const head = document.createElement('div');
-      head.className = 'pinned-head';
-      head.innerHTML = `<h2>Featured Case</h2><span>Pinned to the top</span>`;
-      section.appendChild(head);
-
-      const list = document.createElement('div');
-      list.className = 'case-list';
-      pinned.forEach(b => list.appendChild(buildCaseRow(b, query)));
-      section.appendChild(list);
-      pinnedEl.appendChild(section);
-    }
-
-    const byYear = {};
-    rest.forEach(b => {
-      const y = b.year || 'Undated';
-      if (!byYear[y]) byYear[y] = [];
-      byYear[y].push(b);
-    });
-
-    const years = Object.keys(byYear).sort((a, b) => {
-      if (a === 'Undated') return 1;
-      if (b === 'Undated') return -1;
-      return Number(b) - Number(a);
-    });
-
-    years.forEach((year, idx) => {
-      const count = byYear[year].length;
-      const shouldCollapse = !query && count > COLLAPSE_THRESHOLD;
-
-      const section = document.createElement(shouldCollapse ? 'details' : 'section');
-      section.className = 'year-section';
-      if (shouldCollapse && idx === 0) section.open = true;
-
-      const head = document.createElement(shouldCollapse ? 'summary' : 'div');
-      head.className = 'year-head';
-      head.innerHTML = `<h2>${year} Session</h2><span>${count} ${count === 1 ? 'case' : 'cases'}</span>`;
-      section.appendChild(head);
-
-      const list = document.createElement('div');
-      list.className = 'case-list';
-
-      byYear[year].forEach(b => list.appendChild(buildCaseRow(b, query)));
-
-      section.appendChild(list);
-      groupsEl.appendChild(section);
-    });
-  }
-
-  searchInput.addEventListener('input', render);
-  clearBtn.addEventListener('click', () => {
-    searchInput.value = '';
-    searchInput.focus();
-    render();
+    grid.appendChild(card);
+    repoCards.push(card);
   });
+  shelvesEl.appendChild(sec);
+  shelfEls.push(sec);
+});
 
-  render();
+// Search
+const input = document.getElementById('hive-search');
+const countEl = document.getElementById('search-count');
+function runSearch(){
+  const q = input.value.trim().toLowerCase();
+  let shown = 0;
+  [...latestCards, ...repoCards].forEach(c => {
+    const hit = !q || c.dataset.hay.includes(q);
+    c.style.display = hit ? '' : 'none';
+    if (hit) shown++;
+  });
+  shelfEls.forEach(s => {
+    s.style.display = [...s.querySelectorAll('.card')].some(c => c.style.display !== 'none') ? '' : 'none';
+  });
+  const latestVisible = latestCards.some(c => c.style.display !== 'none');
+  document.getElementById('latest').style.display = latestVisible ? '' : 'none';
+  if (q && latestCards.slice(LATEST_SHOW).some(c => c.style.display !== 'none')) document.getElementById('latest-all').open = true;
+  document.getElementById('no-results').style.display = shown ? 'none' : 'block';
+  countEl.textContent = q ? shown + ' match' + (shown === 1 ? '' : 'es') : (REPOS.length + ' projects');
+}
+function callHit(){
+  const el=document.getElementById('hl-callhit'); if(!el||!window.hiveCallLookup) return;
+  const h=window.hiveCallLookup(input.value); el.style.display=h?'block':'none'; if(h) el.innerHTML=h.html;
+}
+input.addEventListener('input', runSearch);
+input.addEventListener('input', function(){var g=document.getElementById('google-all');if(g){var q=input.value.trim();g.href='https://www.google.com/search?q='+encodeURIComponent((q?q+' ':'')+'(site:weber-county-hive.github.io OR site:webercountyhive-coder.github.io)');}});
+input.addEventListener('input', callHit);
+const fromUrl = new URLSearchParams(location.search).get('q'); if(fromUrl){ input.value = fromUrl; }
+runSearch();
+window.addEventListener('load', callHit);
 </script>
+<script>
+// Click counting for GoatCounter: each click on a project or case file is counted
+// as "index-open-" plus the project folder and page name.
+(function(){
+  function gc(path,title){ try{ if(window.goatcounter&&window.goatcounter.count) window.goatcounter.count({path:path,title:title||path,event:true}); }catch(e){} }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href]'); if(!a) return;
+    var h=a.getAttribute('href')||''; if(h.charAt(0)==='#') return;
+    try{
+      var u=new URL(h,location.href), parts=u.pathname.split('/').filter(Boolean);
+      var name=u.hostname.indexOf('github.io')>-1 ? parts.join('-').replace(/\.html$/,'') : 'out-'+u.hostname.replace(/^www\./,'');
+      gc('index-open-'+(name||'home'), (a.textContent||'').trim().slice(0,90));
+    }catch(err){}
+  });
+})();
+</script>
+
+<script>
+/* Flying bee: on page load the logo's bee flies around the top of the page for about 12 seconds,
+   then lands back on the logo. Tap the flying bee to send it home early.
+   Skipped for visitors who have "reduce motion" turned on. Plays once per visit. */
+(function(){
+  var logoBee=document.getElementById('logoBee'); var mark=document.querySelector('.hex-mark svg'); var hero=document.querySelector('.hive-hero');
+  if(!logoBee||!mark||!hero) return;
+  if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  try{ if(sessionStorage.getItem('hiveBeeFlown')) return; sessionStorage.setItem('hiveBeeFlown','1'); }catch(e){}
+  var FLY_MS=12000, LAND_MS=1600;
+  var flyer=document.createElementNS('http://www.w3.org/2000/svg','svg');
+  flyer.setAttribute('viewBox','-30 -40 60 64'); flyer.setAttribute('aria-hidden','true');
+  flyer.style.cssText='position:absolute;left:0;top:0;width:46px;height:49px;z-index:20;pointer-events:auto;cursor:pointer;will-change:transform;filter:drop-shadow(0 3px 3px rgba(0,0,0,.35))';
+  var bee=logoBee.cloneNode(true); bee.removeAttribute('id'); bee.setAttribute('transform','');
+  var cp=bee.querySelector('clipPath'); if(cp){cp.id='beeBodyFly'; bee.querySelector('g[clip-path]').setAttribute('clip-path','url(#beeBodyFly)');}
+  var wings=[].slice.call(bee.querySelectorAll('ellipse')).slice(0,2);
+  flyer.appendChild(bee);
+  if(getComputedStyle(hero).position==='static') hero.style.position='relative';
+  hero.appendChild(flyer);
+  logoBee.style.transition='opacity .35s'; logoBee.style.opacity='0';
+  function home(){ var hr=hero.getBoundingClientRect(), mr=mark.getBoundingClientRect(); var sc=mr.width/100;
+    return {x:mr.left-hr.left+50*sc-23, y:mr.top-hr.top+55*sc-30, s:sc*46/46*1.0}; }
+  var t0=null, done=false, early=false, landStart=null, from=null;
+  function wander(t){ var hr=hero.getBoundingClientRect(); var w=hr.width-46, h=Math.max(120,hr.height-60);
+    var a=t/1000; return {x:w*(0.5+0.42*Math.sin(a*0.9)*Math.cos(a*0.37)), y:h*(0.45+0.35*Math.sin(a*1.3+1)*Math.cos(a*0.5)) + 6*Math.sin(a*9)}; }
+  function flap(t){ var k=Math.sin(t/32); wings[0]&&wings[0].setAttribute('transform','rotate('+(-18-28*k)+' -13 -14)'); wings[1]&&wings[1].setAttribute('transform','rotate('+(18+28*k)+' 13 -14)'); }
+  var last=null;
+  function frame(ts){ if(t0===null) t0=ts; var t=ts-t0; var p;
+    if(!early && t<FLY_MS){ p=wander(t); }
+    else { if(landStart===null){ landStart=ts; from=last||wander(t); }
+      var u=Math.min(1,(ts-landStart)/LAND_MS); var e=1-Math.pow(1-u,3); var hm=home();
+      p={x:from.x+(hm.x-from.x)*e, y:from.y+(hm.y-from.y)*e - 40*Math.sin(Math.PI*u)};
+      if(u>=1){ finish(); return; } }
+    var ang = last ? Math.max(-25,Math.min(25,(p.x-last.x)*2)) : 0; last=p;
+    flyer.style.transform='translate('+p.x.toFixed(1)+'px,'+p.y.toFixed(1)+'px) rotate('+ang.toFixed(1)+'deg)';
+    flap(ts); requestAnimationFrame(frame); }
+  function finish(){ if(done) return; done=true; flyer.remove(); logoBee.style.opacity='1'; }
+  flyer.addEventListener('click',function(){ early=true; });
+  requestAnimationFrame(frame);
+  setTimeout(finish, FLY_MS+LAND_MS+3000); /* safety: bee always ends up on the logo */
+})();
+</script>
+
+<script src="tips-data.js"></script>
+<script src="tips-map.js"></script>
+<script>try{renderHiveTipsMap(document.getElementById("tips-map-root"));}catch(e){}</script>
+<script src="hive-shelves.js?v=1"></script>
+<script src="hive-shelf.js?v=2"></script>
 
 <script data-goatcounter="https://weberhive.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
