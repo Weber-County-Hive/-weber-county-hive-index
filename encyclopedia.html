@@ -36,6 +36,15 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
 .badge{display:inline-block;font:600 12px Inter,sans-serif;letter-spacing:.5px;text-transform:uppercase;padding:2px 8px;border-radius:4px;margin-right:6px;vertical-align:2px}
 .b-person{background:#e3edf6;color:#1f4766}.b-org{background:#efe3c4;color:#5c4510}
 .tag-chk{display:inline-block;font:600 13px Inter,sans-serif;background:var(--checkbg);color:var(--check);border:1px solid #e3cf8f;border-radius:4px;padding:1px 7px;margin-left:6px}
+.cmp-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.cmp-row input{flex:1 1 200px;font:18px Inter,sans-serif;padding:12px;border:2px solid var(--border);border-radius:10px}
+.cmp-row button,.gbtn{font:700 17px Inter,sans-serif;padding:12px 18px;border-radius:10px;border:0;background:var(--dark);color:var(--gold);cursor:pointer}
+.chart{background:#fff;border:1px solid var(--border);border-radius:10px;padding:10px;margin-top:12px;overflow-x:auto}
+.chart svg{max-width:100%;height:auto}
+.gctl{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0}
+.gctl input[type=range]{flex:1 1 200px;accent-color:#2f5f8a}
+.gyear{font:700 22px 'Playfair Display',serif;min-width:70px}
+.note{font:15px Inter,sans-serif;color:var(--dim);margin-top:6px}
 /* card */
 #veil{position:fixed;inset:0;background:rgba(23,19,12,.55);z-index:20;display:none}
 #card{position:fixed;z-index:21;top:0;right:0;bottom:0;width:min(760px,100%);background:var(--paper);overflow-y:auto;display:none;box-shadow:-6px 0 24px rgba(0,0,0,.25)}
@@ -87,6 +96,17 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
   </ul>
 </div>
 
+<div class="how" id="compare" style="border-left-color:#2f5f8a">
+  <strong>Where do they overlap?</strong> Pick two or three names. The chart shows only the people, PACs, boards and companies they share, in gold.
+  <div class="cmp-row">
+    <input list="enc-names" id="c1" placeholder="First name" aria-label="First name to compare">
+    <input list="enc-names" id="c2" placeholder="Second name" aria-label="Second name to compare">
+    <input list="enc-names" id="c3" placeholder="Third name (optional)" aria-label="Third name to compare">
+    <button id="cgo">Show overlap</button>
+  </div>
+  <datalist id="enc-names"></datalist>
+  <div id="cout"></div>
+</div>
 <div class="controls">
   <input id="q" type="search" placeholder="Search a name, company, PAC or board" aria-label="Search the encyclopedia">
   <div class="filters" id="filters">
@@ -113,7 +133,7 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
   <p><a href="index.html">Master Index (Hive library)</a> · <a href="https://webercountyhive-coder.github.io/-Political-Pedigrees/">Political Pedigrees</a> · <a href="tips.html">Tips we checked</a> · <a href="https://webercountyhive.substack.com/">Read on Substack</a></p>
 </div>
 
-<script src="encyclopedia-data.js?v=3"></script>
+<script src="encyclopedia-data.js?v=4"></script>
 <script>
 (function(){
   var byId={}; ENTRIES.forEach(function(e){byId[e.id]=e;});
@@ -146,6 +166,7 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
     var h='<div class="chead"><div class="cbar"><button id="cback">← Back</button><button id="cclose">Close ✕</button></div>'+
       '<div class="callno">'+esc(e.call)+' · '+(e.type==='org'?'ORGANIZATION':'PERSON')+'</div><h2 id="cname">'+esc(e.name)+'</h2>'+(e.aka?'<div class="aka">Also: '+esc(e.aka)+'</div>':'')+'</div><div class="cbody">';
     h+='<h3>Who '+(e.type==='org'?'it is':'they are')+'</h3><ul class="who">'+e.who.map(function(w){return '<li>'+esc(w)+'</li>'}).join('')+'</ul>';
+    if(yearsOf(e).length){h+='<h3>How it grew, year by year</h3><div class="gctl"><button class="gbtn" id="gprev">◀</button><span class="gyear" id="gyear"></span><button class="gbtn" id="gnext">Next year ▶</button><input type="range" id="grange" aria-label="Show through year"></div><div class="chart" id="gchart"></div><p class="note">Each box is a tie from the record, placed in the year it first shows up. Tap a name to open that card. Ties with no date are listed below the chart only.</p>';}
     h+='<h3>Connected to ('+e.links.length+')</h3><ul class="conn">';
     e.links.forEach(function(l){
       var t=l.to&&byId[l.to];
@@ -161,6 +182,7 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
     document.getElementById('veil').classList.add('open'); document.body.style.overflow='hidden';
     document.getElementById('cclose').onclick=function(){ history.pushState(null,'',location.pathname+location.search); close(); };
     document.getElementById('cback').onclick=function(){ history.back(); };
+    setupGrowth(e);
     var sa=document.getElementById('showall'); if(sa) sa.onclick=function(){ c.querySelectorAll('.pages .more').forEach(function(a){a.hidden=false}); sa.remove(); };
     c.querySelector('#cname').focus&&c.querySelector('#cname').setAttribute('tabindex','-1');
   }
@@ -174,6 +196,70 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
   window.addEventListener('hashchange',fromHash);
   q.addEventListener('input',render);
   document.getElementById('filters').addEventListener('click',function(ev){var b=ev.target.closest('button');if(!b)return;filter=b.getAttribute('data-f');this.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});render();});
+
+  /* ===== charts (mermaid) ===== */
+  var mm=null;
+  function loadMermaid(){ if(mm) return mm; mm=import('https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs').then(function(m){ m.default.initialize({startOnLoad:false,securityLevel:'loose',theme:'base',flowchart:{useMaxWidth:true,htmlLabels:true,nodeSpacing:30,rankSpacing:40},themeVariables:{fontSize:'20px',fontFamily:'Inter, sans-serif',primaryColor:'#faf7ef',primaryBorderColor:'#2f5f8a',lineColor:'#5b5850',primaryTextColor:'#1c1c1a'}}); return m.default; }); return mm; }
+  function yr(l){ var m=String(l.date||'').match(/(19|20)\d\d/); if(!m) m=String(l.rel||'').match(/\b(19[89]\d|20[0-2]\d)\b/); return m?+m[0]:null; }
+  function yearsOf(e){ var y={}; e.links.forEach(function(l){var v=yr(l); if(v) y[v]=1;}); return Object.keys(y).map(Number).sort(); }
+  function lab(s,n){ s=String(s||''); if(s.length>n) s=s.slice(0,n-1)+'…'; return s.replace(/"/g,'#quot;').replace(/[<>]/g,''); }
+  window.encOpen=function(id){ location.hash=id; };
+  var gid=0;
+  function draw(el,code){ loadMermaid().then(function(m){ gid++; return m.render('g'+gid,code).then(function(r){ el.innerHTML=r.svg; if(r.bindFunctions) r.bindFunctions(el); }); }).catch(function(){ el.innerHTML='<p class="note">The chart could not load. The list below has every tie.</p>'; }); }
+  function setupGrowth(e){
+    var el=document.getElementById('gchart'); if(!el) return;
+    var ys=yearsOf(e), i=ys.length-1, rng=document.getElementById('grange');
+    rng.min=0; rng.max=ys.length-1; rng.value=i;
+    function render(){
+      document.getElementById('gyear').textContent='Through '+ys[i];
+      var code='flowchart TB\n  ME["'+lab(e.name,40)+'"]\n  style ME fill:#17130c,color:#d4af37,stroke:#d4af37,stroke-width:3px\n';
+      var prev='ME';
+      ys.slice(0,i+1).forEach(function(y){
+        var items=e.links.filter(function(l){return yr(l)===y;});
+        code+='  Y'+y+'(["'+y+'"])\n  style Y'+y+' fill:#2f5f8a,color:#fff,stroke:#2f5f8a\n  '+prev+' --> Y'+y+'\n'; prev='Y'+y;
+        items.forEach(function(l,k){
+          var t=l.to&&byId[l.to], nid='N'+y+'_'+k;
+          code+='  '+nid+'["<b>'+lab(t?t.name:(l.name||''),32)+'</b><br/>'+lab(l.rel,60)+'"]\n';
+          code+='  '+prev+(k===0?' --- ':' ~~~ ')+nid+'\n'; prev=nid;
+          if(t) code+='  click '+nid+' call encOpen("'+t.id+'")\n';
+          if(l.check) code+='  style '+nid+' fill:#fbf1d2,stroke:#8a6d1d,stroke-dasharray:5 4\n';
+          else if(y===ys[i]) code+='  style '+nid+' fill:#e3edf6,stroke:#2f5f8a,stroke-width:2px\n';
+        });
+      });
+      draw(el,code);
+    }
+    document.getElementById('gprev').onclick=function(){ if(i>0){i--; rng.value=i; render();} };
+    document.getElementById('gnext').onclick=function(){ if(i<ys.length-1){i++; rng.value=i; render();} };
+    rng.oninput=function(){ i=+rng.value; render(); };
+    i=0; rng.value=0; render();
+  }
+  /* overlap */
+  var dl=document.getElementById('enc-names'); dl.innerHTML=ENTRIES.map(function(e){return '<option value="'+esc(e.name)+'">';}).join('');
+  function findByName(v){ v=(v||'').trim().toLowerCase(); if(!v) return null; return ENTRIES.find(function(e){return e.name.toLowerCase()===v;})||ENTRIES.find(function(e){return e.name.toLowerCase().indexOf(v)>=0;}); }
+  document.getElementById('cgo').onclick=function(){
+    var sel=['c1','c2','c3'].map(function(k){return findByName(document.getElementById(k).value);}).filter(Boolean);
+    var out=document.getElementById('cout');
+    if(sel.length<2){ out.innerHTML='<p class="note">Pick at least two names from the list.</p>'; return; }
+    function targets(e){ var s={}; e.links.forEach(function(l){ if(l.to) s[l.to]=(s[l.to]||[]).concat(l); }); ENTRIES.forEach(function(o){ if(s[o.id]) return; o.links.forEach(function(l){ if(l.to===e.id){ s[o.id]=(s[o.id]||[]).concat({rel:l.rel+' (from '+o.name+'\u2019s card)',date:l.date,check:l.check}); } }); }); return s; }
+    var T=sel.map(targets), ids=sel.map(function(e){return e.id;});
+    var shared={}; Object.keys(T[0]).forEach(function(k){}); 
+    var all={}; T.forEach(function(t){Object.keys(t).forEach(function(k){all[k]=(all[k]||0)+1;});});
+    var code='flowchart LR\n', listHtml='';
+    sel.forEach(function(e,n){ code+='  S'+n+'["'+lab(e.name,36)+'"]\n  style S'+n+' fill:#17130c,color:#d4af37,stroke:#d4af37,stroke-width:3px\n  click S'+n+' call encOpen("'+e.id+'")\n'; });
+    sel.forEach(function(a,n){ sel.forEach(function(b,m){ if(m>n && T[n][b.id]) code+='  S'+n+' ---|"direct tie"| S'+m+'\n'; }); });
+    var keys=Object.keys(all).filter(function(k){return all[k]>=2 && ids.indexOf(k)<0 && byId[k];});
+    keys.forEach(function(k,j){
+      code+='  O'+j+'["<b>'+lab(byId[k].name,48)+'</b>"]\n  style O'+j+' fill:#f6e7b0,stroke:#b8901f,stroke-width:2px\n  click O'+j+' call encOpen("'+k+'")\n';
+      sel.forEach(function(e,n){ if(T[n][k]) code+='  S'+n+' --- O'+j+'\n'; });
+      listHtml+='<li><button class="to" data-id="'+k+'">'+esc(byId[k].name)+'</button><span class="rel">'+sel.map(function(e,n){return T[n][k]?'<b>'+esc(e.name)+':</b> '+T[n][k].map(function(l){return esc(l.rel)+(l.date?' ('+esc(l.date)+')':'');}).join('; '):'';}).filter(Boolean).join('<br>')+'</span></li>';
+    });
+    var direct=sel.some(function(a,n){return sel.some(function(b,m){return m>n&&T[n][b.id];});});
+    if(!keys.length && !direct){ out.innerHTML='<p class="note">No shared ties in the Encyclopedia yet for these names.</p>'; return; }
+    out.innerHTML='<div class="chart" id="cchart"></div><p class="note">Gold = shared. '+keys.length+' shared ties. Tap a name to open its card.</p><ul class="conn" style="margin-top:10px">'+listHtml+'</ul>';
+    draw(document.getElementById('cchart'),code);
+    out.querySelectorAll('.to[data-id]').forEach(function(b){b.onclick=function(){location.hash=b.getAttribute('data-id');};});
+  };
+
   render(); fromHash();
 })();
 </script>
