@@ -21,7 +21,7 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
 .how{background:var(--card);border:1px solid var(--border);border-left:5px solid var(--gold);border-radius:8px;padding:16px 18px;margin-bottom:22px}
 .how ul{margin:8px 0 0 22px}
 .controls{position:sticky;top:0;z-index:5;background:var(--paper);padding:10px 0 12px;border-bottom:1px solid var(--border);margin-bottom:16px}
-#q{width:100%;font:19px Inter,sans-serif;padding:14px 16px;border:2px solid var(--border);border-radius:10px;background:#fff}
+#q,#mq{width:100%;font:19px Inter,sans-serif;padding:14px 16px;border:2px solid var(--border);border-radius:10px;background:#fff}
 #q:focus{outline:none;border-color:var(--gold)}
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 .filters button{font:600 16px Inter,sans-serif;padding:10px 16px;border-radius:999px;border:2px solid var(--dark);background:#fff;color:var(--dark);cursor:pointer}
@@ -45,6 +45,8 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
 .gctl input[type=range]{flex:1 1 200px;accent-color:#2f5f8a}
 .gyear{font:700 22px 'Playfair Display',serif;min-width:70px}
 .note{font:15px Inter,sans-serif;color:var(--dim);margin-top:6px}
+.lobby{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.lobby details summary{font:600 16px Inter,sans-serif;cursor:pointer;color:var(--blue);margin-top:6px}
 /* card */
 #veil{position:fixed;inset:0;background:rgba(23,19,12,.55);z-index:20;display:none}
 #card{position:fixed;z-index:21;top:0;right:0;bottom:0;width:min(760px,100%);background:var(--paper);overflow-y:auto;display:none;box-shadow:-6px 0 24px rgba(0,0,0,.25)}
@@ -76,6 +78,24 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
 .hb-foot p{max-width:720px;margin:10px auto 0;font-size:16px}
 .hb-foot a{color:#d4af37}
 @media(max-width:600px){body{font-size:18px}.grid{grid-template-columns:1fr}}
+
+.tabs{display:flex;gap:8px;margin:18px 0 6px;flex-wrap:wrap}
+.tabs button{flex:1;min-width:150px;padding:12px 14px;font-size:17px;font-weight:700;border:2px solid var(--dark);background:var(--card);color:var(--ink);border-radius:10px;cursor:pointer}
+.tabs button.on{background:var(--dark);color:#fff}
+.msort{margin:8px 0;font-size:15px}.msort button{margin:2px 4px;padding:6px 10px;border:1px solid var(--border);background:var(--card);border-radius:8px;cursor:pointer;font-size:15px}
+.msort button.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+.mrow{background:var(--card);border:1px solid var(--border);border-radius:10px;margin:8px 0;overflow:hidden}
+.mrow>button{all:unset;display:block;width:100%;box-sizing:border-box;padding:14px 16px;cursor:pointer}
+.mrow>button:focus-visible{outline:3px solid var(--blue)}
+.mtop{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.mname{font-size:18px;font-weight:700}.mtot{font-size:20px;font-weight:800;font-variant-numeric:tabular-nums}
+.mmeta{color:var(--dim);font-size:14px;margin-top:4px}
+.mbar{height:8px;background:var(--border);border-radius:4px;margin-top:8px}.mbar i{display:block;height:8px;background:var(--blue);border-radius:4px}
+.mbody{padding:0 16px 16px;font-size:15px}
+.mbody table{width:100%;border-collapse:collapse;margin:8px 0}.mbody td{padding:6px 4px;border-top:1px solid var(--border);vertical-align:top}
+.mbody td.a{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.mbody a.enc{color:var(--blue);font-weight:700;cursor:pointer;text-decoration:underline}
+.mbody h4{margin:14px 0 4px;font-size:16px}.mnote{color:var(--dim);font-size:14px}
 </style>
 </head>
 <body>
@@ -96,6 +116,11 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
   </ul>
 </div>
 
+<div class="tabs" role="tablist">
+  <button id="t-people" class="on" role="tab" aria-selected="true">People &amp; organizations</button>
+  <button id="t-money" role="tab" aria-selected="false">Money in politics</button>
+</div>
+<div id="tab-people">
 <div class="how" id="compare" style="border-left-color:#2f5f8a">
   <strong>Where do they overlap?</strong> Pick two or three names. The chart shows only the people, PACs, boards and companies they share, in gold.
   <div class="cmp-row">
@@ -117,6 +142,25 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
   <div class="count" id="count"></div>
 </div>
 <div id="list"></div>
+</div>
+<div id="tab-money" hidden>
+  <div class="how" style="border-left-color:#d4af37">
+    <strong>Who puts money into Utah politics?</strong> Each row is a company, group or PAC. The total is what state campaign reports show it gave to candidates, PACs and parties. Tap a row to see who got the money and which lobbyists it has hired.
+    <ul>
+      <li>Totals come from our Ledger pages. Each row says how its total was counted and links to that page.</li>
+      <li>A name in blue has its own card here. Tap it to open the card.</li>
+      <li>Lobbyists come from the state lobbyist register (read Oct. 27, 2026), matched by the client name on the register.</li>
+      <li>Giving money is legal and reported. These lists show what was reported, not why.</li>
+    </ul>
+  </div>
+  <div class="controls">
+    <input id="mq" type="search" placeholder="Search a company, PAC or person who got money" aria-label="Search money in politics">
+    <div class="filters" id="mfilters"></div>
+    <div class="msort">Sort: <button class="on" data-s="total">Most money</button><button data-s="name">A–Z</button><button data-s="recips">Most recipients</button></div>
+    <div class="count" id="mcount"></div>
+  </div>
+  <div id="mlist"></div>
+</div>
 
 <div class="tipbox">
   <strong>Have a record that shows a tie we missed, or one we got wrong?</strong> Obituaries, business filings, deeds, minutes and campaign reports all help. We never name tipsters.
@@ -133,7 +177,8 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
   <p><a href="index.html">Master Index (Hive library)</a> · <a href="https://webercountyhive-coder.github.io/-Political-Pedigrees/">Political Pedigrees</a> · <a href="tips.html">Tips we checked</a> · <a href="https://webercountyhive.substack.com/">Read on Substack</a></p>
 </div>
 
-<script src="encyclopedia-data.js?v=4"></script>
+<script src="encyclopedia-data.js?v=14"></script>
+<script src="money-data.js?v=1"></script>
 <script>
 (function(){
   var byId={}; ENTRIES.forEach(function(e){byId[e.id]=e;});
@@ -176,6 +221,15 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
         (l.rec?'<span class="src">Record: '+(l.url?'<a href="'+esc(l.url)+'" target="_blank" rel="noopener">'+esc(l.rec)+' ↗</a>':esc(l.rec))+'</span>':'')+'</li>';
     });
     h+='</ul>';
+    if(typeof LOBBY!=='undefined' && LOBBY[e.id]){
+      h+='<h3>Who they lobby for</h3><p class="note">From the state lobbyist register (lobbyist.utah.gov), our copy of '+LOBBY_ASOF+'. "Registered then" means the registration was active on that date.</p>';
+      LOBBY[e.id].forEach(function(b){
+        h+='<div class="lobby">'+(b.who?'<p><strong>'+esc(b.who)+'</strong></p>':'')+
+          '<p><strong>Registered then ('+b.active.length+'):</strong> '+(b.active.length?esc(b.active.join('; ')):'none')+'</p>'+
+          (b.ended.length?'<details><summary>Past clients ('+b.ended.length+')</summary><p>'+esc(b.ended.join('; '))+'</p></details>':'')+
+          '<p class="note">'+b.total+' clients over time.</p></div>';
+      });
+    }
     if(e.pages&&e.pages.length){h+='<h3>On Hive pages ('+e.pages.length+')</h3><div class="pages">'+e.pages.map(function(p,i){return '<a href="'+esc(p.u)+'"'+(i>=6?' class="more" hidden':'')+'>'+esc(p.t)+' →</a>'}).join('')+'</div>'+(e.pages.length>6?'<button class="showall" id="showall">Show all '+e.pages.length+' pages</button>':'');}
     h+='<p style="margin-top:22px;font:15px Inter,sans-serif;color:#5b5850">Link to this entry: <a href="#'+e.id+'">encyclopedia.html#'+e.id+'</a></p></div>';
     var c=document.getElementById('card'); c.innerHTML=h; c.classList.add('open'); c.scrollTop=0;
@@ -261,6 +315,56 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
   };
 
   render(); fromHash();
+})();
+</script>
+<script>
+(function(){
+  var tp=document.getElementById('t-people'),tm=document.getElementById('t-money'),P=document.getElementById('tab-people'),M=document.getElementById('tab-money');
+  function show(m){P.hidden=m;M.hidden=!m;tp.classList.toggle('on',!m);tm.classList.toggle('on',m);tp.setAttribute('aria-selected',!m);tm.setAttribute('aria-selected',m);if(m)draw();}
+  tp.onclick=function(){show(false)};tm.onclick=function(){show(true);if(location.hash!=='#money')history.replaceState(null,'','#money')};
+  if(typeof MONEY==='undefined')return;
+  var byId={};ENTRIES.forEach(function(e){byId[e.id]=e});
+  var fmt=function(n){return n==null?'':'$'+Math.round(n).toLocaleString('en-US')};
+  var esc=function(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+  var link=function(name,id){return id&&byId[id]?'<a class="enc" data-id="'+id+'">'+esc(name)+'</a>':esc(name)};
+  var inds=['All'];MONEY.forEach(function(m){if(m.industry&&inds.indexOf(m.industry)<0)inds.push(m.industry)});
+  var F='All',S='total',Q='',open={};
+  var mf=document.getElementById('mfilters');
+  mf.innerHTML=inds.map(function(i){return '<button data-i="'+esc(i)+'"'+(i==='All'?' class="on"':'')+'>'+esc(i)+'</button>'}).join('');
+  mf.onclick=function(e){var b=e.target.closest('button');if(!b)return;F=b.dataset.i;[].forEach.call(mf.children,function(x){x.classList.toggle('on',x===b)});draw()};
+  document.querySelector('.msort').onclick=function(e){var b=e.target.closest('button');if(!b)return;S=b.dataset.s;[].forEach.call(this.querySelectorAll('button'),function(x){x.classList.toggle('on',x===b)});draw()};
+  document.getElementById('mq').oninput=function(){Q=this.value.toLowerCase().trim();draw()};
+  var max=Math.max.apply(null,MONEY.map(function(m){return m.total}));
+  function yrs(y){var k=Object.keys(y||{}).filter(function(k){return y[k]}).sort();return k.length?(k[0]===k[k.length-1]?k[0]:k[0]+'–'+k[k.length-1]):''}
+  function body(m){
+    var h='';
+    if(m.enc&&byId[m.enc])h+='<p>Card: '+link(byId[m.enc].name,m.enc)+'</p>';
+    h+='<h4>Who got the money</h4>';
+    if(m.recipients.length){h+='<table>'+m.recipients.map(function(r){return '<tr><td>'+link(r.name,r.to)+(r.note?'<div class="mnote">'+esc(r.note)+'</div>':'')+'</td><td class="a">'+fmt(r.amount)+'</td></tr>'}).join('')+'</table>';
+      if(m.recipients.length===1)h+='<p class="mnote">Our page lists only its largest recipient so far. The full list is still being built from the state reports.</p>';}
+    else h+='<p class="mnote">Recipient list not built yet.</p>';
+    var ys=Object.keys(m.years||{}).filter(function(k){return m.years[k]}).sort();
+    if(ys.length>1)h+='<h4>By year</h4><table>'+ys.map(function(y){return '<tr><td>'+y+'</td><td class="a">'+fmt(m.years[y])+'</td></tr>'}).join('')+'</table>';
+    h+='<h4>Lobbyists hired</h4>';
+    h+=m.lob&&m.lob.length?'<ul>'+m.lob.map(function(l){return '<li>'+link(byId[l.id]?byId[l.id].name:l.id,l.id)+' <span class="mnote">(register client: '+esc(l.as.join('; '))+')</span></li>'}).join('')+'</ul>':'<p class="mnote">None found in the register under this name. That can mean it has none, or that it registered under another name.</p>';
+    h+='<h4>How this was counted</h4><p class="mnote">'+esc(m.basis||'')+(m.gaps?' Still missing: '+esc(m.gaps):'')+'</p>';
+    h+='<p>Source: <a href="'+esc(m.src.u)+'" target="_blank" rel="noopener">'+esc(m.src.t)+'</a> ('+esc(m.updated)+')</p>';
+    return h;
+  }
+  function draw(){
+    var L=MONEY.filter(function(m){if(F!=='All'&&m.industry!==F)return false;if(!Q)return true;
+      return (m.name+' '+m.recipients.map(function(r){return r.name}).join(' ')).toLowerCase().indexOf(Q)>=0});
+    L.sort(S==='name'?function(a,b){return a.name.localeCompare(b.name)}:S==='recips'?function(a,b){return b.recipients.length-a.recipients.length}:function(a,b){return b.total-a.total});
+    var tot=L.reduce(function(a,m){return a+m.total},0);
+    document.getElementById('mcount').textContent=L.length+' givers · '+fmt(tot)+' reported (totals overlap where one PAC gave to another)';
+    document.getElementById('mlist').innerHTML=L.map(function(m){var i=MONEY.indexOf(m);
+      return '<div class="mrow"><button aria-expanded="'+!!open[i]+'" data-m="'+i+'"><div class="mtop"><span class="mname">'+esc(m.name)+'</span><span class="mtot">'+fmt(m.total)+'</span></div>'+
+      '<div class="mmeta">'+esc(m.industry)+(yrs(m.years)?' · '+yrs(m.years):'')+' · '+m.recipients.length+' recipient'+(m.recipients.length===1?'':'s')+' listed'+(m.lob&&m.lob.length?' · '+m.lob.length+' lobbyist'+(m.lob.length===1?'':'s'):'')+'</div>'+
+      '<div class="mbar"><i style="width:'+Math.max(1,m.total/max*100).toFixed(1)+'%"></i></div></button>'+(open[i]?'<div class="mbody">'+body(m)+'</div>':'')+'</div>'}).join('');
+  }
+  document.getElementById('mlist').onclick=function(e){var a=e.target.closest('a.enc');if(a){window.encOpen(a.dataset.id);return}
+    var b=e.target.closest('button[data-m]');if(!b)return;var i=b.dataset.m;open[i]=!open[i];draw()};
+  if(location.hash==='#money')show(true);
 })();
 </script>
 <script data-goatcounter="https://weberhive.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
