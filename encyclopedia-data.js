@@ -5,7 +5,7 @@
 // pages: Hive pages where this entry appears.
 // To add someone: copy an entry, give it a new id and the next call number.
 
-const ENC_UPDATED = "Dec. 7, 2026";
+const ENC_UPDATED = "Dec. 6, 2026";
 
 const R = {
   dex:      "https://disclosures.utah.gov/Search/AdvancedSearch",
@@ -897,6 +897,7 @@ const ENTRIES = [
 { id:"david-stewart", call:"EN 100.40", type:"person", name:"David and Justin Stewart",
   who:["Ferry grandsons and lobbyists. David heads Legislative Executive Consulting; Justin is a principal (state lobbyist register)."],
   links:[
+    {to:"ulct", rel:"Justin Stewart was registered for the Utah League of Cities and Towns, 2013–2014", date:"2013\u20132014", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
     {to:"suzanne-ferry", rel:"Ferry family relative", rec:"Political Pedigrees: Ferry family", url:"https://webercountyhive-coder.github.io/-Political-Pedigrees/ferry-family.html", check:true},
     {to:"miles-ferry", rel:"Grandsons of Miles Ferry", rec:"Salt Lake Tribune, May 2, 2019, as cited on our Ferry family page", url:"https://webercountyhive-coder.github.io/-Political-Pedigrees/ferry-family.html"},
     {to:"vivint-inc", rel:"Registered lobbyist for Vivint Solar", date:"2016\u20132021", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
@@ -1908,7 +1909,7 @@ const ENTRIES = [
     {to:"evan-vickers", rel:"Vickers was Senate sponsor of his H.B. 238", rec:"Bill records", url:R.cleanE}],
   pages:[{t:"Nuclear Energy: Utah's Nuclear Bills, 2023–2026", u:"https://webercountyhive-coder.github.io/Nuclear-Energy/bills.html"},{t:"Transparency: The Clean Energy Charge", u:"https://weber-county-hive.github.io/Transparency/clean-energy-charge.html"},{t:"Public Lands: Hansel Valley: What No One Studied", u:"https://weber-county-hive.github.io/public-lands/weber-hive-hansel-valley-questions-no-one-studied.html"},{t:"PAC Files: Lincoln Hill Partners PAC", u:"https://weber-county-hive.github.io/pac/lincoln-hill-partners-pac-case.html"},{t:"PAC Files: Education First Utah & Utah Behavior Services", u:"https://weber-county-hive.github.io/pac/education-first-utah.html"}] },
 { id:"nate-blouin", call:"EN 100.86", type:"person", name:"Nate Blouin",
-  who:["Named on Hive pages as Sen. Nate Blouin.", "Appears on 7 Hive pages, listed below. Connections are added to this card as we document them."],
+  who:["Registered state lobbyist for Interwest Energy Alliance, Oct. 2020 to Aug. 2022 (license canceled Aug. 9, 2022), before he joined the Senate. Interwest's former policy manager, per his 2021 Weber State speaker bio.", "Named on Hive pages as Sen. Nate Blouin.", "Appears on 7 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
     {to:"leg-sstgop", rel:"Member, Senate Government Operations and Political Subdivisions Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTGOP"},
     {to:"leg-spegov", rel:"Member, Senate Government Operations Confirmation Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEGOV"},
@@ -2603,6 +2604,7 @@ const ENTRIES = [
 { id:"spencer-stokes", call:"EN 100.153", type:"person", name:"Spencer Stokes",
   who:["Registered lobbyist; clients include Wolf Creek Management (since Jan. 20, 2026), Solitude Ski Resort, Splash Summit Resort and the Larry H. Miller Group (since 2014)."],
   links:[
+    {to:"better-boundaries", rel:"Registered lobbyist for Better Boundaries (2019–2022)", date:"2019\u20132022", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
     {to:"gathering-inc", rel:"Name match: officer of Gathering, Inc.", rec:"Utah Division of Corporations", url:"https://webercountyhive-coder.github.io/Data-Centers/data-center-industry-money.html", check:true},
     {to:"utah-petroleum-association-pac", rel:"Registered lobbyist for Utah Petroleum Association", date:"2025\u2013active", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
     {to:"vivint-inc", rel:"Registered lobbyist for Vivint Solar", date:"2015\u20132017", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
@@ -2696,8 +2698,9 @@ const ENTRIES = [
     {to:"tiara-auxier", rel:"Replaces Tiara Auxier in House District 4", date:"2027", rec:"Election results, per our directory", url:"https://weber-county-hive.github.io/Utah-House/index.html"}],
   pages:[] },
 { id:"rob-bishop", call:"EN 100.161", type:"person", name:"Rob Bishop",
-  who:["Republican, Utah House District 6 (Box Elder, Weber).", "Re-elected; in the Legislature since May 6, 2026.", "Won with 9,818 of 14,350 votes (68.4%); margin 5,286 over James Rich, Nov. 3, 2026."],
+  who:["The state lobbyist register lists a \"Rob Bishop\" with Bishop Consulting Group (Brigham City), registered Jan. 2, 2025; license canceled Dec. 29, 2025, the day before news reports of his run for the House. Clients: Ares Strategic Mining, Bear River Water Conservancy District, Duct-Aid LLC, Utah Charter Network. Matched by name, city and timing; the register does not say he is the former congressman. A separate \"Robert Bishop\" (Uinta Group) lobbied for Box Elder County in 2021; not matched.", "Republican, Utah House District 6 (Box Elder, Weber).", "Re-elected; in the Legislature since May 6, 2026.", "Won with 9,818 of 14,350 votes (68.4%); margin 5,286 over James Rich, Nov. 3, 2026."],
   links:[
+    {to:"box-elder-county", rel:"Bear River Water Conservancy District (Box Elder) was a 2025 lobbying client of Bishop Consulting Group, per the register (name match)", date:"2025", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby, check:true},
     {to:"leg-intlaw", rel:"Member, Law Enforcement and Criminal Justice Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTLAW"},
     {to:"leg-intedu", rel:"Member, Education Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTEDU"},
     {to:"leg-appped", rel:"Member, Public Education Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPPED"},
@@ -3527,7 +3530,7 @@ const ENTRIES = [
     {to:"utah-senate", rel:"Member, Senate District 20", date:"2027", rec:"Utah Senators, Documented", url:"https://weber-county-hive.github.io/utah-senators/index.html"}],
   pages:[{t:"Ledger: Energy Money", u:"https://weber-county-hive.github.io/-weber-county-hive-ledger/energy.html"}, {t:"Bill Tracker: Water, Land, Property Rights & Local Power", u:"https://weber-county-hive.github.io/Bill-Tracker/water-land-property-rights-local-power-bills.html"}, {t:"Ledger: Who Gets Paid to Sell You a Candidate | The Ledger", u:"https://weber-county-hive.github.io/-weber-county-hive-ledger/marketing-in-utah-politics.html"}, {t:"Bill Tracker: CASE 2025-207 — S.B. 207, The State Took the Fee Before the County Could Charge It", u:"https://weber-county-hive.github.io/Bill-Tracker/weber-hive-sb207.html"}, {t:"Committees: Who Hands Out the Mineral Lease Money — Senate Economic Development & Workforce Services Confirmation Committee — Weber County Hive", u:"https://weber-county-hive.github.io/committees/weber-hive-committee-cib-confirmation.html"}, {t:"Bill Tracker: A Defense for Permitted Conduct — H.B. 330", u:"https://weber-county-hive.github.io/Bill-Tracker/weber-hive-hb330.html"}, {t:"Utah House: Rep. Kay J. Christofferson — Utah House Directory", u:"https://weber-county-hive.github.io/Utah-House/weber-hive-christofferson.html"}, {t:"Candidates2026: Wasatch County Voter Guide 2026", u:"https://weber-county-hive.github.io/candidates2026/wasatch-2026-voter-guide.html"}, {t:"Bill Tracker: From Damages Caps to an Employer Rule — S.B. 227", u:"https://weber-county-hive.github.io/Bill-Tracker/weber-hive-sb227.html"}, {t:"Bill Tracker: County Islands and the County Auditor — H.B. 457", u:"https://weber-county-hive.github.io/Bill-Tracker/weber-hive-hb457.html"}, {t:"Bill Tracker: CASE 2023-107 — S.B. 107, The Fund That Got Swapped for a Highway Account", u:"https://weber-county-hive.github.io/Bill-Tracker/weber-hive-sb107.html"}, {t:"Committees: Federalism Commission — Weber County Hive", u:"https://weber-county-hive.github.io/committees/weber-hive-committee-federalism.html"}, {t:"Bill Tracker: Ten Years of Petition Laws, 2016–2026", u:"https://weber-county-hive.github.io/Bill-Tracker/weber-hive-petition-laws-2016-2026.html"}, {t:"Committees: The Committees That Decide Whether ALPR Gets Oversight — Weber County Hive", u:"https://weber-county-hive.github.io/committees/weber-hive-committee-alpr-oversight.html"}, {t:"Candidates2026: SD-20: Winterton vs. McRae", u:"https://weber-county-hive.github.io/candidates2026/sd20-winterton-mcrae.html"}, {t:"Bill Tracker: The Same Sponsors, Written the Other Way — H.B. 75", u:"https://weber-county-hive.github.io/Bill-Tracker/weber-hive-hb75.html"}, {t:"Bill Tracker: Two-Thirds, Then Unanimous: The Land Use Referendum Rule — S.B. 199 (2023)", u:"https://weber-county-hive.github.io/Bill-Tracker/weber-hive-2023-sb199.html"}, {t:"Bill Tracker: Training for Every Signature Gatherer — H.B. 32 (2026)", u:"https://weber-county-hive.github.io/Bill-Tracker/weber-hive-2026-hb32.html"}, {t:"Transparency: The Checkbox", u:"https://weber-county-hive.github.io/Transparency/weber-hive-at-risk-checkbox.html"}, {t:"Bill Tracker: Added on the Floor: The Transit-Area Referendum Limits — H.B. 462 (2022)", u:"https://weber-county-hive.github.io/Bill-Tracker/weber-hive-2022-hb462.html"}, {t:"Bill Tracker: Less Detail, No Records", u:"https://weber-county-hive.github.io/Bill-Tracker/weber-hive-hb61.html"}] },
 { id:"heidi-balderree", call:"EN 100.230", type:"person", name:"Heidi Balderree",
-  who:["Republican, Utah Senate District 22 (Salt Lake, Utah).", "In the Legislature since Oct. 17, 2023, about 3 years; seat next on the ballot in 2028."],
+  who:["Registered state lobbyist for Americans for Prosperity Utah, Jan. 2022 to Oct. 25, 2023 (license canceled), the month she was appointed to the Senate. She was AFP Utah's community engagement director, per her Senate bio.", "Republican, Utah Senate District 22 (Salt Lake, Utah).", "In the Legislature since Oct. 17, 2023, about 3 years; seat next on the ballot in 2028."],
   links:[
     {to:"leg-sstedu", rel:"Member, Senate Education Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTEDU"},
     {to:"leg-appsoc", rel:"Member, Social Services Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPSOC"},
@@ -3744,8 +3747,9 @@ const ENTRIES = [
     {to:"mount-ogden-pids", rel:"Trustee", rec:"PID board table", url:"https://weber-county-hive.github.io/PIDS-Utah/mount-ogden-pid-ratchford.html"}],
   pages:[{t:"PIDS-Utah: Three Boards, One Man, No Disclosure", u:"https://weber-county-hive.github.io/PIDS-Utah/mount-ogden-pid-ratchford.html"}] },
 { id:"katherine-klossner", call:"EN 100.252", type:"person", name:"Katherine Klossner",
-  who:["Trustee of the Mount Ogden PIDs (Snowbasin), term to Dec. 31, 2025, filling a midterm vacancy, per the board table on our page."],
+  who:["The state lobbyist register lists a \"Katherine Klossner\" for REH Company, registered June 16, 2026 (active). REH Co. is the Holding family company at 550 E. South Temple (SEC filings); Snowbasin trademarks are held by REH Finance Company. Matched by name; the Snowbasin tie fits her PID seat.", "Trustee of the Mount Ogden PIDs (Snowbasin), term to Dec. 31, 2025, filling a midterm vacancy, per the board table on our page."],
   links:[
+    {to:"snowbasin", rel:"Registered lobbyist for REH Company, the Holding family company behind Snowbasin (name match)", date:"2026", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby, check:true},
     {to:"mount-ogden-pids", rel:"Trustee", rec:"PID board table", url:"https://weber-county-hive.github.io/PIDS-Utah/mount-ogden-pid-ratchford.html"}],
   pages:[{t:"PIDS-Utah: Three Boards, One Man, No Disclosure", u:"https://weber-county-hive.github.io/PIDS-Utah/mount-ogden-pid-ratchford.html"}] },
 { id:"garrett-hansen", call:"EN 100.253", type:"person", name:"Garrett Hansen",
@@ -3823,7 +3827,7 @@ const ENTRIES = [
     {to:"judiciary-interim", rel:"Member, Judiciary Interim Committee", date:"2026", rec:"Committee membership, le.utah.gov, as listed on our page", url:"https://weber-county-hive.github.io/committees/weber-hive-committee-judiciary.html"}],
   pages:[{t:"Committees Board: Committee pages", u:"https://weber-county-hive.github.io/committees/weber-hive-committee-judiciary.html"}] },
 { id:"timothy-hawkes", call:"EN 100.260", type:"person", name:"Timothy Hawkes",
-  who:["Former Utah state representative (R). House sponsor of H.B. 392 (2017), which created the Air Quality Policy Advisory Board. Chair of the public Great Salt Lake Advisory Council (Aquaculture seat) and a member of the Great Salt Lake Trust Council."],
+  who:["Registered state lobbyist for Trout Unlimited, Jan. 2013 to Apr. 2014 (license canceled Apr. 15, 2014), before his House service. He was Trout Unlimited's Utah state director, per his House biography.", "Former Utah state representative (R). House sponsor of H.B. 392 (2017), which created the Air Quality Policy Advisory Board. Chair of the public Great Salt Lake Advisory Council (Aquaculture seat) and a member of the Great Salt Lake Trust Council."],
   links:[
     {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $900 (3 payments, 2020–2021)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
     {to:"air-quality-policy-advisory-board", rel:"Sponsored H.B. 392 (2017), creating the Air Quality Policy Advisory Board", date:"2017", rec:"Board Wave page", url:"https://weber-county-hive.github.io/committees/weber-hive-committee-board-rubric.html"},
@@ -3924,8 +3928,9 @@ const ENTRIES = [
     {to:"office-of-energy-development", rel:"Deputy director, Office of Energy Development", rec:"Our nuclear page", url:"https://webercountyhive-coder.github.io/Nuclear-Energy/consortium-and-people.html"}],
   pages:[{t:"Nuclear Energy: The Nuclear Consortium and the People", u:"https://webercountyhive-coder.github.io/Nuclear-Energy/consortium-and-people.html"}] },
 { id:"jake-garfield", call:"EN 100.278", type:"person", name:"Jake Garfield",
-  who:["Deputy director, Utah Office of Energy Development. Spoke for the Valar lease at the Trust Lands board (Aug. 20, 2026) and briefed lawmakers on the federal campus (May 20, 2026)."],
+  who:["The state lobbyist register lists a \"Jake Garfield\" for the Utah Association of Counties, Feb. 2020 to Jan. 31, 2023 (license canceled). Matched by name only; the register does not confirm it is the same person as the energy office deputy director.", "Deputy director, Utah Office of Energy Development. Spoke for the Valar lease at the Trust Lands board (Aug. 20, 2026) and briefed lawmakers on the federal campus (May 20, 2026)."],
   links:[
+    {to:"utah-association-of-counties", rel:"A \"Jake Garfield\" was its registered lobbyist, 2020–2023 (name match)", date:"2020\u20132023", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby, check:true},
     {to:"office-of-energy-development", rel:"Deputy director, Office of Energy Development", rec:"Our nuclear page", url:"https://webercountyhive-coder.github.io/Nuclear-Energy/consortium-and-people.html"},
     {to:"sitla", rel:"Spoke at the trust lands board for the Valar lease", date:"Aug. 20, 2026", rec:"Trust Lands board transcript, Aug. 20, 2026", url:"https://webercountyhive-coder.github.io/Nuclear-Energy/consortium-and-people.html"}],
   pages:[{t:"Nuclear Energy: The Nuclear Consortium and the People", u:"https://webercountyhive-coder.github.io/Nuclear-Energy/consortium-and-people.html"}] },
@@ -3981,7 +3986,7 @@ const ENTRIES = [
     {to:"wfrc", rel:"Commissioner, Morgan County, Wasatch Front Regional Council (WFRC)", date:"2026", rec:"WFRC roster, as listed on our page", url:"https://weber-county-hive.github.io/committees/weber-hive-committee-wfrc-wfedd.html"}],
   pages:[{t:"Committees Board: Two Councils, One Building: WFRC and WFEDD", u:"https://weber-county-hive.github.io/committees/weber-hive-committee-wfrc-wfedd.html"}] },
 { id:"aimee-winder-newton", call:"EN 100.289", type:"person", name:"Aimee Winder Newton",
-  who:["Salt Lake County Council chair; Wasatch Front Regional Council member. Gave Mike Bird $6,000 personally and endorsed Chris McConnehey."],
+  who:["The state lobbyist register lists an \"Aimee Newton\" with AWN Strategies, registered Oct. 22, 2026 (active), for Digital Childhood Institute and Future of Life Institute. Matched by name and the firm's initials; she announced Jan. 1, 2026 that she would not seek another council term.", "Salt Lake County Council chair; Wasatch Front Regional Council member. Gave Mike Bird $6,000 personally and endorsed Chris McConnehey."],
   links:[
     {to:"wfrc", rel:"Councilmember, Salt Lake County, Wasatch Front Regional Council (WFRC)", date:"2026", rec:"WFRC roster, as listed on our page", url:"https://weber-county-hive.github.io/committees/weber-hive-committee-wfrc-wfedd.html"},
     {to:"chris-mcconnehey", rel:"Endorsed him", rec:"Our pages", url:"https://weber-county-hive.github.io/pac/chris-mcconnehey-hd38.html"}],
@@ -4300,12 +4305,14 @@ const ENTRIES = [
 { id:"becky-edwards", call:"EN 100.344", type:"person", name:"Becky Edwards",
   who:["Former Utah state representative. Listed with Owen Fuller, Jonathan Freedman and Dan Hemmert as founders or leaders of Governing Group PAC and All In For Utah."],
   links:[
+    {to:"governing-group-pac", rel:"Named on GGPAC's state filings with treasurer Kyle Friant, per our PAC research tracker", date:"2022", rec:"State PAC filings (disclosures.utah.gov), per our PAC research tracker", url:"https://disclosures.utah.gov/Search/PublicSearch"},
     {to:"governing-group-pac", rel:"Founder or leader, per our page", rec:"Our pages", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/before-the-ballot.html"},
     {to:"all-in-for-utah", rel:"Founder or leader, per our page", rec:"Our pages", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/before-the-ballot.html"}],
   pages:[{t:"Ledger: Before the Ballot", u:"https://weber-county-hive.github.io/-weber-county-hive-ledger/before-the-ballot.html"}] },
 { id:"rich-mckeown", call:"EN 100.345", type:"person", name:"Rich McKeown",
   who:["Director of CMV PAC (\"Count My Vote\") on its state filing, and its chair per our Stevenson file. Co-founder of Leavitt Partners; on the Education First Utah steering committee."],
   links:[
+    {to:"cmv-pac", rel:"Director on CMV PAC's statement of organization", rec:"CMV PAC statement of organization (state filing)", url:"https://disclosures.utah.gov/Search/PublicSearch"},
     {to:"cmv-pac", rel:"Director (state Statement of Organization)", rec:"Our pages", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/before-the-ballot.html"},
     {to:"education-first-utah-pac", rel:"Steering committee", rec:"Our pages", url:"https://weber-county-hive.github.io/pac/education-first-utah.html"},
     {to:"michael-leavitt", rel:"Co-founder of Leavitt Partners", rec:"Our pages", url:"https://weber-county-hive.github.io/pac/education-first-utah.html"}],
@@ -4313,16 +4320,19 @@ const ENTRIES = [
 { id:"brad-shafer", call:"EN 100.346", type:"person", name:"Brad Shafer",
   who:["Chairman of the Utah Petroleum Association PAC (Marathon Petroleum)."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Chairman of the PAC (listed with Marathon Petroleum), per the PAC ledger overview; separately a registered lobbyist for Marathon Petroleum since 2017", date:"2017\u2013", rec:"PAC ledger overview (state PAC filings); State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
     {to:"utah-petroleum-association-pac", rel:"Chairman", rec:"Our pages", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/energy.html"}],
   pages:[{t:"Ledger: Energy", u:"https://weber-county-hive.github.io/-weber-county-hive-ledger/energy.html"}] },
 { id:"rikki-hrenko-browning", call:"EN 100.347", type:"person", name:"Rikki Hrenko-Browning",
   who:["President of the Utah Petroleum Association; secretary/treasurer of its PAC."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Registered lobbyist for the Utah Petroleum Association (since Jan. 2019, active); secretary/treasurer of its PAC per the PAC ledger", date:"2019\u2013", rec:"State lobbyist register (our Oct. 27, 2026 copy); PAC ledger overview", url:R.lobby},
     {to:"utah-petroleum-association-pac", rel:"Secretary/treasurer", rec:"Our pages", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/energy.html"}],
   pages:[{t:"Ledger: Energy", u:"https://weber-county-hive.github.io/-weber-county-hive-ledger/energy.html"}] },
 { id:"thom-carter", call:"EN 100.348", type:"person", name:"Thom Carter",
   who:["Vice president of government affairs at Rocky Mountain Power; spoke for H.B. 238 (2026). Our Taxpayers Association page notes a registered lobbyist by that name for Rocky Mountain Power."],
   links:[
+    {to:"pacificorp", rel:"Registered lobbyist for PacifiCorp/Rocky Mountain Power (since June 2022, active)", date:"2022\u2013", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
     {to:"pacificorp", rel:"Rocky Mountain Power (PacifiCorp) government affairs VP", rec:"Our pages", url:"https://weber-county-hive.github.io/Transparency/clean-energy-charge.html"}],
   pages:[{t:"Transparency: The Clean Energy Charge", u:"https://weber-county-hive.github.io/Transparency/clean-energy-charge.html"}] },
 { id:"jon-cox", call:"EN 100.349", type:"person", name:"Jon Cox",
@@ -4338,6 +4348,7 @@ const ENTRIES = [
 { id:"rusty-cannon", call:"EN 100.351", type:"person", name:"Rusty Cannon",
   who:["President and chief advocacy officer of the Utah Taxpayers Association (CEO Scott Simpson)."],
   links:[
+    {to:"utah-taxpayers-association", rel:"Registered lobbyist for the Utah Taxpayers Association, Oct. 2018 to July 2024", date:"2018\u20132024", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
     {to:"utah-taxpayers-association", rel:"President and chief advocacy officer", rec:"Our pages", url:"https://weber-county-hive.github.io/Transparency/utah-taxpayers-association.html"}],
   pages:[{t:"Transparency: Utah Taxpayers Association", u:"https://weber-county-hive.github.io/Transparency/utah-taxpayers-association.html"}] },
 { id:"steve-young", call:"EN 100.352", type:"person", name:"Steve Young",
@@ -5515,6 +5526,7 @@ const ENTRIES = [
 { id:"adam-kolowich", call:"EN 100.545", type:"person", name:"Adam Kolowich",
   who:["Registered state lobbyist, first registered 2013. 41 clients on the state register as of Oct. 27, 2026."],
   links:[
+    {to:"better-boundaries", rel:"Registered lobbyist for Better Boundaries (2021–2022)", date:"2021\u20132022", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
     {to:"larry-h-miller-company", rel:"Registered lobbyist for Larry H. Miller Group", date:"2015\u20132022", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby}],
   pages:[{t:"Lobbyists tab: state register", u:"https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#lobbyists"}] },
 { id:"tyler-kruzich", call:"EN 100.546", type:"person", name:"Tyler Kruzich",
@@ -5928,48 +5940,76 @@ const ENTRIES = [
     {to:"utah-petroleum-association-pac", rel:"Vice chairman of the Utah Petroleum Association PAC", rec:"PAC ledger overview (our research database)", url:"https://disclosures.utah.gov/"}],
   pages:[] },
 
-{ id:"brandi-hammon", call:"EN 100.615", type:"person", name:"Brandi Hammon", aka:"Brandi Hammond",
-  who:[
-    "One of six Ogden Valley incorporation sponsors (with Mark Ferrin, primary sponsor; Richard Webb; Jeannie Wendell; Shanna Francis; Nick Dahlkamp).",
-    "Named president of Powder Mountain in Nov. 2025, after serving as its chief revenue officer; founded and led Mountain Luxury Real Estate and Lodging (SAM Magazine, Nov. 5, 2025).",
-    "Told Utah Business in Nov. 2025: \"I was part of the incorporation process for Ogden Valley.\""
-  ],
+{ id:"cameron-diehl", call:"EN 100.615", type:"person", name:"Cameron Diehl",
+  who:["Registered state lobbyist for the Utah League of Cities and Towns, 2014–present (active as of Oct. 27, 2026)."],
   links:[
-    {to:"ogden-valley-city", rel:"Incorporation sponsor; the state said boundaries \"are determined by the sponsors\"", date:"2023–2024", rec:"Lt. Governor's Office, first public hearing answers", url:"https://ltgovernor.utah.gov/wp-content/uploads/Ogden-Valley-First-Public-Hearing-Answers.pdf"},
-    {to:"powder-mountain", rel:"President (from Nov. 2025); earlier chief revenue officer", date:"2023–2026", rec:"SAM Magazine, Nov. 5, 2025", url:"https://www.saminfo.com/faces-and-places/brandi-hammon-named-president-of-powder-mountain"},
-    {to:"shanna-francis", rel:"Fellow incorporation sponsor", date:"2023–2024", rec:"Sponsors' overview", url:"https://www.mountainluxury.com/blog/ogden-valley-incorporation/"},
-    {to:"jeannie-wendell", rel:"Fellow incorporation sponsor", date:"2023–2024", rec:"Sponsors' overview", url:"https://www.mountainluxury.com/blog/ogden-valley-incorporation/"},
-    {to:"", name:"Mountain Luxury Real Estate and Lodging", rel:"Founded and led it; Jennifer Stickler later named its president", rec:"SAM Magazine; Mountain Luxury blog", url:"https://www.saminfo.com/faces-and-places/brandi-hammon-named-president-of-powder-mountain"},
-    {to:"", name:"Utah Business interview", rel:"Discussed her role in the incorporation process", date:"Nov. 4, 2025", rec:"Utah Business", url:"https://www.utahbusiness.com/industry/2025/11/04/brandi-hammon-new-powder-president/"}
-  ],
-  pages:[{t:"Transparency: Powder Mountain's Rewritten Agreement (TR 100.25)", u:"https://weber-county-hive.github.io/Transparency/powder-mountain-rewritten-agreement.html"}] },
-
-{ id:"shanna-francis", call:"EN 100.616", type:"person", name:"Shanna Francis",
-  who:[
-    "One of six Ogden Valley incorporation sponsors.",
-    "Co-founded The Ogden Valley News in 1998 with Jeannie Wendell.",
-    "Ran for Ogden Valley City mayor in 2025; led the primary and lost the November general election to Janet Wampler."
-  ],
+    {to:"ulct", rel:"Registered lobbyist for the Utah League of Cities and Towns", date:"2014\u2013present", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby}],
+  pages:[] },
+{ id:"karson-eilers", call:"EN 100.616", type:"person", name:"Karson Eilers",
+  who:["Registered state lobbyist for the Utah League of Cities and Towns, 2018–present (active as of Oct. 27, 2026)."],
   links:[
-    {to:"ogden-valley-city", rel:"Incorporation sponsor; 2025 mayoral candidate", date:"2023–2025", rec:"Lt. Governor's Office hearing answers; Weber County election results", url:"https://ltgovernor.utah.gov/wp-content/uploads/Ogden-Valley-First-Public-Hearing-Answers.pdf"},
-    {to:"janet-wampler", rel:"Lost the 2025 general election for mayor to Wampler", date:"Nov. 2025", rec:"Weber County election results (as cited in our research)", url:"", check:true},
-    {to:"jeannie-wendell", rel:"Co-founded The Ogden Valley News together", date:"1998", rec:"City Weekly profile, 2006 (as cited in our research)", url:"", check:true},
-    {to:"brandi-hammon", rel:"Fellow incorporation sponsor", date:"2023–2024", rec:"Sponsors' overview", url:"https://www.mountainluxury.com/blog/ogden-valley-incorporation/"}
-  ],
-  pages:[{t:"Transparency: Powder Mountain's Rewritten Agreement (TR 100.25)", u:"https://weber-county-hive.github.io/Transparency/powder-mountain-rewritten-agreement.html"}] },
-
-{ id:"jeannie-wendell", call:"EN 100.617", type:"person", name:"Jeannie Wendell", aka:"Jeanie Wendell",
-  who:[
-    "One of six Ogden Valley incorporation sponsors.",
-    "Co-founded The Ogden Valley News in 1998 with Shanna Francis. State business records (as cited in our research) list her as president, director and treasurer of S R Communications, Corp., which does business as The Ogden Valley News."
-  ],
+    {to:"ulct", rel:"Registered lobbyist for the Utah League of Cities and Towns", date:"2018\u2013present", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby}],
+  pages:[] },
+{ id:"justin-lee-ulct", call:"EN 100.617", type:"person", name:"Justin Lee",
+  who:["Registered state lobbyist for the Utah League of Cities and Towns, 2021–present (active as of Oct. 27, 2026)."],
   links:[
-    {to:"ogden-valley-city", rel:"Incorporation sponsor", date:"2023–2024", rec:"Lt. Governor's Office hearing answers", url:"https://ltgovernor.utah.gov/wp-content/uploads/Ogden-Valley-First-Public-Hearing-Answers.pdf"},
-    {to:"shanna-francis", rel:"Co-founded The Ogden Valley News together", date:"1998", rec:"City Weekly profile, 2006 (as cited in our research)", url:"", check:true},
-    {to:"brandi-hammon", rel:"Fellow incorporation sponsor", date:"2023–2024", rec:"Sponsors' overview", url:"https://www.mountainluxury.com/blog/ogden-valley-incorporation/"},
-    {to:"", name:"S R Communications, Corp. (The Ogden Valley News)", rel:"President, director and treasurer", rec:"Utah Division of Corporations (as cited in our research)", url:"", check:true}
-  ],
-  pages:[{t:"Transparency: Powder Mountain's Rewritten Agreement (TR 100.25)", u:"https://weber-county-hive.github.io/Transparency/powder-mountain-rewritten-agreement.html"}] },
+    {to:"ulct", rel:"Registered lobbyist for the Utah League of Cities and Towns", date:"2021\u2013present", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby}],
+  pages:[] },
+{ id:"alexa-oldham", call:"EN 100.618", type:"person", name:"Alexa Oldham",
+  who:["Registered state lobbyist for the Utah League of Cities and Towns, 2025–present (active as of Oct. 27, 2026)."],
+  links:[
+    {to:"ulct", rel:"Registered lobbyist for the Utah League of Cities and Towns", date:"2025\u2013present", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby}],
+  pages:[] },
+{ id:"roger-tew", call:"EN 100.619", type:"person", name:"Roger Tew",
+  who:["Registered state lobbyist for the Utah League of Cities and Towns, 2013–present (active as of Oct. 27, 2026)."],
+  links:[
+    {to:"ulct", rel:"Registered lobbyist for the Utah League of Cities and Towns", date:"2013\u2013present", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby}],
+  pages:[] },
+{ id:"jared-tingey", call:"EN 100.620", type:"person", name:"Jared Tingey",
+  who:["Registered state lobbyist for the Utah League of Cities and Towns, 2023–present (active as of Oct. 27, 2026)."],
+  links:[
+    {to:"ulct", rel:"Registered lobbyist for the Utah League of Cities and Towns", date:"2023\u2013present", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby}],
+  pages:[] },
+{ id:"molly-wheeler", call:"EN 100.621", type:"person", name:"Molly Wheeler",
+  who:["Registered state lobbyist for the Utah League of Cities and Towns, 2021–present (active as of Oct. 27, 2026)."],
+  links:[
+    {to:"ulct", rel:"Registered lobbyist for the Utah League of Cities and Towns", date:"2021\u2013present", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby}],
+  pages:[] },
+{ id:"rebecca-chavez-houck", call:"EN 100.622", type:"person", name:"Rebecca Chavez-Houck",
+  who:["Former Utah state representative. Registered state lobbyist for Better Boundaries in 2020."],
+  links:[
+    {to:"better-boundaries", rel:"Registered lobbyist for Better Boundaries", date:"2020", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby}],
+  pages:[] },
+{ id:"katherine-wright", call:"EN 100.623", type:"person", name:"Katherine Wright",
+  who:["Registered state lobbyist for Better Boundaries since July 2021 (active as of Oct. 27, 2026)."],
+  links:[
+    {to:"better-boundaries", rel:"Registered lobbyist for Better Boundaries", date:"2021\u2013present", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby}],
+  pages:[] },
+{ id:"bethany-crisp", call:"EN 100.624", type:"person", name:"Bethany Crisp",
+  who:["Registered state lobbyist for Better Boundaries since Jan. 2026 (active as of Oct. 27, 2026)."],
+  links:[
+    {to:"better-boundaries", rel:"Registered lobbyist for Better Boundaries", date:"2026\u2013present", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby}],
+  pages:[] },
+{ id:"david-may", call:"EN 100.625", type:"person", name:"David May",
+  who:["Registered state lobbyist for Better Boundaries, 2023–2025."],
+  links:[
+    {to:"better-boundaries", rel:"Registered lobbyist for Better Boundaries", date:"2023\u20132025", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby}],
+  pages:[] },
+{ id:"benjamin-rosenberg", call:"EN 100.626", type:"person", name:"Benjamin Rosenberg",
+  who:["Registered state lobbyist for Better Boundaries, 2019–2022."],
+  links:[
+    {to:"better-boundaries", rel:"Registered lobbyist for Better Boundaries", date:"2019\u20132022", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby}],
+  pages:[] },
+{ id:"catherine-kanter", call:"EN 100.627", type:"person", name:"Catherine Kanter",
+  who:["Registered state lobbyist for the Better Boundaries Action Fund, 2019–2022."],
+  links:[
+    {to:"better-boundaries", rel:"Registered lobbyist for Better Boundaries", date:"2019\u20132022", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby}],
+  pages:[] },
+{ id:"kem-gardner", call:"EN 100.628", type:"person", name:"Kem C. Gardner",
+  who:["Utah real estate developer and philanthropist; the University of Utah's Kem C. Gardner Policy Institute carries his name."],
+  links:[
+    {to:"gardner-policy-institute", rel:"The institute is named for him", rec:"Kem C. Gardner Policy Institute, University of Utah", url:"https://gardner.utah.edu/"}],
+  pages:[] },
 
 /* ---------- ORGANIZATIONS ---------- */
 { id:"nilson-homes", call:"EN 200.01", type:"org", name:"Nilson Homes", aka:"Nilson and Company Inc; Nilson land companies",
@@ -7244,9 +7284,6 @@ const ENTRIES = [
     {to:"wf-e6863", rel:"Developer's 1,000 acre-foot application", date:"2026", rec:"State advertising list", url:"https://webercountyhive-coder.github.io/Transparency/weber-hive-powder-mountain-water.html"},
     {to:"wf-e6560", rel:"Water application for the mountain", date:"2023", rec:"Hive Transparency file", url:"https://webercountyhive-coder.github.io/Transparency/weber-hive-powder-mountain-water.html"},
     {to:"nicole-cottle", rel:"Registered lobbyist", date:"2024", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
-    {to:"brandi-hammon", rel:"President (from Nov. 2025)", date:"2025", rec:"SAM Magazine, Nov. 5, 2025", url:"https://www.saminfo.com/faces-and-places/brandi-hammon-named-president-of-powder-mountain"},
-    {to:"weber-school-district", rel:"Summit Eden project area: school district share $901,678 in the latest year (50%)", date:"2025", rec:"Utah GOED RDA report", url:"https://goedcommunity.utah.gov/RDA/s/rda-project-area-yearly-audit/a39Pl00000GSj7RIAT/2025-summit-eden"},
-    {to:"ogden-valley-city", rel:"Outside the city boundary", date:"2023", rec:"Feasibility study", url:"https://ltgovernor.utah.gov/wp-content/uploads/Ogden-Valley-Incorporation-Feasibility-Study-FINAL.pdf"},
     {to:"wolf-creek", rel:"Same Wolf Creek Dr. corridor in Eden", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby}],
   pages:[{t:"Map: Ogden Valley development", u:"https://webercountyhive-coder.github.io/utah-maps/ogden-valley-development.html"}] },
 { id:"deer-valley-resort", call:"EN 200.84", type:"org", name:"Deer Valley Resort",
@@ -7283,6 +7320,7 @@ const ENTRIES = [
 { id:"utah-taxpayers-association", call:"EN 200.89", type:"org", name:"Utah Taxpayers Association",
   np:true, who:["Statewide tax group; president Billy Hesterman. Supported Amendment B. Its PAC gave Sen. Lincoln Fillmore $6,500, Sen. Dan McCay $3,000, Gov. Cox $1,875, Sen. Kirk Cullimore $1,500, Rep. Ryan Wilcox $1,500, Sen. Wayne Harper $1,000, Rep. Jim Dunnigan $600, Rep. Anthony Loubet $500, Rep. Jason Kyle $200 and Rep. Jon Hawkins $200."],
   links:[
+    {to:"rusty-cannon", rel:"Registered lobbyist: Rusty Cannon (2018–2024)", date:"2018\u20132024", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
     {to:"chase-everton", rel:"Lobbyist registered under this firm (state register)", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
     {to:"gc-uta-v-cox-2015", rel:"Plaintiff", date:"2015", rec:"Lawsuit backgrounder, as read on our page", url:"https://webercountyhive-coder.github.io/Transparency/utah-taxpayers-association.html"},
     {to:"mark-buchi", rel:"Board member: Mark Buchi", rec:"Our pages", url:"https://weber-county-hive.github.io/Transparency/utah-taxpayers-association.html"},
@@ -7714,6 +7752,7 @@ const ENTRIES = [
 { id:"pacificorp", call:"EN 200.111", type:"org", name:"PacifiCorp",
   who:["Energy giver in our Money in politics tab: $453,150 reported (Contributions out, 2018-2026: sum of every individually itemized PacifiCorp/Rocky Mountain Power check recorded year by year. Includes a $2,500 check to Cox (8/13/2019) and a $1,500 check to Hemmert (8/23/2019) from a results page pulled 8/12/2026. Pre-2018 out of scope by decision.).", "Each amount comes from state campaign finance reports, as counted on our Ledger page linked below."],
   links:[
+    {to:"thom-carter", rel:"Registered lobbyist: Thomas Carter (since 2022)", date:"2022\u2013", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
     {to:"casey-snider", rel:"Gave $1,000 to Rep. Casey Snider (2023–2024)", date:"2023\u20132024", rec:"Rep. Casey Snider campaign DEX exports", url:"https://disclosures.utah.gov/"},
     {to:"mike-mckell", rel:"Gave $1,500 to Sen. Mike McKell (2023–2025)", date:"2023\u20132025", rec:"Sen. Mike McKell campaign DEX exports", url:"https://disclosures.utah.gov/"},
     {to:"utah-psc", rel:"Facebook renewable contract approved by the PSC (2016)", date:"2016", rec:"PSC Docket 16-035-27, as cited on our page", url:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-meta-eagle-mountain.html"},
@@ -7905,6 +7944,7 @@ const ENTRIES = [
 { id:"utah-petroleum-association-pac", call:"EN 200.121", type:"org", name:"Utah Petroleum Association PAC",
   who:["Energy giver in our Money in politics tab: $146,600 reported (Expenditures out, 2020-2026, from the PAC's full DEX export (2026 partial year). Contributions in over the same period: $191,120.).", "Each amount comes from state campaign finance reports, as counted on our Ledger page linked below."],
   links:[
+    {to:"rikki-hrenko-browning", rel:"Secretary/treasurer: Rikki Hrenko-Browning", date:"2019\u2013", rec:"State lobbyist register (our Oct. 27, 2026 copy); PAC ledger overview", url:R.lobby},
     {to:"hoang-nguyen", rel:"Gave $200 (1 payment, 2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
     {to:"troy-shelley", rel:"Gave $200 (1 payment, 2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
     {to:"raymond-ward", rel:"Gave $200 (1 payment, 2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
@@ -9616,6 +9656,7 @@ const ENTRIES = [
 { id:"utah-association-of-counties", call:"EN 200.271", type:"org", name:"Utah Association of Counties", np:true,
   who:["Association of Utah's county governments. It intervened in the dispute over whether counties have zoning jurisdiction over state trust (SITLA) land, and runs the STATS program that handles telecom tax filings ($3.2 billion in taxable assets in 2025)."],
   links:[
+    {to:"jake-garfield", rel:"Registered lobbyist \"Jake Garfield,\" 2020–2023 (name match)", date:"2020\u20132023", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby, check:true},
     {to:"sitla", rel:"Intervened in the dispute over county zoning of SITLA land", rec:"Our SITLA page", url:"https://weber-county-hive.github.io/Transparency/sitla-county-zoning-exemption.html"}],
   pages:[{t:"Transparency: SITLA county zoning exemption", u:"https://weber-county-hive.github.io/Transparency/sitla-county-zoning-exemption.html"}] },
 { id:"sitla", call:"EN 200.272", type:"org", name:"SITLA (School and Institutional Trust Lands Administration)",
@@ -9997,10 +10038,6 @@ const ENTRIES = [
   links:[
     {to:"gc-ogden-valley-v-tax-commission", rel:"Plaintiff in GC 002 against the Tax Commission", date:"2026", rec:"Court filings, as cited on our page", url:"https://webercountyhive-coder.github.io/GOVERNMENT-IN-COURT/ogden-valley-city-v-tax-commission.html"},
     {to:"janet-wampler", rel:"Mayor", rec:"Our case page", url:"https://webercountyhive-coder.github.io/GOVERNMENT-IN-COURT/ogden-valley-city-v-tax-commission.html"},
-    {to:"brandi-hammon", rel:"Incorporation sponsor", date:"2023–2024", rec:"Lt. Governor's Office hearing answers", url:"https://ltgovernor.utah.gov/wp-content/uploads/Ogden-Valley-First-Public-Hearing-Answers.pdf"},
-    {to:"shanna-francis", rel:"Incorporation sponsor", date:"2023–2024", rec:"Lt. Governor's Office hearing answers", url:"https://ltgovernor.utah.gov/wp-content/uploads/Ogden-Valley-First-Public-Hearing-Answers.pdf"},
-    {to:"jeannie-wendell", rel:"Incorporation sponsor", date:"2023–2024", rec:"Lt. Governor's Office hearing answers", url:"https://ltgovernor.utah.gov/wp-content/uploads/Ogden-Valley-First-Public-Hearing-Answers.pdf"},
-    {to:"powder-mountain", rel:"Outside the city boundary; the state study cut 84310 sales 20% for Powder Mountain", date:"Dec. 2023", rec:"Feasibility study, p. 26", url:"https://ltgovernor.utah.gov/wp-content/uploads/Ogden-Valley-Incorporation-Feasibility-Study-FINAL.pdf"},
     {to:"corbin-gordon", rel:"City attorney (pro bono on the appeal)", rec:"Our case page", url:"https://webercountyhive-coder.github.io/GOVERNMENT-IN-COURT/ogden-valley-city-v-tax-commission.html"}],
   pages:[{t:"Government in Court: Ogden Valley City v. Tax Commission", u:"https://webercountyhive-coder.github.io/GOVERNMENT-IN-COURT/ogden-valley-city-v-tax-commission.html"}] },
 { id:"gc-better-utah-v-mida", call:"EN 200.310", type:"org", name:"Case: Alliance for a Better Utah et al. v. MIDA et al. (GC 003)",
@@ -11722,6 +11759,7 @@ const ENTRIES = [
 { id:"gardner-policy-institute", call:"EN 200.465", type:"org", name:"Kem C. Gardner Policy Institute", np:true,
   who:["University of Utah research institute. Its April 2026 report counted 48 operating Utah data centers (about 920 MW); it also supplies Great Salt Lake data cited on Hive pages."],
   links:[
+    {to:"kem-gardner", rel:"Named for Kem C. Gardner", rec:"Kem C. Gardner Policy Institute, University of Utah", url:"https://gardner.utah.edu/"},
     {to:"gsl-strike-team", rel:"Runs the Great Salt Lake Strike Team", rec:"Our GSL page", url:"https://webercountyhive-coder.github.io/Great-Salt-Lake/weber-gsl-fact-vs-fiction.html"},
     {to:"utah-psc", rel:"Its data center report is cited alongside PSC rules", date:"2026", rec:"Our Data Centers page", url:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-statewide-power.html"}],
   pages:[{t:"Data Centers: statewide power", u:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-statewide-power.html"}] },
@@ -12012,12 +12050,43 @@ const ENTRIES = [
   who:["Trade association for Utah hospitals and health systems. Utah HOSPAC's statement of organization names it as the group the PAC represents."],
   links:[
     {to:"utah-hospac", rel:"Its PAC: Utah HOSPAC", date:"2008", rec:"HOSPAC statement of organization, filed with the Lieutenant Governor", url:"https://disclosures.utah.gov/"}],
+  pages:[] },
+{ id:"ulct", call:"EN 200.510", type:"org", name:"Utah League of Cities and Towns (ULCT)",
+  who:["Association of Utah cities and towns. A lobbying principal on the state register since at least 2013, with more than 20 registered lobbyists over that time; seven are active as of Oct. 27, 2026: Cameron Diehl, Karson Eilers, Justin Lee, Alexa Oldham, Roger Tew, Jared Tingey and Molly Wheeler."],
+  links:[
+    {to:"cameron-diehl", rel:"Registered lobbyist: Cameron Diehl (2014–present)", date:"2014\u2013present", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
+    {to:"karson-eilers", rel:"Registered lobbyist: Karson Eilers (2018–present)", date:"2018\u2013present", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
+    {to:"justin-lee-ulct", rel:"Registered lobbyist: Justin Lee (2021–present)", date:"2021\u2013present", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
+    {to:"alexa-oldham", rel:"Registered lobbyist: Alexa Oldham (2025–present)", date:"2025\u2013present", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
+    {to:"roger-tew", rel:"Registered lobbyist: Roger Tew (2013–present)", date:"2013\u2013present", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
+    {to:"jared-tingey", rel:"Registered lobbyist: Jared Tingey (2023–present)", date:"2023\u2013present", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
+    {to:"molly-wheeler", rel:"Registered lobbyist: Molly Wheeler (2021–present)", date:"2021\u2013present", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
+    {to:"david-stewart", rel:"Registered lobbyist: Justin Stewart (2013–2014)", date:"2013\u20132014", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby}],
+  pages:[] },
+{ id:"better-boundaries", call:"EN 200.511", type:"org", name:"Better Boundaries", np:true,
+  who:["Group behind Utah's 2018 independent redistricting initiative (Proposition 4). A lobbying principal on the state register since 2019; registered lobbyists include Spencer Stokes (2019–2022), Rebecca Chavez-Houck (2020), Adam Kolowich (2021–2022), David May (2023–2025), and Katherine Wright (2021–) and Bethany Crisp (2026–), both active as of Oct. 27, 2026. Its Action Fund registered Catherine Kanter (2019–2022)."],
+  links:[
+    {to:"rebecca-chavez-houck", rel:"Registered lobbyist: Rebecca Chavez-Houck (2020)", date:"2020", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
+    {to:"katherine-wright", rel:"Registered lobbyist: Katherine Wright (2021–present)", date:"2021\u2013present", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
+    {to:"bethany-crisp", rel:"Registered lobbyist: Bethany Crisp (2026–present)", date:"2026\u2013present", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
+    {to:"david-may", rel:"Registered lobbyist: David May (2023–2025)", date:"2023\u20132025", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
+    {to:"benjamin-rosenberg", rel:"Registered lobbyist: Benjamin Rosenberg (2019–2022)", date:"2019\u20132022", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
+    {to:"catherine-kanter", rel:"Registered lobbyist: Catherine Kanter (2019–2022)", date:"2019\u20132022", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
+    {to:"spencer-stokes", rel:"Registered lobbyist (2019–2022)", date:"2019\u20132022", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
+    {to:"adam-kolowich", rel:"Registered lobbyist (2021–2022)", date:"2021\u20132022", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby}],
   pages:[] }
 ];
 
 // Lobbying clients from the state lobbyist register (our Oct. 27, 2026 copy). active = registered then; ended = past registrations (years).
 const LOBBY_ASOF = "Oct. 27, 2026";
 const LOBBY = {
+"nate-blouin": [{"who": "Interwest Energy Alliance", "total": 1, "active": [], "ended": ["Interwest Energy Alliance (employer; 2020–2022)"]}],
+"heidi-balderree": [{"who": "Americans For Prosperity", "total": 1, "active": [], "ended": ["Americans for Prosperity Utah (2022–2023)"]}],
+"timothy-hawkes": [{"who": "Trout Unlimited", "total": 1, "active": [], "ended": ["Trout Unlimited (2013–2014)"]}],
+"rob-bishop": [{"who": "Bishop Consulting Group", "total": 4, "active": [], "ended": ["Ares Strategic Mining (2025)", "Bear River Water Conservancy District (2025)", "Duct-Aid LLC (2025)", "Utah Charter Network (2025)"]}],
+"jake-garfield": [{"who": "Utah Association of Counties", "total": 1, "active": [], "ended": ["Utah Association of Counties (2020–2023)"]}],
+"katherine-klossner": [{"who": "REH Company", "total": 1, "active": ["REH Company"], "ended": []}],
+"aimee-winder-newton": [{"who": "AWN Strategies", "total": 2, "active": ["Digital Childhood Institute", "Future of Life Institute"], "ended": []}],
 "justin-allen": [{
 "who": "J Y Allen Consulting",
 "total": 20,
