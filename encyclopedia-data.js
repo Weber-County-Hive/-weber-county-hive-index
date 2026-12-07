@@ -254,6 +254,8 @@ const ENTRIES = [
     "President and director, Utah Association of Realtors; Northern Wasatch Realtors president in 2016 (IRS 990)."
   ],
   links:[
+    {to:"healing-collective-utah", rel:"President of The Healing Collective Utah", date:"Aug. 26, 2025", rec:"Utah Division of Corporations entity record and Articles of Incorporation", url:"https://weber-county-hive.github.io/Unelected-Power/mike-ostermiller.html"},
+    {to:"nilson-foundation", rel:"President of the Nilson Foundation", date:"July 21, 2026", rec:"Utah Division of Corporations entity record and Articles of Incorporation", url:"https://weber-county-hive.github.io/Transparency/nilson-foundation.html"},
     {to:"nilson-homes", rel:"President of Nilson and Company Inc; member of Nilson land companies", rec:"Business registry (via OpenCorporates)", url:R.ocNilInv},
     {to:"utah-realtors", rel:"President and director", rec:"Business registry (via OpenCorporates)", url:"https://opencorporates.com/officers?q=JED+NILSON&jurisdiction_code=us_ut"},
     {to:"nwaor", rel:"Board member and 2016 president", date:"2011–2017", rec:"NWAOR IRS 990 filings", url:"https://projects.propublica.org/nonprofits/search?q=Northern+Wasatch+Association+of+Realtors"},
@@ -298,6 +300,8 @@ const ENTRIES = [
     "Treasurer and director of the Nilson Foundation (formed July 21, 2026)."
   ],
   links:[
+    {to:"healing-collective-utah", rel:"Treasurer of The Healing Collective Utah", date:"Aug. 26, 2025", rec:"Utah Division of Corporations entity record and Articles of Incorporation; his 2026 MIDA financial disclosure", url:"https://weber-county-hive.github.io/Unelected-Power/mike-ostermiller.html"},
+    {to:"nilson-foundation", rel:"Treasurer, registered agent and incorporator of the Nilson Foundation", date:"July 21, 2026", rec:"Utah Division of Corporations entity record and Articles of Incorporation", url:"https://weber-county-hive.github.io/Transparency/nilson-foundation.html"},
     {to:"dominion-energy-pac", rel:"Registered lobbyist for Dominion Energy Corporation", date:"2012\u20132025", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
     {to:"gc-nwaor-2013", rel:"Co-defendant; dismissed on statute of limitations", date:"2013", rec:"Court record, as read on our Ledger page", url:"https://webercountyhive-coder.github.io/-weber-county-hive-ledger/realestate.html"},
     {to:"steve-hiatt", rel:"Hiatt lobbies for KKOS Lawyers (Ostermiller's firm) and now holds several of Ostermiller's former clients", rec:"State lobbyist register", url:R.lobby},
@@ -313,6 +317,8 @@ const ENTRIES = [
 { id:"cal-musselman", call:"EN 100.12", type:"person", name:"Sen. Cal Musselman", aka:"Calvin R. Musselman; Calvin R. Musselman",
   who:["Utah House (HD9) from 2019; Utah Senate from 2025. Lives in West Haven.","Realtor; Northern Wasatch Realtors president 2008; Utah Association of Realtors president 2013.","Republican, Utah Senate District 4 (Davis, Weber).","In the Legislature since Jan. 1, 2019, about 8 years; seat next on the ballot in 2028."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $400 (2 payments, 2024–2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $1,000 (2 payments, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-intlaw", rel:"Chair, Law Enforcement and Criminal Justice Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTLAW"},
     {to:"leg-sstbus", rel:"Member, Senate Business and Labor Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTBUS"},
     {to:"leg-appecd", rel:"Senate Chair, Economic and Community Development Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPECD"},
@@ -466,8 +472,19 @@ const ENTRIES = [
   pages:[P.na, {t:"Transparency: The Checkbox", u:"https://weber-county-hive.github.io/Transparency/weber-hive-at-risk-checkbox.html"},{t:"Surveillance: What Changed Since September, and What Didn't", u:"https://weber-county-hive.github.io/Surveillance/weber-hive-what-changed.html"},{t:"Transparency: 90 Days to Leave, 1,000 Days to Be Heard: Weber County's ICE Agreement", u:"https://weber-county-hive.github.io/Transparency/weber-county-ice-agreement.html"},{t:"The Ledger: The Housing Authority Loop", u:"https://weber-county-hive.github.io/-weber-county-hive-ledger/weber-housing-authority.html"},{t:"Audits: Weber County Audit Committee Policy — 2026 Revision", u:"https://weber-county-hive.github.io/audits/weber-hive-audit-committee-policy.html"},{t:"Transparency: Weber Housing Authority", u:"https://weber-county-hive.github.io/Transparency/weber-housing-authority.html"},{t:"Transparency: Every Weber County Property Tax Increase Since 2019", u:"https://weber-county-hive.github.io/Transparency/weber-county-tax-increases-since-2019.html"}] },
 
 { id:"casey-snider", call:"EN 100.21", type:"person", name:"Rep. Casey Snider",
-  who:["Utah House member (Paradise).","Officer of NUPAC (Northern Utah Legislative PAC)."],
+  who:["Campaign receipts in DEX exports, 2023–2026: $131,081 from 199 contributions. Largest givers: Utah Association of Realtors $12,500; Scott Sandall Campaign Fund $9,000; Utah Film Studios $5,000; UCU PAC $5,000; Encode AI Corp $4,000.", "Utah House member (Paradise).","Officer of NUPAC (Northern Utah Legislative PAC)."],
   links:[
+    {to:"utah-medical-pac", rel:"Gave $1,000 (2024–2025)", date:"2024\u20132025", rec:"Rep. Casey Snider campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"pacificorp", rel:"Gave $1,000 (2023–2024)", date:"2023\u20132024", rec:"Rep. Casey Snider campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"steve-hiatt", rel:"Gave $1,000 (2023–2026)", date:"2023\u20132026", rec:"Rep. Casey Snider campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"utah-bankers-association", rel:"Gave $1,350 (2024–2025)", date:"2024\u20132025", rec:"Rep. Casey Snider campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"spencer-cox", rel:"Gave $2,000 (2024)", date:"2024", rec:"Rep. Casey Snider campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Gave $2,000 (2024–2025)", date:"2024\u20132025", rec:"Rep. Casey Snider campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"lincoln-hill-pac", rel:"Gave $2,500 (2023–2026)", date:"2023\u20132026", rec:"Rep. Casey Snider campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"utah-rural-electric-pac", rel:"Gave $3,000 (2024–2025)", date:"2024\u20132025", rec:"Rep. Casey Snider campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"utah-realtors", rel:"Gave $12,500 (2023–2025)", date:"2023\u20132025", rec:"Rep. Casey Snider campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $1,100 (4 payments, 2020–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $8,000 (4 payments, 2024–2026)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-appexe", rel:"Member, Executive Appropriations Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPEXE"},
     {to:"leg-intput", rel:"Member, Public Utilities, Energy, and Technology Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTPUT"},
     {to:"house-nrae", rel:"Member, House Natural Resources, Agriculture, and Environment Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTNAE"},
@@ -505,6 +522,9 @@ const ENTRIES = [
 { id:"ann-millner", call:"EN 100.22", type:"person", name:"Sen. Ann Millner",
   who:["Utah Senate member.","Officer of NUPAC."],
   links:[
+    {to:"mike-mckell", rel:"Gave $4,000 to Sen. Mike McKell (2023–2024)", date:"2023\u20132024", rec:"Sen. Mike McKell campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $2,200 (6 payments, 2021–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $5,000 (4 payments, 2022–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-intput", rel:"Member, Public Utilities, Energy, and Technology Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTPUT"},
     {to:"leg-spetra", rel:"Member, Senate Transportation, Public Utilities, Energy, and Technology Confirmation Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPETRA"},
     {to:"leg-sstedw", rel:"Chair, Senate Economic Development and Workforce Services Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTEDW"},
@@ -540,6 +560,7 @@ const ENTRIES = [
 { id:"mike-schultz", call:"EN 100.23", type:"person", name:"Speaker Mike Schultz",
   who:["Speaker of the Utah House.","Director of the Utah House Republican Election Committee PAC (2019, state registry)."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $24,000 (7 payments, 2024–2026)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"elect-mike-schultz-llc", rel:"Campaign entity: Elect Mike Schultz LLC", rec:"Campaign reports", url:"https://webercountyhive-coder.github.io/candidates2026/hd26-macpherson-finch.html"},
     {to:"leg-appexe", rel:"Member, Executive Appropriations Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPEXE"},
     {to:"house-nrae", rel:"Member, House Natural Resources, Agriculture, and Environment Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTNAE"},
@@ -622,6 +643,8 @@ const ENTRIES = [
     "Son of Melanie Gibson Wilcox and Roy Wilcox, which makes him Wayne Gibson's grandson and Kerry Gibson's nephew."
   ],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $1,000 (5 payments, 2021–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $3,000 (2 payments, 2024–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"major-brent-taylor-foundation", rel:"Board seat listed on his form", date:"2026", rec:"His disclosure forms, read on disclosures.utah.gov", url:"https://webercountyhive-coder.github.io/Utah-House/weber-hive-wilcox.html"},
     {to:"leg-spelpc", rel:"Member, Legislative Process Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPELPC"},
     {to:"leg-hstrul", rel:"Member, House Rules Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTRUL"},
@@ -696,6 +719,7 @@ const ENTRIES = [
 { id:"stuart-adams", call:"EN 100.32", type:"person", name:"Senate President Stuart Adams",
   who:["Utah Senate president (Layton).","Primary officer of the Adams Leadership PAC."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $4,500 (2 payments, 2022–2026)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-appsoc", rel:"Member, Social Services Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPSOC"},
     {to:"leg-inthhs", rel:"Member, Health and Human Services Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTHHS"},
     {to:"leg-appexe", rel:"Member, Executive Appropriations Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPEXE"},
@@ -760,6 +784,8 @@ const ENTRIES = [
 { id:"derek-brown", call:"EN 100.34", type:"person", name:"Derek Brown",
   who:["Utah attorney general. Our research database lists him as founder of Lincoln Hill Partners PAC."],
   links:[
+    {to:"mike-mckell", rel:"Gave $1,000 to Sen. Mike McKell (2023)", date:"2023", rec:"Sen. Mike McKell campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $1,500 (3 payments, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"silicon-slopes-commons", rel:"Registered lobbyist for Silicon Slopes Commons", date:"2020\u20132021", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
     {to:"utah-technology-council", rel:"Registered lobbyist for Utah Technology Council", date:"2018\u20132020", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
     {to:"gc-caged-bird-v-brown", rel:"Defendant, as attorney general", date:"2026", rec:"Court order, Sept. 15, 2026", url:"https://webercountyhive-coder.github.io/Education/weber-hive-book-removal-process.html"},
@@ -826,6 +852,7 @@ const ENTRIES = [
 { id:"dan-hemmert", call:"EN 100.37", type:"person", name:"Dan Hemmert",
   who:["Former state senator (2016–2021), former GO Utah director, now MIDA executive director.","Married to Natalie Suzanne Hemmert, a Ferry granddaughter (Dave Stewart obituary, 2016)."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $500 (1 payment, 2020)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
     {to:"union-pacific-railroad", rel:"Registered lobbyist for Union Pacific Railroad", date:"2023\u20132026", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
     {to:"zions-bank", rel:"Registered lobbyist for Zions Bancorporation and it's subsidiaries", date:"2023\u20132026", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
     {to:"dakota-pacific-real-estate", rel:"Managing director 2012–2015; later a lobbying client", rec:"Lobbyist register; his file", url:"https://weber-county-hive.github.io/Unelected-Power/dan-hemmert.html"},
@@ -885,6 +912,7 @@ const ENTRIES = [
 { id:"david-shallenberger", call:"EN 100.41", type:"person", name:"Rep. David Shallenberger",
   who:["Utah House District 58. His wife, Lara, is a Ferry granddaughter."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $250 (1 payment, 2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"utah-privacy-commission", rel:"Primary sponsor of H.B. 450 (2026), which restructured the commission and made the annual privacy report a protected record", date:"2026", rec:"H.B. 450 enrolled text, as read on our page", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-privacy-report-hb450.html"},
     {to:"house-nrae", rel:"Member, House Natural Resources, Agriculture, and Environment Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTNAE"},
     {to:"leg-hstedw", rel:"Member, House Economic Development and Workforce Services Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTEDW"},
@@ -925,6 +953,8 @@ const ENTRIES = [
 { id:"jerry-stevenson", call:"EN 100.45", type:"person", name:"Sen. Jerry Stevenson",
   who:["Utah Senate (R-Layton); Layton mayor 1994–2006.","MIDA board vice chair, on the board since 2008 (Hive research, June 2026). Owns J&J Nursery and Garden Center.","His son is Jed Stevenson (Salt Lake Tribune, 2016)."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $2,300 (6 payments, 2020–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $2,500 (2 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"davis-county-republican-party", rel:"Received $1,000", date:"2026", rec:"Campaign filing, as read on our page", url:"https://webercountyhive-coder.github.io/candidates2026/hd16-stevenson-treasure.html"},
     {to:"leg-inthhs", rel:"Member, Health and Human Services Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTHHS"},
     {to:"leg-spehhs", rel:"Member, Senate Health and Human Services Confirmation Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEHHS"},
@@ -1000,6 +1030,8 @@ const ENTRIES = [
 { id:"kirk-cullimore", call:"EN 100.49", type:"person", name:"Kirk Cullimore",
   who:["Named on Hive pages as Sen. Kirk Cullimore.", "Appears on 48 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $1,500 (4 payments, 2022–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $2,500 (2 payments, 2024–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"utah-privacy-commission", rel:"Senate sponsor of H.B. 450 (2026)", date:"2026", rec:"H.B. 450 enrolled text", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-privacy-report-hb450.html"},
     {to:"elevate-pac", rel:"Named as a target of Elevate PAC's 2025 recruiting partnership (KSL)", date:"2025", rec:"KSL, July 29, 2025, as cited on our page", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/before-the-ballot.html"},
     {to:"beehive-development-agency", rel:"Primary sponsor of S.B. 337 (2025), the Beehive Development Agency bill", date:"2025", rec:"Utah Legislature", url:"https://webercountyhive-coder.github.io/Unelected-Power/who-decides-part-3-mida.html"},
@@ -1057,6 +1089,7 @@ const ENTRIES = [
 { id:"brady-brammer", call:"EN 100.51", type:"person", name:"Brady Brammer",
   who:["Utah Senate District 21 (Highland, Utah County) since January 2025; Utah House 2019–2025. Attorney.", "His campaign got $7,000 from the Doers Network in 2026 ($2,000 Apr. 27 and $5,000 June 4); his wife, Nicki Brammer, chairs its Utah County board."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $5,750 (6 payments, 2024–2026)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-appcri", rel:"Senate Chair, Criminal Justice Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPCRI"},
     {to:"leg-appgen", rel:"Member, General Government Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPGEN"},
     {to:"leg-intgoc", rel:"Member, Government Operations Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTGOC"},
@@ -1088,6 +1121,8 @@ const ENTRIES = [
 { id:"lincoln-fillmore", call:"EN 100.52", type:"person", name:"Lincoln Fillmore",
   who:["Utah state senator.", "Two-way money with the Lincoln Hill PACs: Lincoln Hill Partners PAC gave his campaign $4,000 in 2026 ($1,500 July 18; $2,500 Aug. 4), and his campaign gave Lincoln Hill PAC $1,500 in 2023 (July 5 and Dec. 27)."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $1,800 (6 payments, 2020–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $3,000 (4 payments, 2023–2026)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-sstedu", rel:"Member, Senate Education Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTEDU"},
     {to:"leg-intrev", rel:"Member, Revenue and Taxation Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTREV"},
     {to:"leg-spelpc", rel:"Chair, Legislative Process Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPELPC"},
@@ -1124,6 +1159,8 @@ const ENTRIES = [
 { id:"jordan-teuscher", call:"EN 100.53", type:"person", name:"Jordan Teuscher",
   who:["Named on Hive pages as Rep. Jordan Teuscher.", "Appears on 26 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $900 (3 payments, 2023–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $1,600 (2 payments, 2023–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"elevate-pac", rel:"Named as a target of Elevate PAC's 2025 recruiting partnership (KSL)", date:"2025", rec:"KSL, July 29, 2025, as cited on our page", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/before-the-ballot.html"},
     {to:"leg-hsteth", rel:"Member, House Ethics Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTETH"},
     {to:"leg-hstpol", rel:"Member, House Political Subdivisions Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTPOL"},
@@ -1172,6 +1209,8 @@ const ENTRIES = [
 { id:"jefferson-moss", call:"EN 100.55", type:"person", name:"Jefferson Moss",
   who:["Non-voting MIDA board member as head of the Governor's Office of Economic Opportunity (Hive research, June 2026).", "Named on Hive pages as Rep. Jefferson Moss.", "Appears on 22 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $2,200 (5 payments, 2020–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $3,000 (3 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"nucleus-institute", rel:"CEO of the Nucleus Institute", rec:"Our UIPA explainer", url:"https://webercountyhive-coder.github.io/UIPA/weber-hive-uipa-explainer.html"},
     {to:"energy-research-board", rel:"Member, Utah Energy Research Board", date:"2025", rec:"Energy Research Board minutes, Nov. 12, 2025", url:"https://webercountyhive-coder.github.io/Nuclear-Energy/consortium-and-people.html"},
     {to:"nuclear-energy-consortium", rel:"Member, Nuclear Energy Consortium", date:"2026", rec:"Office of Energy Development member page, Oct. 19, 2026", url:"https://webercountyhive-coder.github.io/Nuclear-Energy/consortium-and-people.html"},
@@ -1197,6 +1236,7 @@ const ENTRIES = [
 { id:"jill-koford", call:"EN 100.56", type:"person", name:"Jill Koford",
   who:["Named on Hive pages as Rep. Jill Koford.", "Appears on 18 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $1,100 (2 payments, 2022–2026)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"elevate-pac", rel:"Named as a target of Elevate PAC's 2025 recruiting partnership (KSL)", date:"2025", rec:"KSL, July 29, 2025, as cited on our page", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/before-the-ballot.html"},
     {to:"leg-intrev", rel:"Member, Revenue and Taxation Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTREV"},
     {to:"house-nrae", rel:"Member, House Natural Resources, Agriculture, and Environment Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTNAE"},
@@ -1217,6 +1257,8 @@ const ENTRIES = [
 { id:"scott-sandall", call:"EN 100.57", type:"person", name:"Scott Sandall",
   who:["Named on Hive pages as Sen. Scott Sandall.", "Appears on 20 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $1,800 (6 payments, 2020–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $2,000 (3 payments, 2022–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-sstgop", rel:"Member, Senate Government Operations and Political Subdivisions Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTGOP"},
     {to:"leg-spegov", rel:"Member, Senate Government Operations Confirmation Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEGOV"},
     {to:"leg-spelpc", rel:"Member, Legislative Process Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPELPC"},
@@ -1253,6 +1295,8 @@ const ENTRIES = [
 { id:"todd-weiler", call:"EN 100.58", type:"person", name:"Todd Weiler",
   who:["Utah state senator; co-chair of the Judiciary Interim Committee; drafting a 2027 Judicial Conduct Commission bill.", "Bills and outcomes: floor sponsor of H.B. 392 (2017), which created the Air Quality Policy Advisory Board (passed); that board was undone by H.B. 373 (2024). Primary sponsor of S.B. 12 (2026), which extended sunset dates on 30+ programs but not the core environmental laws (passed; graded F). Primary sponsor of S.B. 107 (2024), election process (passed). The only Senate no vote on H.B. 2001 (2025), the union-law repeal.", "Money: the Senate GOP caucus PAC (URSCC) gave his campaign $62,500 (7 gifts, 2022–May 2026), tied for its largest; gets checks from 7 of the 9 energy sources in our Energy ledger."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $1,700 (6 payments, 2020–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $5,000 (6 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-appsoc", rel:"Member, Social Services Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPSOC"},
     {to:"leg-spehhs", rel:"Member, Senate Health and Human Services Confirmation Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEHHS"},
     {to:"leg-sstbus", rel:"Member, Senate Business and Labor Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTBUS"},
@@ -1289,6 +1333,8 @@ const ENTRIES = [
 { id:"jason-kyle", call:"EN 100.59", type:"person", name:"Jason Kyle",
   who:["Named on Hive pages as Rep. Jason Kyle.", "Appears on 16 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $600 (3 payments, 2023–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $700 (2 payments, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"ucu-pac", rel:"Top donor: Utah Credit Union PAC", date:"2026", rec:"Weber 2026 voter guide", url:"https://webercountyhive-coder.github.io/candidates2026/weber-2026-voter-guide.html"},
     {to:"leg-intrev", rel:"Member, Revenue and Taxation Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTREV"},
     {to:"leg-appecd", rel:"Member, Economic and Community Development Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPECD"},
@@ -1309,6 +1355,7 @@ const ENTRIES = [
 { id:"ken-ivory", call:"EN 100.60", type:"person", name:"Ken Ivory",
   who:["Named on Hive pages as Rep. Ken Ivory.", "Appears on 11 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $2,000 (4 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"elevate-pac", rel:"Named as a target of Elevate PAC's 2025 recruiting partnership (KSL)", date:"2025", rec:"KSL, July 29, 2025, as cited on our page", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/before-the-ballot.html"},
     {to:"leg-intbus", rel:"Member, Business and Labor Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTBUS"},
     {to:"leg-apptif", rel:"Member, Transportation and Infrastructure Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPTIF"},
@@ -1334,6 +1381,8 @@ const ENTRIES = [
 { id:"wayne-harper", call:"EN 100.61", type:"person", name:"Wayne Harper",
   who:["Named on Hive pages as Sen. Wayne Harper.", "Appears on 13 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $600 (2 payments, 2023–2024)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $2,000 (2 payments, 2024–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-appcri", rel:"Member, Criminal Justice Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPCRI"},
     {to:"leg-spetra", rel:"Chair, Senate Transportation, Public Utilities, Energy, and Technology Confirmation Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPETRA"},
     {to:"leg-speret", rel:"Chair, Senate Retirement and Independent Entities Confirmation Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPERET"},
@@ -1363,8 +1412,15 @@ const ENTRIES = [
     {to:"senate-rev-tax", rel:"Member", rec:"Committee minutes, Feb. 11, 2026", url:R.uta}],
   pages:[{t:"Transparency: The 2026 Amendments, Part 4: Who decides, and words to know", u:"https://weber-county-hive.github.io/Transparency/utah-amendments-2026-part-4.html"},{t:"Utah House: Rep. Kay J. Christofferson — Utah House Directory", u:"https://weber-county-hive.github.io/Utah-House/weber-hive-christofferson.html"},{t:"Taxation: S.B. 20: The 2022 Telecom Tax Change Analysts Estimated Could Shift $19 Million a Year", u:"https://weber-county-hive.github.io/Taxation/utah-sb20-telecom-tax-shift.html"},{t:"PIDS Utah: Housing Promises vs. the Record", u:"https://weber-county-hive.github.io/PIDS-Utah/housing-promises-vs-record.html"},{t:"Referendum: Two Referendums, Zero Votes: How Utah's Biggest Development Deals Have Escaped the Ballot", u:"https://webercountyhive-coder.github.io/referendum/pid-mida-referendums-blocked.html"},{t:"PAC Files: Utah Republican Senate Campaign Committee", u:"https://weber-county-hive.github.io/pac/utah-republican-senate-campaign-committee.html"},{t:"Committees: The Committees That Decide Whether ALPR Gets Oversight", u:"https://weber-county-hive.github.io/committees/weber-hive-committee-alpr-oversight.html"},{t:"Candidates 2026: Case File: Koford vs. Hernandez — Senate District 5", u:"https://weber-county-hive.github.io/candidates2026/sd5-koford-hernandez.html"},{t:"Utah House: Rep. Karianne Lisonbee — Utah House Directory", u:"https://weber-county-hive.github.io/Utah-House/weber-hive-lisonbee.html"},{t:"Transparency: Who Sits at the Utah Taxpayers Association's Table", u:"https://weber-county-hive.github.io/Transparency/utah-taxpayers-association.html"},{t:"Taxation: Tax Cuts and Tax Increases: What Utah's Legislature Passed, 2015–2026", u:"https://weber-county-hive.github.io/Taxation/utah-tax-cuts-and-increases.html"},{t:"Bill Tracker: CASE 2026-197 — S.B. 197, Transportation Funding and Governance Amendments", u:"https://weber-county-hive.github.io/Bill-Tracker/weber-hive-sb197.html"},{t:"The Ledger: Energy Overlap, PAC Officers and Confirmed Oil Money", u:"https://weber-county-hive.github.io/-weber-county-hive-ledger/ledger-energy-overlap-pac-officers.html"}, {t:"Substack: ", u:"https://webercountyhive.substack.com/p/sb-20-the-2022-telecom-tax-change"}] },
 { id:"calvin-roberts", call:"EN 100.62", type:"person", name:"Calvin Roberts",
-  who:["Named on Hive pages as Rep. Calvin Roberts.", "Appears on 10 Hive pages, listed below. Connections are added to this card as we document them."],
+  who:["Campaign receipts in DEX exports, 2024–2026: $113,950 from 87 contributions. Largest givers: House Speaker Leadership PAC $3,500; H3 PAC $2,000; Utah Association of Realtors $2,000; Lincoln Hill Partners PAC $2,000; Utah Bankers Association $1,500. The exports also list $75,000 from Calvin Roberts himself.", "Named on Hive pages as Rep. Calvin Roberts.", "Appears on 10 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
+    {to:"bridger-bolinder", rel:"Gave $1,000 (2026)", date:"2026", rec:"Calvin Roberts campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"utah-rural-electric-pac", rel:"Gave $1,000 (2025)", date:"2025", rec:"Calvin Roberts campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"utah-bankers-association", rel:"Gave $1,500 (2024–2025)", date:"2024\u20132025", rec:"Calvin Roberts campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"lincoln-hill", rel:"Gave $2,000 (2025)", date:"2025", rec:"Calvin Roberts campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"utah-realtors", rel:"Gave $2,000 (2025)", date:"2025", rec:"Calvin Roberts campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"speaker-pac", rel:"Gave $3,500 (2024–2025)", date:"2024\u20132025", rec:"Calvin Roberts campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $500 (1 payment, 2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-hstrul", rel:"Member, House Rules Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTRUL"},
     {to:"leg-intgoc", rel:"Chair, Government Operations Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTGOC"},
     {to:"leg-apptif", rel:"Member, Transportation and Infrastructure Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPTIF"},
@@ -1389,6 +1445,8 @@ const ENTRIES = [
 { id:"evan-vickers", call:"EN 100.64", type:"person", name:"Evan Vickers",
   who:["Named on Hive pages as Sen. Evan Vickers.", "Appears on 5 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $2,500 (5 payments, 2020–2024)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $2,000 (2 payments, 2022–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-sstgop", rel:"Member, Senate Government Operations and Political Subdivisions Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTGOP"},
     {to:"leg-spegov", rel:"Member, Senate Government Operations Confirmation Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEGOV"},
     {to:"leg-spemcg", rel:"Chair, Medical Cannabis Governance Structure Working Group", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEMCG"},
@@ -1432,6 +1490,7 @@ const ENTRIES = [
 { id:"trevor-lee", call:"EN 100.66", type:"person", name:"Trevor Lee",
   who:["Named on Hive pages as Rep. Trevor Lee.", "Appears on 12 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $500 (1 payment, 2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"rf-harrisville-2024-bond", rel:"House sponsor of S.B. 153 (2026)", rec:"Our Referendum Docket page", url:"https://webercountyhive-coder.github.io/referendum/harrisville-2024-bond-petition.html"},
     {to:"h3-pac", rel:"Got $750 from it, per its state reports", rec:"The Ledger: The Biggest Donors, So Far", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/biggest-donors-flip.html"},
     {to:"lincoln-hill-pac", rel:"Got $300 from it, per its state reports", rec:"The Ledger: The Biggest Donors, So Far", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/biggest-donors-flip.html"},
@@ -1445,6 +1504,8 @@ const ENTRIES = [
 { id:"karianne-lisonbee", call:"EN 100.67", type:"person", name:"Karianne Lisonbee",
   who:["Named on Hive pages as Rep. Karianne Lisonbee.", "Appears on 14 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $600 (2 payments, 2023–2024)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $2,000 (2 payments, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-intedu", rel:"Member, Education Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTEDU"},
     {to:"leg-appcri", rel:"Member, Criminal Justice Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPCRI"},
     {to:"leg-hstedu", rel:"Member, House Education Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTEDU"},
@@ -1467,6 +1528,7 @@ const ENTRIES = [
 { id:"stephanie-gricius", call:"EN 100.68", type:"person", name:"Stephanie Gricius",
   who:["Named on Hive pages as Rep. Stephanie Gricius.", "Appears on 14 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $1,500 (3 payments, 2024–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-appsoc", rel:"Member, Social Services Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPSOC"},
     {to:"leg-inthhs", rel:"Member, Health and Human Services Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTHHS"},
     {to:"leg-hsthhs", rel:"Member, House Health and Human Services Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTHHS"},
@@ -1485,6 +1547,8 @@ const ENTRIES = [
 { id:"chris-wilson", call:"EN 100.69", type:"person", name:"Chris Wilson",
   who:["Named on Hive pages as Sen. Chris Wilson.", "Appears on 6 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $900 (4 payments, 2023–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $4,750 (5 payments, 2022–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-sstedu", rel:"Member, Senate Education Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTEDU"},
     {to:"leg-intrev", rel:"Member, Revenue and Taxation Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTREV"},
     {to:"leg-appexe", rel:"Member, Executive Appropriations Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPEXE"},
@@ -1531,6 +1595,7 @@ const ENTRIES = [
 { id:"tiara-auxier", call:"EN 100.71", type:"person", name:"Tiara Auxier",
   who:["Named on Hive pages as Rep. Tiara Auxier.", "Appears on 13 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $200 (1 payment, 2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-intedu", rel:"Member, Education Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTEDU"},
     {to:"leg-appped", rel:"Member, Public Education Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPPED"},
     {to:"leg-hstedu", rel:"Member, House Education Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTEDU"},
@@ -1597,6 +1662,7 @@ const ENTRIES = [
 { id:"anthony-loubet", call:"EN 100.75", type:"person", name:"Anthony Loubet",
   who:["Named on Hive pages as Rep. Anthony Loubet.", "Appears on 11 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $1,500 (3 payments, 2024–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"elevate-pac", rel:"Named as a target of Elevate PAC's 2025 recruiting partnership (KSL)", date:"2025", rec:"KSL, July 29, 2025, as cited on our page", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/before-the-ballot.html"},
     {to:"leg-hstgoc", rel:"Member, House Government Operations Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTGOC"},
     {to:"leg-appgen", rel:"Vice Chair, General Government Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPGEN"},
@@ -1625,6 +1691,8 @@ const ENTRIES = [
 { id:"paul-cutler", call:"EN 100.76", type:"person", name:"Paul Cutler",
   who:["Named on Hive pages as Rep. Paul Cutler.", "Appears on 8 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $400 (2 payments, 2024–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $1,000 (1 payment, 2022)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-hstgoc", rel:"Member, House Government Operations Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTGOC"},
     {to:"leg-appgen", rel:"Member, General Government Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPGEN"},
     {to:"leg-intgoc", rel:"Member, Government Operations Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTGOC"},
@@ -1641,6 +1709,8 @@ const ENTRIES = [
 { id:"luz-escamilla", call:"EN 100.77", type:"person", name:"Luz Escamilla",
   who:["Named on Hive pages as Sen. Luz Escamilla.", "Appears on 7 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $2,300 (6 payments, 2020–2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $750 (1 payment, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-appsoc", rel:"Member, Social Services Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPSOC"},
     {to:"leg-spelpc", rel:"Member, Legislative Process Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPELPC"},
     {to:"leg-inthhs", rel:"Member, Health and Human Services Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTHHS"},
@@ -1685,6 +1755,7 @@ const ENTRIES = [
 { id:"katy-hall", call:"EN 100.78", type:"person", name:"Katy Hall",
   who:["Named on Hive pages as Rep. Katy Hall.", "Appears on 9 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $1,350 (3 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"tava-town-llc", rel:"Listed Tava Town LLC in January 2026, not in July", date:"2026", rec:"Her disclosure forms, as read on our page", url:"https://webercountyhive-coder.github.io/candidates2026/weber-2026-voter-guide.html"},
     {to:"leg-inthhs", rel:"Chair, Health and Human Services Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTHHS"},
     {to:"leg-intlaw", rel:"Member, Law Enforcement and Criminal Justice Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTLAW"},
@@ -1718,6 +1789,8 @@ const ENTRIES = [
 { id:"ariel-defay", call:"EN 100.80", type:"person", name:"Ariel Defay",
   who:["Named on Hive pages as Rep. Ariel Defay.", "Appears on 8 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $400 (2 payments, 2024–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $1,500 (3 payments, 2024–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-intedu", rel:"Member, Education Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTEDU"},
     {to:"leg-apphed", rel:"Member, Higher Education Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPHED"},
     {to:"leg-hstedu", rel:"Vice Chair, House Education Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTEDU"},
@@ -1737,6 +1810,7 @@ const ENTRIES = [
 { id:"keven-stratton", call:"EN 100.81", type:"person", name:"Keven Stratton",
   who:["Named on Hive pages as Sen. Keven Stratton.", "Appears on 14 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $1,600 (6 payments, 2020–2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-appsoc", rel:"Senate Chair, Social Services Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPSOC"},
     {to:"leg-spegov", rel:"Member, Senate Government Operations Confirmation Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEGOV"},
     {to:"leg-inthhs", rel:"Member, Health and Human Services Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTHHS"},
@@ -1767,6 +1841,8 @@ const ENTRIES = [
 { id:"candice-pierucci", call:"EN 100.82", type:"person", name:"Candice Pierucci",
   who:["Utah House Majority Whip; officer of the House Republican Election Committee (state PAC registration).", "Named on Hive pages as Rep. Candice Pierucci.", "Appears on 5 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $800 (4 payments, 2022–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $2,100 (3 payments, 2022–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-hstgoc", rel:"Member, House Government Operations Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTGOC"},
     {to:"leg-spelpc", rel:"Member, Legislative Process Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPELPC"},
     {to:"leg-appexe", rel:"Member, Executive Appropriations Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPEXE"},
@@ -1806,6 +1882,8 @@ const ENTRIES = [
 { id:"carl-albrecht", call:"EN 100.85", type:"person", name:"Carl Albrecht",
   who:["Named on Hive pages as Rep. Carl Albrecht.", "Appears on 5 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $2,400 (8 payments, 2020–2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $1,250 (2 payments, 2022–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-intput", rel:"Member, Public Utilities, Energy, and Technology Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTPUT"},
     {to:"leg-speswd", rel:"Member, Legislative Water Development Commission", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPESWD"},
     {to:"leg-appnae", rel:"Member, Natural Resources, Agriculture, and Environmental Quality Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPNAE"},
@@ -1920,6 +1998,7 @@ const ENTRIES = [
 { id:"steve-hiatt", call:"EN 100.92", type:"person", name:"Steve Hiatt",
   who:["Former Kaysville mayor; past president of the Utah League of Cities and Towns.", "Registered lobbyist since Sept. 19, 2018 (The Hiatt Group LLC, 25 outside clients including Clearfield City).", "Doers Network Davis County board member."],
   links:[
+    {to:"casey-snider", rel:"Gave $1,000 to Rep. Casey Snider (2023–2026)", date:"2023\u20132026", rec:"Rep. Casey Snider campaign DEX exports", url:"https://disclosures.utah.gov/"},
     {to:"mike-ostermiller", rel:"Hiatt is registered to lobby for KKOS Lawyers, Ostermiller's law firm; they also share past clients (State Farm, Pfizer, WGU, Ticketmaster)", rec:"State lobbyist register", url:R.lobby},
     {to:"doers-network", rel:"Davis County board member", rec:"doersnetwork.org", url:R.doers},
     {to:"tamara-tran", rel:"Preceded her as Kaysville mayor; endorsed her Senate campaign", rec:"Doers Network case file", url:R.doers},
@@ -1987,6 +2066,7 @@ const ENTRIES = [
 { id:"adam-gardiner", call:"EN 100.100", type:"person", name:"Adam Gardiner",
   who:["Principal, ASG Consulting (lobbying); former Salt Lake County recorder and state legislator.", "Doers Network Salt Lake County board member."],
   links:[
+    {to:"mike-mckell", rel:"Gave $2,000 to Sen. Mike McKell (2024–2025)", date:"2024\u20132025", rec:"Sen. Mike McKell campaign DEX exports", url:"https://disclosures.utah.gov/"},
     {to:"domo-inc", rel:"Registered lobbyist for DOMO", date:"2021\u20132022", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
     {to:"salt-lake-board-of-realtors", rel:"Got $4,000 from it, per its state reports", rec:"The Ledger: Real Estate Money", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/realestate.html"},
     {to:"doers-network", rel:"Salt Lake County board member", rec:"doersnetwork.org", url:R.doers}],
@@ -2129,6 +2209,8 @@ const ENTRIES = [
 { id:"brad-wilson", call:"EN 100.116", type:"person", name:"Brad Wilson",
   who:["Former Utah House speaker (Kaysville; left the Legislature Nov. 2023); Davis County developer.", "CEO and vice chair of the 2034 Organizing Committee; chairs its Impact & Legacy Committee, where Abby Osborne is a member.", "As speaker, joined Gov. Cox, Stuart Adams and the Salt Lake City mayor in naming the bid committee's board officers (June 2021)."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $3,000 (3 payments, 2020–2022)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $3,000 (2 payments, 2022)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"wilson-leadership-pac", rel:"His leadership PAC: Wilson Leadership PAC", rec:"Utah PAC registration", url:"https://weber-county-hive.github.io/candidates2026/hd27-loubet-oates.html"},
     {to:"arda-roc-pac", rel:"Got $500 from it, per its state reports", rec:"State PAC reports (disclosures.utah.gov)", url:"https://disclosures.utah.gov/Search/PublicSearch"},
     {to:"hf-sinclair-pac", rel:"Got $1,500 from it, per its state reports", rec:"State PAC reports (disclosures.utah.gov)", url:"https://disclosures.utah.gov/Search/PublicSearch"},
@@ -2175,8 +2257,24 @@ const ENTRIES = [
     {to:"slc-2034", rel:"Sport & Venue Committee member", rec:"2034 Organizing Committee committee lists (May 13, 2025)", url:R.oly2034Cmte}],
   pages:[] },
 { id:"mike-mckell", call:"EN 100.120", type:"person", name:"Sen. Mike McKell", aka:"Michael K. McKell",
-  who:["Utah state senator; member of the 2034 Organizing Committee's People & Compensation Committee and its steering committee.","Republican, Utah Senate District 25 (Utah).","In the Legislature since Jan. 1, 2013, about 14 years; seat next on the ballot in 2028."],
+  who:["Campaign receipts in DEX exports, 2023–2026: $254,004 from 295 contributions. Largest givers: Utah Republican Senate Campaign Committee $22,500; Consultus LLC $10,000; Reagan Outdoor Advertising $6,625; Lincoln Hill Partners $6,000; Energy Solutions $5,500.", "Utah state senator; member of the 2034 Organizing Committee's People & Compensation Committee and its steering committee.","Republican, Utah Senate District 25 (Utah).","In the Legislature since Jan. 1, 2013, about 14 years; seat next on the ballot in 2028."],
   links:[
+    {to:"central-utah-gop-house-pac", rel:"Gave $1,000 (2024)", date:"2024", rec:"Sen. Mike McKell campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"derek-brown", rel:"Gave $1,000 (2023)", date:"2023", rec:"Sen. Mike McKell campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"pacificorp", rel:"Gave $1,500 (2023–2025)", date:"2023\u20132025", rec:"Sen. Mike McKell campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"agpac", rel:"Gave $1,750 (2023–2025)", date:"2023\u20132025", rec:"Sen. Mike McKell campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"tourism-works-pac", rel:"Gave $1,750 (2023–2025)", date:"2023\u20132025", rec:"Sen. Mike McKell campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"adam-gardiner", rel:"Gave $2,000 (2024–2025)", date:"2024\u20132025", rec:"Sen. Mike McKell campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"utah-rural-electric-pac", rel:"Gave $2,000 (2023–2024)", date:"2023\u20132024", rec:"Sen. Mike McKell campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"fresh-air-pac", rel:"Gave $2,250 (2023–2025)", date:"2023\u20132025", rec:"Sen. Mike McKell campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Gave $2,500 (2023–2025)", date:"2023\u20132025", rec:"Sen. Mike McKell campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"utah-bankers-association", rel:"Gave $2,500 (2023–2026)", date:"2023\u20132026", rec:"Sen. Mike McKell campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"ann-millner", rel:"Gave $4,000 (2023–2024)", date:"2023\u20132024", rec:"Sen. Mike McKell campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"utah-realtors", rel:"Gave $5,500 (2023–2026)", date:"2023\u20132026", rec:"Sen. Mike McKell campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"reagan-outdoor-advertising", rel:"Gave $6,625 (2023–2025)", date:"2023\u20132025", rec:"Sen. Mike McKell campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"urscc", rel:"Gave $22,500 (2023–2024)", date:"2023\u20132024", rec:"Sen. Mike McKell campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $1,500 (5 payments, 2021–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $3,000 (4 payments, 2023–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-sstedu", rel:"Member, Senate Education Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTEDU"},
     {to:"leg-sstgop", rel:"Member, Senate Government Operations and Political Subdivisions Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTGOP"},
     {to:"leg-appexe", rel:"Member, Executive Appropriations Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPEXE"},
@@ -2356,6 +2454,7 @@ const ENTRIES = [
 { id:"cory-maloy", call:"EN 100.138", type:"person", name:"Rep. Cory Maloy",
   who:["Utah House member; officer of Central Utah GOP House PAC and a director of its nonprofit-corporation registration (the only name on both filings)."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $1,250 (2 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-hstgoc", rel:"Member, House Government Operations Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTGOC"},
     {to:"leg-appgen", rel:"Member, General Government Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPGEN"},
     {to:"leg-intbus", rel:"Chair, Business and Labor Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTBUS"},
@@ -2382,6 +2481,7 @@ const ENTRIES = [
 { id:"jon-hawkins", call:"EN 100.140", type:"person", name:"Jon Hawkins",
   who:["Former Utah House member; director on Central Utah GOP House PAC's nonprofit-corporation filing. A Jon Hawkins also sits on the 2034 Olympics Impact & Legacy Committee (same person being checked)."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $5,150 (5 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-sperzc", rel:"Member, Revitalization Zone Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPERZC"},
     {to:"leg-hsteth", rel:"Member, House Ethics Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTETH"},
     {to:"leg-appgen", rel:"Member, General Government Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPGEN"},
@@ -2532,6 +2632,7 @@ const ENTRIES = [
 { id:"mike-kohler", call:"EN 100.156", type:"person", name:"Rep. Mike Kohler",
   who:["Utah House member, District 59 (Wasatch and part of Summit County); not running in 2026 (Luke Searle, whom he endorsed, ran for the open seat).", "Bills he carried, and what happened: H.B. 540 (2025), a pause on new preliminary municipalities: died on the Senate floor. H.B. 592 (2026), same idea: returned to Rules, never considered. H.B. 167 (2026), posting candidate-petition signers online: held in committee, died. H.B. 533 (2026), groundwater: held in committee on Rep. Jill Koford's motion. H.B. 535 (2026), a city water-conservation study: passed the House 70–1 (Rep. Jason Kyle the only no), died in the Senate. House sponsor of Sen. Winterton's S.B. 15 (2026), which removed the county-voter approval requirement: passed, signed March 17, 2026.", "Campaign money (his reports, 2020–2026): Utah House Republican Election Committee $10,500; Wilson Leadership PAC $2,000; AGPAC $1,500; Utah Bankers Association $1,100; Clyde Companies $500; Rocky Mountain Power $500.", "Registered lobbyist (Mike Kohler Consulting) for the Dairy Producers of Utah, Jan. 2013–Dec. 17, 2020, before taking office Jan. 1, 2021; he told KPCW in 2022 he had experience as a lobbyist. (The \"Kohler\" in the KKOS law firm with Mike Ostermiller is Mark Kohler, a different person.)"],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $350 (1 payment, 2022)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-hstpol", rel:"Member, House Political Subdivisions Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTPOL"},
     {to:"house-nrae", rel:"Member, House Natural Resources, Agriculture, and Environment Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTNAE"},
     {to:"leg-speswd", rel:"Member, Legislative Water Development Commission", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPESWD"},
@@ -2560,6 +2661,8 @@ const ENTRIES = [
 { id:"thomas-peterson", call:"EN 100.157", type:"person", name:"Thomas W. Peterson",
   who:["Republican, Utah House District 1 (Box Elder, Cache).", "Re-elected; in the Legislature since Sept. 21, 2022, about 4 years.", "Won with 10,153 of 14,675 votes (69.2%); margin 7,043 over Chris Reid, Nov. 3, 2026."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $400 (2 payments, 2024–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $1,200 (4 payments, 2024–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-intput", rel:"Member, Public Utilities, Energy, and Technology Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTPUT"},
     {to:"leg-appecd", rel:"Vice Chair, Economic and Community Development Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPECD"},
     {to:"leg-speswd", rel:"House Chair, Legislative Water Development Commission", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPESWD"},
@@ -2635,6 +2738,8 @@ const ENTRIES = [
 { id:"raymond-ward", call:"EN 100.166", type:"person", name:"Raymond P. Ward",
   who:["Republican, Utah House District 19 (Davis).", "Re-elected; in the Legislature since Jan. 1, 2015, about 12 years.", "Unopposed on Nov. 3, Nov. 3, 2026."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $200 (1 payment, 2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $5,500 (7 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-appsoc", rel:"House Chair, Social Services Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPSOC"},
     {to:"leg-hstpol", rel:"Member, House Political Subdivisions Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTPOL"},
     {to:"leg-intrev", rel:"Member, Revenue and Taxation Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTREV"},
@@ -2679,6 +2784,7 @@ const ENTRIES = [
 { id:"hoang-nguyen", call:"EN 100.170", type:"person", name:"Hoang Nguyen",
   who:["Democrat, Utah House District 23 (Salt Lake, Summit).", "Re-elected; in the Legislature since Jan. 1, 2025, about 2 years.", "Won with 17,251 of 21,193 votes (81.4%); margin 13,849 over Franklin D. Robinson, Nov. 3, 2026."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $200 (1 payment, 2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-intrev", rel:"Member, Revenue and Taxation Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTREV"},
     {to:"leg-hstrev", rel:"Member, House Revenue and Taxation Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTREV"},
     {to:"leg-speswd", rel:"Member, Legislative Water Development Commission", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPESWD"},
@@ -2703,6 +2809,8 @@ const ENTRIES = [
 { id:"angela-romero", call:"EN 100.172", type:"person", name:"Angela Romero",
   who:["Democrat, Utah House District 25 (Salt Lake).", "Re-elected; in the Legislature since Jan. 1, 2013, about 14 years.", "Won with 5,875 of 7,473 votes (78.6%); margin 4,277 over Richard T Nowak, Nov. 3, 2026."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $600 (3 payments, 2023–2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $1,750 (3 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-hsteth", rel:"Member, House Ethics Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTETH"},
     {to:"leg-hstgoc", rel:"Member, House Government Operations Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTGOC"},
     {to:"leg-appexe", rel:"Member, Executive Appropriations Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPEXE"},
@@ -2806,6 +2914,8 @@ const ENTRIES = [
 { id:"doug-owens", call:"EN 100.180", type:"person", name:"Doug Owens",
   who:["Democrat, Utah House District 33 (Salt Lake).", "Re-elected; in the Legislature since Jan. 1, 2021, about 6 years.", "Won with 15,587 of 20,567 votes (75.8%); margin 10,607 over Anna Reeves, Nov. 3, 2026."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $800 (4 payments, 2022–2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $1,500 (3 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-appexe", rel:"Member, Executive Appropriations Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPEXE"},
     {to:"leg-intput", rel:"Member, Public Utilities, Energy, and Technology Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTPUT"},
     {to:"house-nrae", rel:"Member, House Natural Resources, Agriculture, and Environment Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTNAE"},
@@ -2930,6 +3040,7 @@ const ENTRIES = [
 { id:"tracy-miller", call:"EN 100.192", type:"person", name:"Tracy Miller",
   who:["Republican, Utah House District 45 (Salt Lake).", "Re-elected; in the Legislature since Jan. 1, 2025, about 2 years.", "Won with 8,333 of 15,443 votes (54.0%); margin 1,223 over Rod Moser, Nov. 3, 2026."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $500 (1 payment, 2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-hstpol", rel:"Vice Chair, House Political Subdivisions Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTPOL"},
     {to:"leg-intrev", rel:"Member, Revenue and Taxation Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTREV"},
     {to:"leg-appped", rel:"Member, Public Education Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPPED"},
@@ -2973,6 +3084,7 @@ const ENTRIES = [
 { id:"kay-christofferson", call:"EN 100.196", type:"person", name:"Kay J. Christofferson",
   who:["Republican, Utah House District 53 (Utah).", "Re-elected; in the Legislature since Jan. 1, 2013, about 14 years.", "Won with 7,562 of 14,125 votes (53.5%); margin 3,283 over John Boyd, Nov. 3, 2026."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $1,200 (6 payments, 2020–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-intput", rel:"Member, Public Utilities, Energy, and Technology Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTPUT"},
     {to:"leg-hstrev", rel:"Member, House Revenue and Taxation Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTREV"},
     {to:"leg-apptif", rel:"Member, Transportation and Infrastructure Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPTIF"},
@@ -3003,6 +3115,8 @@ const ENTRIES = [
 { id:"val-peterson", call:"EN 100.198", type:"person", name:"Val L. Peterson",
   who:["Republican, Utah House District 56 (Utah).", "Re-elected; in the Legislature since Jan. 1, 2011, about 16 years.", "Won with 5,722 of 10,126 votes (56.5%); margin 1,318 over Natassja Grossman, Nov. 3, 2026."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $2,300 (6 payments, 2021–2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $2,750 (3 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-appexe", rel:"House Chair, Executive Appropriations Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPEXE"},
     {to:"leg-intedu", rel:"Member, Education Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTEDU"},
     {to:"leg-speffo", rel:"Chair, Federal Funds Legislative Oversight Committee - Rural Health Transformation Grant", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEFFO"},
@@ -3016,6 +3130,7 @@ const ENTRIES = [
 { id:"nelson-abbott", call:"EN 100.199", type:"person", name:"Nelson T. Abbott",
   who:["Republican, Utah House District 57 (Utah).", "Re-elected; in the Legislature since Jan. 1, 2021, about 6 years.", "Won with 7,486 of 9,230 votes (81.1%); margin 5,742 over Write-In, Nov. 3, 2026."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $250 (1 payment, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-inthhs", rel:"Member, Health and Human Services Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTHHS"},
     {to:"leg-hsthhs", rel:"Member, House Health and Human Services Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTHHS"},
     {to:"leg-appgen", rel:"Member, General Government Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPGEN"},
@@ -3060,6 +3175,7 @@ const ENTRIES = [
 { id:"stephen-whyte", call:"EN 100.204", type:"person", name:"Stephen L. Whyte",
   who:["Republican, Utah House District 63 (Utah).", "Re-elected; in the Legislature since appointment, Nov. 9, 2021, about 5 years.", "Won with 10,427 of 15,782 votes (66.1%); margin 6,530 over Mark Youngquist, Nov. 3, 2026."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $2,050 (4 payments, 2022–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-intlaw", rel:"Member, Law Enforcement and Criminal Justice Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTLAW"},
     {to:"leg-appped", rel:"House Chair, Public Education Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPPED"},
     {to:"leg-hstlaw", rel:"Member, House Law Enforcement and Criminal Justice Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTLAW"},
@@ -3078,6 +3194,7 @@ const ENTRIES = [
 { id:"doug-welton", call:"EN 100.206", type:"person", name:"Doug Welton",
   who:["Republican, Utah House District 65 (Utah).", "Re-elected; in the Legislature since Jan. 1, 2021, about 6 years.", "Unopposed on Nov. 3, Nov. 3, 2026."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $250 (1 payment, 2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-hstgoc", rel:"Member, House Government Operations Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTGOC"},
     {to:"leg-intrev", rel:"Member, Revenue and Taxation Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTREV"},
     {to:"leg-intedu", rel:"Member, Education Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTEDU"},
@@ -3096,6 +3213,8 @@ const ENTRIES = [
 { id:"troy-shelley", call:"EN 100.207", type:"person", name:"Troy Shelley",
   who:["Republican, Utah House District 66 (Juab, Sanpete).", "Re-elected; in the Legislature since Jan. 1, 2025, about 2 years.", "Won with 9,102 of 12,700 votes (71.7%); margin 6,771 over Breanne Mashek, Nov. 3, 2026."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $200 (1 payment, 2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $500 (1 payment, 2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-intput", rel:"Member, Public Utilities, Energy, and Technology Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTPUT"},
     {to:"leg-appnae", rel:"Member, Natural Resources, Agriculture, and Environmental Quality Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPNAE"},
     {to:"leg-hstedw", rel:"Member, House Economic Development and Workforce Services Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTEDW"},
@@ -3117,6 +3236,8 @@ const ENTRIES = [
 { id:"scott-chew", call:"EN 100.209", type:"person", name:"Scott H. Chew",
   who:["Republican, Utah House District 68 (Daggett, Duchesne, Summit, Uintah).", "Re-elected; in the Legislature since Jan. 1, 2015, about 12 years.", "Won with 9,413 of 11,156 votes (84.4%); margin 7,670 over Sonya Ray, Nov. 3, 2026."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $200 (1 payment, 2021)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $500 (1 payment, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-intput", rel:"Member, Public Utilities, Energy, and Technology Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTPUT"},
     {to:"leg-speswd", rel:"Member, Legislative Water Development Commission", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPESWD"},
     {to:"leg-appnae", rel:"Vice Chair, Natural Resources, Agriculture, and Environmental Quality Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPNAE"},
@@ -3129,6 +3250,7 @@ const ENTRIES = [
 { id:"logan-monson", call:"EN 100.210", type:"person", name:"Logan Monson",
   who:["Republican, Utah House District 69 (Emery, Garfield, Grand, Kane, San Juan, Wayne).", "Re-elected; in the Legislature since Jan. 1, 2025, about 2 years.", "Won with 9,790 of 16,903 votes (57.9%); margin 2,677 over Tracie Yellowman Tso, Nov. 3, 2026."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $1,000 (1 payment, 2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-inthhs", rel:"Member, Health and Human Services Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTHHS"},
     {to:"house-nrae", rel:"Member, House Natural Resources, Agriculture, and Environment Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTNAE"},
     {to:"leg-hsthhs", rel:"Vice Chair, House Health and Human Services Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTHHS"},
@@ -3148,6 +3270,7 @@ const ENTRIES = [
 { id:"rex-shipp", call:"EN 100.211", type:"person", name:"Rex P. Shipp",
   who:["Republican, Utah House District 71 (Iron).", "Re-elected; in the Legislature since Jan. 1, 2019, about 8 years.", "Won with 8,935 of 13,022 votes (68.6%); margin 4,848 over Thomas Loveheart, Nov. 3, 2026."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $850 (2 payments, 2022–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-intput", rel:"Member, Public Utilities, Energy, and Technology Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTPUT"},
     {to:"house-nrae", rel:"Vice Chair, House Natural Resources, Agriculture, and Environment Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTNAE"},
     {to:"leg-appnae", rel:"Member, Natural Resources, Agriculture, and Environmental Quality Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPNAE"},
@@ -3161,6 +3284,7 @@ const ENTRIES = [
 { id:"joseph-elison", call:"EN 100.212", type:"person", name:"Joseph Elison",
   who:["Republican, Utah House District 72 (Washington).", "Re-elected; in the Legislature since Jan. 1, 2023, about 4 years.", "Won with 12,678 of 18,470 votes (68.6%); margin 7,906 over Eva M Weldon, Nov. 3, 2026."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $1,000 (2 payments, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-hsteth", rel:"Chair, House Ethics Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTETH"},
     {to:"leg-intrev", rel:"Member, Revenue and Taxation Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTREV"},
     {to:"leg-intedu", rel:"Member, Education Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTEDU"},
@@ -3176,6 +3300,8 @@ const ENTRIES = [
 { id:"colin-jack", call:"EN 100.213", type:"person", name:"Colin W. Jack",
   who:["Republican, Utah House District 73 (Washington).", "Re-elected; in the Legislature since 2022, about 5 years.", "Won with 9,888 of 14,205 votes (69.6%); margin 5,571 over Glenn D Webb, Nov. 3, 2026."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $200 (1 payment, 2023)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $700 (2 payments, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-appsoc", rel:"Member, Social Services Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPSOC"},
     {to:"leg-intput", rel:"Chair, Public Utilities, Energy, and Technology Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTPUT"},
     {to:"leg-hstedw", rel:"Member, House Economic Development and Workforce Services Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTEDW"},
@@ -3199,6 +3325,8 @@ const ENTRIES = [
 { id:"walt-brooks", call:"EN 100.215", type:"person", name:"Walt Brooks",
   who:["Republican, Utah House District 75 (Washington).", "Re-elected; in the Legislature since appointment, Sept. 21, 2016, about 10 years.", "Won with 9,307 of 13,366 votes (69.6%); margin 5,248 over Rebecca Winsor, Nov. 3, 2026."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $300 (1 payment, 2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $350 (1 payment, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-spemcg", rel:"Chair, Medical Cannabis Governance Structure Working Group", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEMCG"},
     {to:"leg-appexe", rel:"House Vice Chair, Executive Appropriations Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPEXE"},
     {to:"leg-intput", rel:"Member, Public Utilities, Energy, and Technology Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTPUT"},
@@ -3220,6 +3348,7 @@ const ENTRIES = [
 { id:"john-johnson", call:"EN 100.216", type:"person", name:"John D. Johnson",
   who:["Republican, Utah Senate District 3 (Morgan, Summit, Weber).", "In the Legislature since Jan. 1, 2021, about 6 years; seat next on the ballot in 2028."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $600 (3 payments, 2023–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-sstedu", rel:"Chair, Senate Education Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTEDU"},
     {to:"leg-intlaw", rel:"Member, Law Enforcement and Criminal Justice Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTLAW"},
     {to:"leg-intedu", rel:"Chair, Education Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTEDU"},
@@ -3278,6 +3407,7 @@ const ENTRIES = [
 { id:"karen-kwan", call:"EN 100.223", type:"person", name:"Karen Kwan",
   who:["Democrat, Utah Senate District 12 (Salt Lake).", "Re-elected; in the Legislature since Jan. 1, 2017, about 10 years.", "Won with 17,592 of 25,536 votes (68.9%); margin 9,648 over Deidre Tyler, Nov. 3, 2026."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $850 (2 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-appexe", rel:"Member, Executive Appropriations Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPEXE"},
     {to:"leg-intput", rel:"Member, Public Utilities, Energy, and Technology Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTPUT"},
     {to:"leg-spetra", rel:"Member, Senate Transportation, Public Utilities, Energy, and Technology Confirmation Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPETRA"},
@@ -3315,6 +3445,7 @@ const ENTRIES = [
 { id:"stephanie-pitcher", call:"EN 100.225", type:"person", name:"Stephanie Pitcher",
   who:["Democrat, Utah Senate District 14 (Salt Lake).", "Re-elected; in the Legislature since Jan. 1, 2019, about 8 years.", "Unopposed on Nov. 3, Nov. 3, 2026."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $400 (2 payments, 2025–2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-intlaw", rel:"Member, Law Enforcement and Criminal Justice Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTLAW"},
     {to:"leg-appcri", rel:"Member, Criminal Justice Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPCRI"},
     {to:"leg-sstbus", rel:"Member, Senate Business and Labor Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTBUS"},
@@ -3336,6 +3467,7 @@ const ENTRIES = [
 { id:"kathleen-riebe", call:"EN 100.226", type:"person", name:"Kathleen A. Riebe",
   who:["Democrat, Utah Senate District 15 (Salt Lake).", "In the Legislature since Jan. 1, 2019, about 8 years; seat next on the ballot in 2028."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $900 (3 payments, 2020–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-sstedu", rel:"Member, Senate Education Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTEDU"},
     {to:"leg-intedu", rel:"Member, Education Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTEDU"},
     {to:"leg-spetra", rel:"Member, Senate Transportation, Public Utilities, Energy, and Technology Confirmation Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPETRA"},
@@ -3351,6 +3483,7 @@ const ENTRIES = [
 { id:"doug-fiefia", call:"EN 100.227", type:"person", name:"Doug Fiefia",
   who:["Republican, Utah Senate District 18 (Salt Lake, Utah).", "Replaces Daniel McCay, who was not on the Nov. 3 ballot; moves from House District 48.", "Won with 20,485 of 34,775 votes (58.9%); margin 6,195 over A, Dane Anderson, Nov. 3, 2026."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $1,500 (2 payments, 2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-appsoc", rel:"Vice Chair, Social Services Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPSOC"},
     {to:"leg-hstgoc", rel:"Member, House Government Operations Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTGOC"},
     {to:"leg-intgoc", rel:"Member, Government Operations Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTGOC"},
@@ -3376,6 +3509,8 @@ const ENTRIES = [
 { id:"ronald-winterton", call:"EN 100.229", type:"person", name:"Ronald M. Winterton",
   who:["Republican, Utah Senate District 20 (Daggett, Duchesne, Summit, Uintah, Wasatch).", "Re-elected; in the Legislature since Jan. 1, 2019, about 8 years.", "Won with 22,931 of 37,807 votes (60.6%); margin 8,055 over Annette Mcrae, Nov. 3, 2026."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $2,300 (6 payments, 2020–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $1,000 (1 payment, 2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-sstgop", rel:"Chair, Senate Government Operations and Political Subdivisions Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTGOP"},
     {to:"leg-spegov", rel:"Chair, Senate Government Operations Confirmation Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEGOV"},
     {to:"leg-spetra", rel:"Member, Senate Transportation, Public Utilities, Energy, and Technology Confirmation Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPETRA"},
@@ -3413,6 +3548,7 @@ const ENTRIES = [
 { id:"keith-grover", call:"EN 100.231", type:"person", name:"Keith Grover",
   who:["Republican, Utah Senate District 23 (Utah).", "Re-elected; in the Legislature since Jan. 1, 2007, about 20 years.", "Won with 15,174 of 27,816 votes (54.5%); margin 2,532 over Tucker Smith, Nov. 3, 2026."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $2,000 (3 payments, 2022–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-inthhs", rel:"Chair, Health and Human Services Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTHHS"},
     {to:"leg-spehhs", rel:"Chair, Senate Health and Human Services Confirmation Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEHHS"},
     {to:"leg-appecd", rel:"Member, Economic and Community Development Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPECD"},
@@ -3436,6 +3572,8 @@ const ENTRIES = [
 { id:"david-hinkins", call:"EN 100.233", type:"person", name:"David P. Hinkins",
   who:["Republican, Utah Senate District 26 (Carbon, Emery, Garfield, Grand, Kane, San Juan, Utah, Wasatch, Wayne).", "In the Legislature since Jan. 1, 2009, about 18 years; seat next on the ballot in 2028."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $1,000 (5 payments, 2020–2024)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $3,500 (5 payments, 2023–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-sstedu", rel:"Member, Senate Education Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTEDU"},
     {to:"leg-intput", rel:"Member, Public Utilities, Energy, and Technology Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTPUT"},
     {to:"leg-speswd", rel:"Member, Legislative Water Development Commission", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPESWD"},
@@ -3452,6 +3590,8 @@ const ENTRIES = [
 { id:"derrin-owens", call:"EN 100.234", type:"person", name:"Derrin R. Owens",
   who:["Republican, Utah Senate District 27 (Garfield, Juab, Kane, Millard, Piute, Sanpete, Sevier, Utah, Washington, Wayne).", "In the Legislature since 2015, about 12 years; seat next on the ballot in 2028."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $1,400 (5 payments, 2021–2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $2,250 (3 payments, 2023–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-spemcg", rel:"Member, Medical Cannabis Governance Structure Working Group", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEMCG"},
     {to:"leg-intput", rel:"Chair, Public Utilities, Energy, and Technology Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTPUT"},
     {to:"leg-appcri", rel:"Member, Criminal Justice Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPCRI"},
@@ -3468,6 +3608,8 @@ const ENTRIES = [
 { id:"don-ipson", call:"EN 100.235", type:"person", name:"Don L. Ipson",
   who:["Republican, Utah Senate District 29 (Washington).", "In the Legislature since Jan. 1, 2009, about 18 years; seat next on the ballot in 2028."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $2,200 (6 payments, 2020–2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $4,500 (5 payments, 2023–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-intlaw", rel:"Member, Law Enforcement and Criminal Justice Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTLAW"},
     {to:"leg-appcri", rel:"Member, Criminal Justice Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPCRI"},
     {to:"leg-sstbus", rel:"Member, Senate Business and Labor Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTBUS"},
@@ -3620,6 +3762,8 @@ const ENTRIES = [
 { id:"daniel-mccay", call:"EN 100.255", type:"person", name:"Daniel McCay",
   who:["Utah state senator (R). Attorney and real estate portfolio manager; said Nov. 10, 2026 he has served since 2012 and is retiring Dec. 31, 2026. Member of the Senate Judicial Confirmation Committee."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $1,100 (4 payments, 2022–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $3,000 (3 payments, 2024–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-sperzc", rel:"Chair, Revitalization Zone Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPERZC"},
     {to:"leg-intrev", rel:"Chair, Revenue and Taxation Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTREV"},
     {to:"senate-rev-tax", rel:"Chair, Senate Revenue and Taxation Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTREV"},
@@ -3657,6 +3801,7 @@ const ENTRIES = [
 { id:"norman-thurston", call:"EN 100.258", type:"person", name:"Norman K. Thurston",
   who:["Utah state representative (R). Member of the House Transportation Committee; primary sponsor of H.B. 53 (2024), on telecom taxes."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $500 (1 payment, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-appgen", rel:"House Chair, General Government Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPGEN"},
     {to:"leg-intbus", rel:"Member, Business and Labor Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTBUS"},
     {to:"leg-speadm", rel:"Member, General Oversight Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEADM"},
@@ -3668,6 +3813,7 @@ const ENTRIES = [
 { id:"cheryl-acton", call:"EN 100.259", type:"person", name:"Cheryl K. Acton",
   who:["Utah state representative (R). Member of House Judiciary and the Judiciary Interim Committee."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $700 (2 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-inthhs", rel:"Member, Health and Human Services Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTHHS"},
     {to:"leg-appcri", rel:"Member, Criminal Justice Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPCRI"},
     {to:"leg-hsthhs", rel:"Member, House Health and Human Services Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTHHS"},
@@ -3679,6 +3825,7 @@ const ENTRIES = [
 { id:"timothy-hawkes", call:"EN 100.260", type:"person", name:"Timothy Hawkes",
   who:["Former Utah state representative (R). House sponsor of H.B. 392 (2017), which created the Air Quality Policy Advisory Board. Chair of the public Great Salt Lake Advisory Council (Aquaculture seat) and a member of the Great Salt Lake Trust Council."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $900 (3 payments, 2020–2021)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
     {to:"air-quality-policy-advisory-board", rel:"Sponsored H.B. 392 (2017), creating the Air Quality Policy Advisory Board", date:"2017", rec:"Board Wave page", url:"https://weber-county-hive.github.io/committees/weber-hive-committee-board-rubric.html"},
     {to:"gsl-advisory-council", rel:"Chair, Great Salt Lake Advisory Council (Aquaculture seat)", date:"2026", rec:"DEQ roster, as read on our page", url:"https://weber-county-hive.github.io/Great-Salt-Lake/weber-gsl-two-money-pots.html"},
     {to:"gsl-trust-council", rel:"Member, Great Salt Lake Trust Council", date:"2026", rec:"Our GSL page", url:"https://weber-county-hive.github.io/Great-Salt-Lake/weber-gsl-two-money-pots.html"}],
@@ -4129,11 +4276,13 @@ const ENTRIES = [
 { id:"mike-kennedy", call:"EN 100.342", type:"person", name:"Mike Kennedy",
   who:["Former Utah state senator for Senate District 21; Brady Brammer was chosen by convention delegates to fill the seat after his departure."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $4,000 (4 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"brady-brammer", rel:"Brammer filled SD-21 after his departure", rec:"Our pages", url:"https://weber-county-hive.github.io/utah-senators/brady-brammer.html"}],
   pages:[{t:"Utah Senators: Brady Brammer", u:"https://weber-county-hive.github.io/utah-senators/brady-brammer.html"}] },
 { id:"matt-macpherson", call:"EN 100.343", type:"person", name:"Matt MacPherson",
   who:["Utah state representative (R), House District 26. Primary sponsor of H.B. 392 (2025), which our pages call the 2025 change to GRAMA's intent language. Faced Democrat Michael Finch in 2026."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $1,000 (2 payments, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"elect-mike-schultz-llc", rel:"Received $1,000", date:"2023", rec:"His campaign report", url:"https://webercountyhive-coder.github.io/candidates2026/hd26-macpherson-finch.html"},
     {to:"elevate-pac", rel:"Named as a target of Elevate PAC's 2025 recruiting partnership (KSL)", date:"2025", rec:"KSL, July 29, 2025, as cited on our page", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/before-the-ballot.html"},
     {to:"ucu-pac", rel:"Received UCU PAC gifts", rec:"His campaign reports", url:"https://webercountyhive-coder.github.io/candidates2026/hd26-macpherson-finch.html"},
@@ -4508,6 +4657,7 @@ const ENTRIES = [
 { id:"karen-peterson", call:"EN 100.404", type:"person", name:"Rep. Karen M Peterson",
   who:["Utah legislator, current or former (House). Primary sponsor of H.B. 242 (2026) (2026), per our Bill Tracker case page."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $250 (1 payment, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"nucleus-institute", rel:"Primary sponsor of H.B. 530 (2025), the Nucleus Institute Act", date:"2025", rec:"Utah Legislature, as read on our page", url:"https://webercountyhive-coder.github.io/bait-and-switch/bait-and-switch-part-3.html"},
     {to:"leg-hstpol", rel:"Member, House Political Subdivisions Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTPOL"},
     {to:"leg-hstrul", rel:"Vice Chair, House Rules Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTRUL"},
@@ -4521,6 +4671,7 @@ const ENTRIES = [
 { id:"james-dunnigan", call:"EN 100.405", type:"person", name:"Rep. James A Dunnigan",
   who:["Utah legislator, current or former (House). Primary sponsor of H.B. 37 (2025) (2025), per our Bill Tracker case page."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $3,000 (3 payments, 2024–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-hstpol", rel:"Chair, House Political Subdivisions Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTPOL"},
     {to:"leg-spelpc", rel:"Chair, Legislative Process Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPELPC"},
     {to:"leg-appcri", rel:"Member, Criminal Justice Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPCRI"},
@@ -4534,6 +4685,7 @@ const ENTRIES = [
 { id:"steve-eliason", call:"EN 100.406", type:"person", name:"Rep. Steve Eliason",
   who:["Utah legislator, current or former (House). Primary sponsor of H.B. 77 (2026) (2026), per our Bill Tracker case page."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $3,500 (3 payments, 2022–2026)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"elevate-pac", rel:"Named as a target of Elevate PAC's 2025 recruiting partnership (KSL)", date:"2025", rec:"KSL, July 29, 2025, as cited on our page", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/before-the-ballot.html"},
     {to:"leg-intrev", rel:"Chair, Revenue and Taxation Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTREV"},
     {to:"leg-inthhs", rel:"Member, Health and Human Services Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTHHS"},
@@ -4546,6 +4698,8 @@ const ENTRIES = [
 { id:"christine-watkins", call:"EN 100.407", type:"person", name:"Rep. Christine F Watkins",
   who:["Utah legislator, current or former (House). Primary sponsor of H.B. 61 (2026), per our Bill Tracker case page."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $1,200 (6 payments, 2020–2024)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $1,500 (3 payments, 2022–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-intput", rel:"Member, Public Utilities, Energy, and Technology Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTPUT"},
     {to:"house-nrae", rel:"Member, House Natural Resources, Agriculture, and Environment Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTNAE"},
     {to:"leg-appecd", rel:"House Chair, Economic and Community Development Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPECD"},
@@ -4559,11 +4713,15 @@ const ENTRIES = [
 { id:"david-buxton", call:"EN 100.408", type:"person", name:"Sen. David G Buxton",
   who:["Utah legislator, current or former (Senate). Floor sponsor (Senate) of H.B. 38 (2023) (2023), per our Bill Tracker case page."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $1,600 (4 payments, 2020–2023)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $2,000 (2 payments, 2023)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"utah-senate", rel:"Floor sponsor (Senate) of H.B. 38 (2023) (2023)", date:"2023", rec:"Bill Tracker case page", url:"https://weber-county-hive.github.io/Bill-Tracker/weber-hive-2023-hb38.html"}],
   pages:[{t:"Bill Tracker: H.B. 38 (2023) — Ten Days' Notice and Bound Packets", u:"https://weber-county-hive.github.io/Bill-Tracker/weber-hive-2023-hb38.html"}] },
 { id:"curtis-bramble", call:"EN 100.409", type:"person", name:"Sen. Curtis S Bramble",
   who:["Utah legislator, current or former (Senate). Primary sponsor of S.B. 258 (2024) + H.B. 510 (2026), per our Bill Tracker case page."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $1,650 (5 payments, 2020–2023)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $2,000 (2 payments, 2023)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"utah-senate", rel:"Primary sponsor of S.B. 258 (2024) + H.B. 510 (2026)", date:"2026", rec:"Bill Tracker case page", url:"https://weber-county-hive.github.io/Bill-Tracker/sb258-preliminary-municipalities.html"},
     {to:"utah-senate", rel:"Floor sponsor (Senate) of H.B. 197 (2021)", date:"2021", rec:"Bill Tracker case page", url:"https://weber-county-hive.github.io/Bill-Tracker/weber-hive-hb197-2021-voter-affiliation.html"},
     {to:"utah-senate", rel:"Primary sponsor of S.B. 258 (2024)", date:"2024", rec:"Bill Tracker case page", url:"https://weber-county-hive.github.io/Bill-Tracker/weber-hive-sb258.html"},
@@ -4577,16 +4735,21 @@ const ENTRIES = [
 { id:"francis-gibson", call:"EN 100.411", type:"person", name:"Rep. Francis D Gibson",
   who:["Utah legislator, current or former (House). Floor sponsor (other chamber) of S.B. 2001 (2019 2nd Spec.) + H.B. 185 (2020) (2020), per our Bill Tracker case page."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $500 (1 payment, 2020)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
     {to:"utah-house", rel:"Floor sponsor (other chamber) of S.B. 2001 (2019 2nd Spec.) + H.B. 185 (2020) (2020)", date:"2020", rec:"Bill Tracker case page", url:"https://weber-county-hive.github.io/Bill-Tracker/weber-hive-sb2001-hb185.html"}],
   pages:[{t:"Bill Tracker: S.B. 2001 (2019 2nd Spec.) + H.B. 185 (2020) — Bait-and-Switch: Repealed Before the Referendum Could Happen", u:"https://weber-county-hive.github.io/Bill-Tracker/weber-hive-sb2001-hb185.html"}] },
 { id:"karen-mayne", call:"EN 100.412", type:"person", name:"Sen. Karen Mayne",
   who:["Utah legislator, current or former (Senate). Primary sponsor of S.B. 214 (2020) (2020), per our Bill Tracker case page."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $800 (2 payments, 2020–2021)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $750 (1 payment, 2022)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"utah-senate", rel:"Primary sponsor of S.B. 214 (2020) (2020)", date:"2020", rec:"Bill Tracker case page", url:"https://weber-county-hive.github.io/Bill-Tracker/weber-hive-2020-sb214.html"}],
   pages:[{t:"Bill Tracker: S.B. 214 (2020) — The 2020 Law That Made Offering Online Gambling a Felony", u:"https://weber-county-hive.github.io/Bill-Tracker/weber-hive-2020-sb214.html"}] },
 { id:"tyler-clancy", call:"EN 100.413", type:"person", name:"Rep. Tyler Clancy",
   who:["Utah legislator, current or former (House). Floor sponsor (House) of S.B. 225 (2026), per our Bill Tracker case page."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $200 (1 payment, 2024)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $1,000 (2 payments, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"utah-house", rel:"Floor sponsor (House) of S.B. 225 (2026)", date:"2026", rec:"Bill Tracker case page", url:"https://weber-county-hive.github.io/Bill-Tracker/weber-hive-sb225.html"}],
   pages:[{t:"Bill Tracker: S.B. 225 — The Gallon Cap Nobody Debated", u:"https://weber-county-hive.github.io/Bill-Tracker/weber-hive-sb225.html"}] },
 { id:"allen-christensen", call:"EN 100.414", type:"person", name:"Sen. Allen M Christensen",
@@ -4602,6 +4765,8 @@ const ENTRIES = [
 { id:"bridger-bolinder", call:"EN 100.416", type:"person", name:"Rep. Bridger Bolinder",
   who:["Utah legislator, current or former (House). Primary sponsor of H.B. 501 (2026) (2026), per our Bill Tracker case page."],
   links:[
+    {to:"calvin-roberts", rel:"Gave $1,000 to Calvin Roberts (2026)", date:"2026", rec:"Calvin Roberts campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $1,750 (3 payments, 2024–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-inthhs", rel:"Member, Health and Human Services Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTHHS"},
     {to:"leg-appexe", rel:"Member, Executive Appropriations Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPEXE"},
     {to:"house-nrae", rel:"Member, House Natural Resources, Agriculture, and Environment Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTNAE"},
@@ -5489,6 +5654,8 @@ const ENTRIES = [
 { id:"robert-spendlove", call:"EN 100.570", type:"person", name:"Robert Spendlove",
   who:["Registered state lobbyist (Zions Bancorporation NA), first registered 2025. 2 clients on the state register as of Oct. 27, 2026.", "A Rep. Robert Spendlove chaired the House Revenue & Taxation Committee in 2020 (S.B. 114 vote record); whether he is this registered lobbyist is a name match only, not confirmed."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $1,500 (5 payments, 2020–2023)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $3,000 (3 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"zions-bank", rel:"Registered lobbyist for Zions Bancorporation NA", date:"2025\u2013active", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby}],
   pages:[{t:"Lobbyists tab: state register", u:"https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#lobbyists"}] },
 { id:"stephen-styler", call:"EN 100.571", type:"person", name:"Stephen Styler",
@@ -5541,6 +5708,7 @@ const ENTRIES = [
 { id:"carol-moss", call:"EN 100.579", type:"person", name:"Rep. Carol S. Moss",
   who:["Utah state representative (2026), per the Legislature's committee rosters."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $700 (2 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-hstput", rel:"Member, House Public Utilities and Energy Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTPUT"},
     {to:"leg-intedw", rel:"Member, Economic Development and Workforce Services Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTEDW"},
     {to:"leg-hstedu", rel:"Member, House Education Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTEDU"},
@@ -5551,6 +5719,8 @@ const ENTRIES = [
 { id:"melissa-ballard", call:"EN 100.580", type:"person", name:"Rep. Melissa G. Ballard",
   who:["Utah state representative (2026), per the Legislature's committee rosters."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $1,400 (7 payments, 2020–2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $750 (1 payment, 2022)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-hstbus", rel:"Member, House Business, Labor, and Commerce Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTBUS"},
     {to:"leg-intbus", rel:"Member, Business and Labor Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTBUS"},
     {to:"leg-hstlaw", rel:"Member, House Law Enforcement and Criminal Justice Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTLAW"},
@@ -5560,6 +5730,8 @@ const ENTRIES = [
 { id:"sandra-hollins", call:"EN 100.581", type:"person", name:"Rep. Sandra Hollins",
   who:["Utah state representative (2026), per the Legislature's committee rosters."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $800 (4 payments, 2021–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $1,000 (2 payments, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-specwl", rel:"Member, Child Welfare Legislative Oversight Panel", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPECWL"},
     {to:"leg-hstlaw", rel:"Member, House Law Enforcement and Criminal Justice Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTLAW"},
     {to:"leg-appecd", rel:"Member, Economic and Community Development Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPECD"},
@@ -5571,6 +5743,8 @@ const ENTRIES = [
 { id:"stewart-barlow", call:"EN 100.582", type:"person", name:"Rep. Stewart E. Barlow",
   who:["Utah state representative (2026), per the Legislature's committee rosters."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $900 (3 payments, 2022–2024)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $1,500 (3 payments, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-appnae", rel:"House Chair, Natural Resources, Agriculture, and Environmental Quality Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPNAE"},
     {to:"leg-hstrev", rel:"Member, House Revenue and Taxation Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTREV"},
     {to:"leg-hsthhs", rel:"Member, House Health and Human Services Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTHHS"},
@@ -5707,10 +5881,58 @@ const ENTRIES = [
     {to:"jim-bob-duggar", rel:"Son", rec:"Essay E-2026-003, facts checked", url:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/E-2026-003.html"}],
   pages:[{t:"Essay E-2026-003", u:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/E-2026-003.html"}] },
 
+{ id:"anne-dunaway", call:"EN 100.606", type:"person", name:"Anne Dunaway",
+  who:["Secretary of the Nilson Foundation Inc. (state filing, July 2026). Owner of Urban Prairie Agriculture LLC, an Ogden urban farm, and a trustee of Eden Streets Inc. since Dec. 2020, per state business records."],
+  links:[
+    {to:"nilson-foundation", rel:"Secretary of the Nilson Foundation", date:"July 21, 2026", rec:"Utah Division of Corporations entity record and Articles of Incorporation", url:"https://weber-county-hive.github.io/Transparency/nilson-foundation.html"}],
+  pages:[{t:"Transparency: Ten Days — The Nilson Foundation", u:"https://weber-county-hive.github.io/Transparency/nilson-foundation.html"}] },
+{ id:"steve-cameron", call:"EN 100.607", type:"person", name:"Steve Cameron",
+  who:["Director of the Nilson Foundation Inc. (state filing, July 2026). Member and agent of VedaScape L.L.C., a travel, entertainment and tech-consulting company formed in 2024, per state business records."],
+  links:[
+    {to:"nilson-foundation", rel:"Director of the Nilson Foundation", date:"July 21, 2026", rec:"Utah Division of Corporations entity record and Articles of Incorporation", url:"https://weber-county-hive.github.io/Transparency/nilson-foundation.html"}],
+  pages:[{t:"Transparency: Ten Days — The Nilson Foundation", u:"https://weber-county-hive.github.io/Transparency/nilson-foundation.html"}] },
+{ id:"heather-nilson", call:"EN 100.608", type:"person", name:"Heather Nilson",
+  who:["Secretary of The Healing Collective Utah Inc. (Articles of Incorporation, Aug. 2025)."],
+  links:[
+    {to:"healing-collective-utah", rel:"Secretary of The Healing Collective Utah", date:"Aug. 26, 2025", rec:"Utah Division of Corporations entity record and Articles of Incorporation", url:"https://weber-county-hive.github.io/Unelected-Power/mike-ostermiller.html"}],
+  pages:[{t:"Unelected Power: Mike Ostermiller", u:"https://weber-county-hive.github.io/Unelected-Power/mike-ostermiller.html"}] },
+{ id:"kristy-ostermiller", call:"EN 100.609", type:"person", name:"Kristy Ostermiller",
+  who:["Director of The Healing Collective Utah Inc. (Articles of Incorporation, Aug. 2025)."],
+  links:[
+    {to:"healing-collective-utah", rel:"Director of The Healing Collective Utah", date:"Aug. 26, 2025", rec:"Utah Division of Corporations entity record and Articles of Incorporation", url:"https://weber-county-hive.github.io/Unelected-Power/mike-ostermiller.html"}],
+  pages:[{t:"Unelected Power: Mike Ostermiller", u:"https://weber-county-hive.github.io/Unelected-Power/mike-ostermiller.html"}] },
+{ id:"mariah-law", call:"EN 100.610", type:"person", name:"Mariah Law",
+  who:["Registered agent and incorporator of The Healing Collective Utah Inc. (Articles of Incorporation, Aug. 2025)."],
+  links:[
+    {to:"healing-collective-utah", rel:"Registered agent and incorporator of The Healing Collective Utah", date:"Aug. 26, 2025", rec:"Utah Division of Corporations entity record and Articles of Incorporation", url:"https://weber-county-hive.github.io/Unelected-Power/mike-ostermiller.html"}],
+  pages:[{t:"Unelected Power: Mike Ostermiller", u:"https://weber-county-hive.github.io/Unelected-Power/mike-ostermiller.html"}] },
+
+{ id:"joseph-krella", call:"EN 100.611", type:"person", name:"Joseph Krella",
+  who:["Listed as Utah HOSPAC's officer on its statement of organization."],
+  links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC officer", rec:"HOSPAC statement of organization, filed with the Lieutenant Governor", url:"https://disclosures.utah.gov/"}],
+  pages:[] },
+{ id:"michael-jensen", call:"EN 100.612", type:"person", name:"Michael Jensen",
+  who:["Listed as Utah HOSPAC's officer on its statement of organization."],
+  links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC officer", rec:"HOSPAC statement of organization, filed with the Lieutenant Governor", url:"https://disclosures.utah.gov/"}],
+  pages:[] },
+{ id:"david-gessel", call:"EN 100.613", type:"person", name:"David C. Gessel",
+  who:["Listed as Utah HOSPAC's treasurer on its statement of organization."],
+  links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC treasurer", rec:"HOSPAC statement of organization, filed with the Lieutenant Governor", url:"https://disclosures.utah.gov/"}],
+  pages:[] },
+{ id:"chad-calvert", call:"EN 100.614", type:"person", name:"Chad Calvert",
+  who:["Vice chairman of the Utah Petroleum Association PAC, listed with Chevron, per the PAC's ledger overview."],
+  links:[
+    {to:"utah-petroleum-association-pac", rel:"Vice chairman of the Utah Petroleum Association PAC", rec:"PAC ledger overview (our research database)", url:"https://disclosures.utah.gov/"}],
+  pages:[] },
+
 /* ---------- ORGANIZATIONS ---------- */
 { id:"nilson-homes", call:"EN 200.01", type:"org", name:"Nilson Homes", aka:"Nilson and Company Inc; Nilson land companies",
   who:["Homebuilder (South Weber). Its land is held in many separate LLCs managed by Bryan Arrington, David Lowry and Nordic Management."],
   links:[
+    {to:"nilson-foundation", rel:"The Nilson Foundation, described on its website as an initiative of Nilson Homes", date:"2026", rec:"nilsonfoundation.com, read Sept. and Dec. 2026", url:"https://weber-county-hive.github.io/Transparency/nilson-foundation.html"},
     {to:"spencer-cox", rel:"Gave $10,000, per its state reports", rec:"The Hive Encyclopedia: Nilson Homes card", url:"https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#nilson-homes"},
     {to:"adams-pac", rel:"Nilson gifts to the Adams Leadership PAC, 2019–2024", rec:"Adams PAC reports", url:R.adamsPac},
     {to:"jed-nilson", rel:"President of Nilson and Company Inc; member of Nilson land companies", rec:"Business registry", url:R.ocNilInv},
@@ -5787,6 +6009,9 @@ const ENTRIES = [
 { id:"utah-realtors", call:"EN 200.06", type:"org", name:"Utah Association of Realtors",
   who:["Statewide Realtors group and PAC. Jed Nilson is listed as president and director."],
   links:[
+    {to:"calvin-roberts", rel:"Gave $2,000 to Calvin Roberts (2025)", date:"2025", rec:"Calvin Roberts campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"casey-snider", rel:"Gave $12,500 to Rep. Casey Snider (2023–2025)", date:"2023\u20132025", rec:"Rep. Casey Snider campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"mike-mckell", rel:"Gave $5,500 to Sen. Mike McKell (2023–2026)", date:"2023\u20132026", rec:"Sen. Mike McKell campaign DEX exports", url:"https://disclosures.utah.gov/"},
     {to:"brigham-tremonton-bor-pac", rel:"Gave $29,755, per its state reports", rec:"The Ledger: Real Estate Money", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/realestate.html"},
     {to:"iron-county-bor-pac", rel:"Gave $40,433, per its state reports", rec:"The Ledger: Real Estate Money", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/realestate.html"},
     {to:"cache-valley-aor-pac", rel:"Gave $100,447, per its state reports", rec:"The Ledger: Real Estate Money", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/realestate.html"},
@@ -5957,6 +6182,8 @@ const ENTRIES = [
 { id:"speaker-pac", call:"EN 200.10", type:"org", name:"House Speaker Leadership PAC",
   who:["Leadership PAC tied to the Utah House Speaker."],
   links:[
+    {to:"calvin-roberts", rel:"Gave $3,500 to Calvin Roberts (2024–2025)", date:"2024\u20132025", rec:"Calvin Roberts campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $5,000 (1 payment, 2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"kevin-garn", rel:"Donor: Kevin Garn", date:"2026", rec:"PAC report", url:"https://weber-county-hive.github.io/pac/house-speaker-leadership-pac.html"},
     {to:"western-metals-recycling", rel:"Got $5,000 from Western Metals Recycling", date:"2026", rec:"PAC report", url:"https://weber-county-hive.github.io/pac/house-speaker-leadership-pac.html"},
     {to:"nexiuum-llc", rel:"Got $10,000 from Nexiuum, LLC", date:"Sept. 2, 2026", rec:"PAC report", url:"https://weber-county-hive.github.io/pac/house-speaker-leadership-pac.html"},
@@ -5990,6 +6217,7 @@ const ENTRIES = [
 { id:"spencer-cox", call:"EN 100.27", type:"person", name:"Gov. Spencer Cox",
   who:["Utah governor."],
   links:[
+    {to:"casey-snider", rel:"Gave $2,000 to Rep. Casey Snider (2024)", date:"2024", rec:"Rep. Casey Snider campaign DEX exports", url:"https://disclosures.utah.gov/"},
     {to:"beehive-development-agency", rel:"His reform push (S.B. 337, 2025)", date:"2026", rec:"Our committees page", url:"https://webercountyhive-coder.github.io/committees/weberhivecommitteemidaprojectareas.html"},
     {to:"gc-uta-v-cox-2015", rel:"Defendant, as lieutenant governor", date:"2015", rec:"Federal complaint, as cited on our page", url:"https://webercountyhive-coder.github.io/Transparency/utah-taxpayers-association.html"},
     {to:"alexandra-mareschal", rel:"Appointed Alexandra Mareschal (Utah Court of Appeals)", date:"2026", rec:"Governor's appointment, as cited on our page", url:"https://weber-county-hive.github.io/committees/weber-hive-committee-judicial-confirmation.html"},
@@ -6121,6 +6349,7 @@ const ENTRIES = [
 { id:"adams-pac", call:"EN 200.18", type:"org", name:"Adams Leadership PAC",
   who:["Senate President Stuart Adams's PAC. Officers Stuart Adams and Kyle Palmer; treasurer Kyle Palmer (state registration)."],
   links:[
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $12,500 (8 payments, 2023–2026)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"alliance-for-a-better-utah", rel:"Covered by the Dec. 2024 complaint", date:"Dec. 2024", rec:"KSL reporting, as cited on our page", url:"https://weber-county-hive.github.io/Transparency/weber-hive-enforcement-gap.html"},
     {to:"ucar-pac", rel:"Got $5,201 from it, per its state reports", rec:"State PAC reports (disclosures.utah.gov)", url:"https://disclosures.utah.gov/Search/PublicSearch"},
     {to:"hf-sinclair-pac", rel:"Got $5,500 from it, per its state reports", rec:"State PAC reports (disclosures.utah.gov)", url:"https://disclosures.utah.gov/Search/PublicSearch"},
@@ -6227,6 +6456,7 @@ const ENTRIES = [
 { id:"lincoln-hill", call:"EN 200.20", type:"org", name:"Lincoln Hill Partners PAC",
   who:["Gives to all three leadership PACs: the Speaker's PAC, the Adams Leadership PAC and the House Republican Election Committee."],
   links:[
+    {to:"calvin-roberts", rel:"Gave $2,000 to Calvin Roberts (2025)", date:"2025", rec:"Calvin Roberts campaign DEX exports", url:"https://disclosures.utah.gov/"},
     {to:"plain-city", rel:"Plain City client", rec:"Our Ogden City page", url:"https://webercountyhive-coder.github.io/Ogden-City/gibson-ave-lync.html"},
     {to:"maizee-thompson", rel:"Registered lobbyist: Maizee Thompson", date:"2023\u20132024", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
     {to:"michael-parker", rel:"Registered lobbyist: Michael Parker", date:"2024\u20132025", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
@@ -6335,6 +6565,7 @@ const ENTRIES = [
 { id:"reagan-outdoor-advertising", call:"EN 200.27", type:"org", name:"Reagan Outdoor Advertising",
   who:["Appears on 11 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
+    {to:"mike-mckell", rel:"Gave $6,625 to Sen. Mike McKell (2023–2025)", date:"2023\u20132025", rec:"Sen. Mike McKell campaign DEX exports", url:"https://disclosures.utah.gov/"},
     {to:"nwaor", rel:"Got $3,950 from it, per its state reports", rec:"The Ledger: Real Estate Money", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/realestate.html"},
     {to:"salt-lake-board-of-realtors", rel:"Got $4,250 from it, per its state reports", rec:"The Ledger: Real Estate Money", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/realestate.html"},
     {to:"spencer-cox", rel:"Gave his campaign $50,000", rec:"State campaign finance", url:R.mktg}],
@@ -6748,6 +6979,8 @@ const ENTRIES = [
 { id:"urscc", call:"EN 200.64", type:"org", name:"Utah Republican Senate Campaign Committee",
   who:["Senate Republican caucus PAC (created Jan. 17, 2014). About $3,458,307 spent 2018–Sept. 25, 2026. Officers: Senate President Stuart Adams, Sen. Kirk Cullimore, Kyle Palmer (treasurer). Its treasurer's firm, Irish Elk LLC, got at least $386,453.15 (2021–2026)."],
   links:[
+    {to:"mike-mckell", rel:"Gave $22,500 to Sen. Mike McKell (2023–2024)", date:"2023\u20132024", rec:"Sen. Mike McKell campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospac", rel:"Utah HOSPAC gave $13,000 (4 payments, 2023–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"gathering-inc", rel:"Paid Gathering, Inc. for signatures", date:"2026", rec:"URSCC report, as read on our Ledger page", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/before-the-ballot.html"},
     {to:"utah-apartment-association-pac", rel:"Received $2,500", date:"2026", rec:"URSCC report", url:"https://webercountyhive-coder.github.io/pac/utah-republican-senate-campaign-committee.html"},
     {to:"utah-rural-electric-pac", rel:"Received $4,000", date:"2026", rec:"URSCC report", url:"https://webercountyhive-coder.github.io/pac/utah-republican-senate-campaign-committee.html"},
@@ -6858,6 +7091,7 @@ const ENTRIES = [
 { id:"central-utah-gop-house-pac", call:"EN 200.70", type:"org", name:"Central Utah GOP House PAC",
   who:["Leadership PAC (created Nov. 26, 2018) moving mostly $1,000 checks to Utah Republicans. Two rosters: Statement of Organization officers Cory Maloy and Bradley Daw with Mike McKell as treasurer; corporation filing (2020) directors Brady Brammer (also registered agent), Cory Maloy and Jon Hawkins. Paid $1,000 to each of the three directors in Dec. 2024."],
   links:[
+    {to:"mike-mckell", rel:"Gave $1,000 to Sen. Mike McKell (2024)", date:"2024", rec:"Sen. Mike McKell campaign DEX exports", url:"https://disclosures.utah.gov/"},
     {to:"ucar-pac", rel:"Got $500 from it, per its state reports", rec:"State PAC reports (disclosures.utah.gov)", url:"https://disclosures.utah.gov/Search/PublicSearch"},
     {to:"lincoln-hill-pac", rel:"Got $5,000 from it, per its state reports", rec:"The Ledger: The Biggest Donors, So Far", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/biggest-donors-flip.html"},
     {to:"brady-brammer", rel:"Director and registered agent (corporation filing)", rec:"Utah Division of Corporations #11914553-0140", url:R.cugop},
@@ -7339,6 +7573,9 @@ const ENTRIES = [
 { id:"utah-bankers-association", call:"EN 200.108", type:"org", name:"Utah Bankers Association",
   who:["Everything Else giver in our Money in politics tab: $763,859 reported (Expenditures out of the association's PAC, 2018 through 9/25/2026: full DEX export ($641,259.45, through 6/11/2026) plus $122,600 on the 2026 September 30th Report. By-year figures are rounded. Does not include the $100,000 to Utahns for Balanced Government, which was returned.).", "Each amount comes from state campaign finance reports, as counted on our Ledger page linked below."],
   links:[
+    {to:"calvin-roberts", rel:"Gave $1,500 to Calvin Roberts (2024–2025)", date:"2024\u20132025", rec:"Calvin Roberts campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"casey-snider", rel:"Gave $1,350 to Rep. Casey Snider (2024–2025)", date:"2024\u20132025", rec:"Rep. Casey Snider campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"mike-mckell", rel:"Gave $2,500 to Sen. Mike McKell (2023–2026)", date:"2023\u20132026", rec:"Sen. Mike McKell campaign DEX exports", url:"https://disclosures.utah.gov/"},
     {to:"steve-young", rel:"Registered lobbyist: Steve Young", date:"2014\u20132019", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
     {to:"travis-wood", rel:"Registered lobbyist: Travis Wood", date:"2014\u20132014", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
     {to:"george-sutton", rel:"Registered lobbyist: George Sutton", date:"2012\u20132022", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
@@ -7390,6 +7627,7 @@ const ENTRIES = [
 { id:"lincoln-hill-pac", call:"EN 200.110", type:"org", name:"Lincoln Hill PAC",
   who:["Political action committee registered with the state.", "From our PAC research tracker (state PAC filings); read the filings on the state disclosure site.", "PACs giver in our Money in politics tab: $495,965 reported (2022-2026).", "Each amount comes from state campaign finance reports, as counted on our Ledger page linked below."],
   links:[
+    {to:"casey-snider", rel:"Gave $2,500 to Rep. Casey Snider (2023–2026)", date:"2023\u20132026", rec:"Rep. Casey Snider campaign DEX exports", url:"https://disclosures.utah.gov/"},
     {to:"bankhead-strategies", rel:"Got $15,000 from Bankhead Strategies", rec:"Lincoln Hill PAC reports", url:"https://weber-county-hive.github.io/pac/lincoln-hill-pac-case.html"},
     {to:"trevor-lee", rel:"Gave $300, per its state reports", rec:"The Ledger: The Biggest Donors, So Far", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/biggest-donors-flip.html"},
     {to:"candice-pierucci", rel:"Gave $500, per its state reports", rec:"The Ledger: The Biggest Donors, So Far", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/biggest-donors-flip.html"},
@@ -7430,6 +7668,8 @@ const ENTRIES = [
 { id:"pacificorp", call:"EN 200.111", type:"org", name:"PacifiCorp",
   who:["Energy giver in our Money in politics tab: $453,150 reported (Contributions out, 2018-2026: sum of every individually itemized PacifiCorp/Rocky Mountain Power check recorded year by year. Includes a $2,500 check to Cox (8/13/2019) and a $1,500 check to Hemmert (8/23/2019) from a results page pulled 8/12/2026. Pre-2018 out of scope by decision.).", "Each amount comes from state campaign finance reports, as counted on our Ledger page linked below."],
   links:[
+    {to:"casey-snider", rel:"Gave $1,000 to Rep. Casey Snider (2023–2024)", date:"2023\u20132024", rec:"Rep. Casey Snider campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"mike-mckell", rel:"Gave $1,500 to Sen. Mike McKell (2023–2025)", date:"2023\u20132025", rec:"Sen. Mike McKell campaign DEX exports", url:"https://disclosures.utah.gov/"},
     {to:"utah-psc", rel:"Facebook renewable contract approved by the PSC (2016)", date:"2016", rec:"PSC Docket 16-035-27, as cited on our page", url:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-meta-eagle-mountain.html"},
     {to:"utah-psc", rel:"Rates and contracts set by the Public Service Commission", rec:"Our Transparency page", url:"https://weber-county-hive.github.io/Transparency/clean-energy-charge.html"},
     {to:"maizee-thompson", rel:"Registered lobbyist: Maizee Thompson", date:"2026\u2013active", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
@@ -7460,6 +7700,7 @@ const ENTRIES = [
 { id:"tourism-works-pac", call:"EN 200.113", type:"org", name:"Tourism Works PAC",
   who:["Everything Else giver in our Money in politics tab: $294,328 reported (expenditures out, 2018 through 9/25/2026 (nine DEX exports), including small accounting, bank and dues payments; $0 rows and deleted rows excluded).", "Each amount comes from state campaign finance reports, as counted on our Ledger page linked below."],
   links:[
+    {to:"mike-mckell", rel:"Gave $1,750 to Sen. Mike McKell (2023–2025)", date:"2023\u20132025", rec:"Sen. Mike McKell campaign DEX exports", url:"https://disclosures.utah.gov/"},
     {to:"zions-bank", rel:"Gave $69, per its state reports", rec:"The Ledger: Everything Else", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/everythingelse.html"},
     {to:"karen-kwan", rel:"Gave $200, per its state reports", rec:"The Ledger: Everything Else", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/everythingelse.html"},
     {to:"cal-musselman", rel:"Gave $200, per its state reports", rec:"The Ledger: Everything Else", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/everythingelse.html"},
@@ -7618,6 +7859,65 @@ const ENTRIES = [
 { id:"utah-petroleum-association-pac", call:"EN 200.121", type:"org", name:"Utah Petroleum Association PAC",
   who:["Energy giver in our Money in politics tab: $146,600 reported (Expenditures out, 2020-2026, from the PAC's full DEX export (2026 partial year). Contributions in over the same period: $191,120.).", "Each amount comes from state campaign finance reports, as counted on our Ledger page linked below."],
   links:[
+    {to:"hoang-nguyen", rel:"Gave $200 (1 payment, 2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"troy-shelley", rel:"Gave $200 (1 payment, 2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"raymond-ward", rel:"Gave $200 (1 payment, 2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"tiara-auxier", rel:"Gave $200 (1 payment, 2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"tyler-clancy", rel:"Gave $200 (1 payment, 2024)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"colin-jack", rel:"Gave $200 (1 payment, 2023)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"scott-chew", rel:"Gave $200 (1 payment, 2021)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"conservative-millennials-pac", rel:"Gave $225 (1 payment, 2023)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"walt-brooks", rel:"Gave $300 (1 payment, 2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"stephanie-pitcher", rel:"Gave $400 (2 payments, 2025–2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"cal-musselman", rel:"Gave $400 (2 payments, 2024–2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"ariel-defay", rel:"Gave $400 (2 payments, 2024–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"paul-cutler", rel:"Gave $400 (2 payments, 2024–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"thomas-peterson", rel:"Gave $400 (2 payments, 2024–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"francis-gibson", rel:"Gave $500 (1 payment, 2020)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-republican-party", rel:"Gave $500 (1 payment, 2020)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"dan-hemmert", rel:"Gave $500 (1 payment, 2020)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"karianne-lisonbee", rel:"Gave $600 (2 payments, 2023–2024)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"jason-kyle", rel:"Gave $600 (3 payments, 2023–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"wayne-harper", rel:"Gave $600 (2 payments, 2023–2024)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"angela-romero", rel:"Gave $600 (3 payments, 2023–2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"john-johnson", rel:"Gave $600 (3 payments, 2023–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"doug-owens", rel:"Gave $800 (4 payments, 2022–2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"candice-pierucci", rel:"Gave $800 (4 payments, 2022–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"sandra-hollins", rel:"Gave $800 (4 payments, 2021–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"karen-mayne", rel:"Gave $800 (2 payments, 2020–2021)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"jordan-teuscher", rel:"Gave $900 (3 payments, 2023–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"chris-wilson", rel:"Gave $900 (4 payments, 2023–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"stewart-barlow", rel:"Gave $900 (3 payments, 2022–2024)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"kathleen-riebe", rel:"Gave $900 (3 payments, 2020–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"timothy-hawkes", rel:"Gave $900 (3 payments, 2020–2021)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"ryan-wilcox", rel:"Gave $1,000 (5 payments, 2021–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"david-hinkins", rel:"Gave $1,000 (5 payments, 2020–2024)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"daniel-mccay", rel:"Gave $1,100 (4 payments, 2022–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"casey-snider", rel:"Gave $1,100 (4 payments, 2020–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"christine-watkins", rel:"Gave $1,200 (6 payments, 2020–2024)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"kay-christofferson", rel:"Gave $1,200 (6 payments, 2020–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"derrin-owens", rel:"Gave $1,400 (5 payments, 2021–2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"melissa-ballard", rel:"Gave $1,400 (7 payments, 2020–2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"kirk-cullimore", rel:"Gave $1,500 (4 payments, 2022–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"mike-mckell", rel:"Gave $1,500 (5 payments, 2021–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"robert-spendlove", rel:"Gave $1,500 (5 payments, 2020–2023)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"david-buxton", rel:"Gave $1,600 (4 payments, 2020–2023)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"keven-stratton", rel:"Gave $1,600 (6 payments, 2020–2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"curtis-bramble", rel:"Gave $1,650 (5 payments, 2020–2023)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"todd-weiler", rel:"Gave $1,700 (6 payments, 2020–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"lincoln-fillmore", rel:"Gave $1,800 (6 payments, 2020–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"scott-sandall", rel:"Gave $1,800 (6 payments, 2020–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"ann-millner", rel:"Gave $2,200 (6 payments, 2021–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"jefferson-moss", rel:"Gave $2,200 (5 payments, 2020–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"don-ipson", rel:"Gave $2,200 (6 payments, 2020–2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"val-peterson", rel:"Gave $2,300 (6 payments, 2021–2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"jerry-stevenson", rel:"Gave $2,300 (6 payments, 2020–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"ronald-winterton", rel:"Gave $2,300 (6 payments, 2020–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"luz-escamilla", rel:"Gave $2,300 (6 payments, 2020–2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"carl-albrecht", rel:"Gave $2,400 (8 payments, 2020–2026)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"evan-vickers", rel:"Gave $2,500 (5 payments, 2020–2024)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"brad-wilson", rel:"Gave $3,000 (3 payments, 2020–2022)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
+    {to:"chad-calvert", rel:"Vice chairman: Chad Calvert (Chevron)", rec:"PAC ledger overview (our research database)", url:"https://disclosures.utah.gov/"},
     {to:"mark-buchi", rel:"Registered lobbyist: Mark Buchi", date:"2015\u20132020", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
     {to:"steve-young", rel:"Registered lobbyist: Steve Young", date:"2015\u20132019", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
     {to:"spencer-stokes", rel:"Registered lobbyist: Spencer Stokes", date:"2025\u2013active", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
@@ -8108,6 +8408,7 @@ const ENTRIES = [
 { id:"agpac", call:"EN 200.161", type:"org", name:"AGPAC",
   who:["Political action committee registered with the state. On file since 12/22/2008.", "Officers named in its state filings: Jim Webb (chairman), Mike Kohler (vice president), Darren Hedin (treasurer).", "From our PAC research tracker (state PAC filings); read the filings on the state disclosure site."],
   links:[
+    {to:"mike-mckell", rel:"Gave $1,750 to Sen. Mike McKell (2023–2025)", date:"2023\u20132025", rec:"Sen. Mike McKell campaign DEX exports", url:"https://disclosures.utah.gov/"},
     {to:"spencer-cox", rel:"Gave $15,000, per its state reports", rec:"State PAC reports (disclosures.utah.gov)", url:"https://disclosures.utah.gov/Search/PublicSearch"},
     {to:"stephanie-pitcher", rel:"Gave $0, per its state reports", rec:"State PAC reports (disclosures.utah.gov)", url:"https://disclosures.utah.gov/Search/PublicSearch"},
     {to:"candice-pierucci", rel:"Gave $500, per its state reports", rec:"State PAC reports (disclosures.utah.gov)", url:"https://disclosures.utah.gov/Search/PublicSearch"},
@@ -8296,6 +8597,7 @@ const ENTRIES = [
 { id:"fresh-air-pac", call:"EN 200.177", type:"org", name:"Fresh Air PAC",
   who:["Political action committee registered with the state. Formed 6/3/2021.", "Officers named in its state filings: David Garbett (chair), Travis Suite, TJ Ellerbeck (treasurer).", "From our PAC research tracker (state PAC filings); read the filings on the state disclosure site."],
   links:[
+    {to:"mike-mckell", rel:"Gave $2,250 to Sen. Mike McKell (2023–2025)", date:"2023\u20132025", rec:"Sen. Mike McKell campaign DEX exports", url:"https://disclosures.utah.gov/"},
     {to:"jefferson-moss", rel:"Gave $250, per its state reports", rec:"State PAC reports (disclosures.utah.gov)", url:"https://disclosures.utah.gov/Search/PublicSearch"},
     {to:"keith-grover", rel:"Gave $250, per its state reports", rec:"State PAC reports (disclosures.utah.gov)", url:"https://disclosures.utah.gov/Search/PublicSearch"},
     {to:"ann-millner", rel:"Gave $250, per its state reports", rec:"State PAC reports (disclosures.utah.gov)", url:"https://disclosures.utah.gov/Search/PublicSearch"},
@@ -9303,6 +9605,7 @@ const ENTRIES = [
 { id:"conservative-millennials-pac", call:"EN 200.276", type:"org", name:"Conservative Millennials PAC",
   who:["Political action committee in the network our Voter Quick Scan counts as insider money. Gave Rep. Jordan Teuscher $7,200 (2022–2026). Rep. Jake Sawyer was fined for reporting one of its 2024 contributions late."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $225 (1 payment, 2023)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
     {to:"jordan-teuscher", rel:"Gave $7,200 (2022–2026)", date:"2022\u20132026", rec:"His filed reports", url:"https://weber-county-hive.github.io/Utah-House/weber-hive-teuscher.html"},
     {to:"jake-sawyer", rel:"Contribution on his 2024 General Report (reported late; fined)", date:"2024", rec:"Lt. Governor fine records, as cited", url:"https://weber-county-hive.github.io/candidates2026/hd9-choberka-sawyer.html"}],
   pages:[{t:"Utah House: Jordan Teuscher", u:"https://weber-county-hive.github.io/Utah-House/weber-hive-teuscher.html"}, {t:"Candidates 2026: HD-9 Choberka vs. Sawyer", u:"https://weber-county-hive.github.io/candidates2026/hd9-choberka-sawyer.html"}] },
@@ -9322,6 +9625,95 @@ const ENTRIES = [
 { id:"utah-hospac", call:"EN 200.279", type:"org", name:"Utah HOSPAC",
   who:["The Utah Hospital Association's PAC, governed by a committee of member-hospital administrators and government relations staff, per the association. Gave Rep. Anthony Loubet $500; Rep. Katy Hall lists it among her PAC donors this cycle."],
   links:[
+    {to:"casey-snider", rel:"Gave $2,000 to Rep. Casey Snider (2024–2025)", date:"2024\u20132025", rec:"Rep. Casey Snider campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"mike-mckell", rel:"Gave $2,500 to Sen. Mike McKell (2023–2025)", date:"2023\u20132025", rec:"Sen. Mike McKell campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"doug-welton", rel:"Gave $250 (1 payment, 2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"david-shallenberger", rel:"Gave $250 (1 payment, 2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"karen-peterson", rel:"Gave $250 (1 payment, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"nelson-abbott", rel:"Gave $250 (1 payment, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"walt-brooks", rel:"Gave $350 (1 payment, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"mike-kohler", rel:"Gave $350 (1 payment, 2022)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"tracy-miller", rel:"Gave $500 (1 payment, 2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"troy-shelley", rel:"Gave $500 (1 payment, 2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"calvin-roberts", rel:"Gave $500 (1 payment, 2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"trevor-lee", rel:"Gave $500 (1 payment, 2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"scott-chew", rel:"Gave $500 (1 payment, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"norman-thurston", rel:"Gave $500 (1 payment, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"jason-kyle", rel:"Gave $700 (2 payments, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"colin-jack", rel:"Gave $700 (2 payments, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"cheryl-acton", rel:"Gave $700 (2 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"carol-moss", rel:"Gave $700 (2 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"luz-escamilla", rel:"Gave $750 (1 payment, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"karen-mayne", rel:"Gave $750 (1 payment, 2022)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"melissa-ballard", rel:"Gave $750 (1 payment, 2022)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"rex-shipp", rel:"Gave $850 (2 payments, 2022–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"karen-kwan", rel:"Gave $850 (2 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"ronald-winterton", rel:"Gave $1,000 (1 payment, 2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"logan-monson", rel:"Gave $1,000 (1 payment, 2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"joseph-elison", rel:"Gave $1,000 (2 payments, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"tyler-clancy", rel:"Gave $1,000 (2 payments, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"cal-musselman", rel:"Gave $1,000 (2 payments, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"sandra-hollins", rel:"Gave $1,000 (2 payments, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"matt-macpherson", rel:"Gave $1,000 (2 payments, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"paul-cutler", rel:"Gave $1,000 (1 payment, 2022)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"jill-koford", rel:"Gave $1,100 (2 payments, 2022–2026)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"thomas-peterson", rel:"Gave $1,200 (4 payments, 2024–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"cory-maloy", rel:"Gave $1,250 (2 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"carl-albrecht", rel:"Gave $1,250 (2 payments, 2022–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"katy-hall", rel:"Gave $1,350 (3 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"doug-fiefia", rel:"Gave $1,500 (2 payments, 2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"stephanie-gricius", rel:"Gave $1,500 (3 payments, 2024–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"anthony-loubet", rel:"Gave $1,500 (3 payments, 2024–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"derek-brown", rel:"Gave $1,500 (3 payments, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"stewart-barlow", rel:"Gave $1,500 (3 payments, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"ariel-defay", rel:"Gave $1,500 (3 payments, 2024–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"christine-watkins", rel:"Gave $1,500 (3 payments, 2022–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"doug-owens", rel:"Gave $1,500 (3 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"jordan-teuscher", rel:"Gave $1,600 (2 payments, 2023–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"bridger-bolinder", rel:"Gave $1,750 (3 payments, 2024–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"angela-romero", rel:"Gave $1,750 (3 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"wayne-harper", rel:"Gave $2,000 (2 payments, 2024–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"karianne-lisonbee", rel:"Gave $2,000 (2 payments, 2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"david-buxton", rel:"Gave $2,000 (2 payments, 2023)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"curtis-bramble", rel:"Gave $2,000 (2 payments, 2023)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"scott-sandall", rel:"Gave $2,000 (3 payments, 2022–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"ken-ivory", rel:"Gave $2,000 (4 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"keith-grover", rel:"Gave $2,000 (3 payments, 2022–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"evan-vickers", rel:"Gave $2,000 (2 payments, 2022–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"stephen-whyte", rel:"Gave $2,050 (4 payments, 2022–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"candice-pierucci", rel:"Gave $2,100 (3 payments, 2022–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"derrin-owens", rel:"Gave $2,250 (3 payments, 2023–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"kirk-cullimore", rel:"Gave $2,500 (2 payments, 2024–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"jerry-stevenson", rel:"Gave $2,500 (2 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"val-peterson", rel:"Gave $2,750 (3 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"ryan-wilcox", rel:"Gave $3,000 (2 payments, 2024–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"daniel-mccay", rel:"Gave $3,000 (3 payments, 2024–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"james-dunnigan", rel:"Gave $3,000 (3 payments, 2024–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"lincoln-fillmore", rel:"Gave $3,000 (4 payments, 2023–2026)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"mike-mckell", rel:"Gave $3,000 (4 payments, 2023–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"jefferson-moss", rel:"Gave $3,000 (3 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"robert-spendlove", rel:"Gave $3,000 (3 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"brad-wilson", rel:"Gave $3,000 (2 payments, 2022)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"david-hinkins", rel:"Gave $3,500 (5 payments, 2023–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"steve-eliason", rel:"Gave $3,500 (3 payments, 2022–2026)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"mike-kennedy", rel:"Gave $4,000 (4 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"don-ipson", rel:"Gave $4,500 (5 payments, 2023–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"stuart-adams", rel:"Gave $4,500 (2 payments, 2022–2026)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"chris-wilson", rel:"Gave $4,750 (5 payments, 2022–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"speaker-pac", rel:"Gave $5,000 (1 payment, 2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"todd-weiler", rel:"Gave $5,000 (6 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"ann-millner", rel:"Gave $5,000 (4 payments, 2022–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"jon-hawkins", rel:"Gave $5,150 (5 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"raymond-ward", rel:"Gave $5,500 (7 payments, 2022–2024)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"brady-brammer", rel:"Gave $5,750 (6 payments, 2024–2026)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"casey-snider", rel:"Gave $8,000 (4 payments, 2024–2026)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"adams-pac", rel:"Gave $12,500 (8 payments, 2023–2026)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"urscc", rel:"Gave $13,000 (4 payments, 2023–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"mike-schultz", rel:"Gave $24,000 (7 payments, 2024–2026)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
+    {to:"utah-hospitals-association", rel:"PAC of the Utah Hospitals & Health Systems Association (created Dec. 22, 2008)", date:"2008", rec:"HOSPAC statement of organization, filed with the Lieutenant Governor", url:"https://disclosures.utah.gov/"},
+    {to:"david-gessel", rel:"Treasurer: David C. Gessel", rec:"HOSPAC statement of organization, filed with the Lieutenant Governor", url:"https://disclosures.utah.gov/"},
+    {to:"michael-jensen", rel:"Officer: Michael Jensen", rec:"HOSPAC statement of organization, filed with the Lieutenant Governor", url:"https://disclosures.utah.gov/"},
+    {to:"joseph-krella", rel:"Officer: Joseph Krella", rec:"HOSPAC statement of organization, filed with the Lieutenant Governor", url:"https://disclosures.utah.gov/"},
     {to:"anthony-loubet", rel:"Gave $500", rec:"Campaign finance reports", url:"https://weber-county-hive.github.io/candidates2026/hd27-loubet-oates.html"},
     {to:"katy-hall", rel:"Gave to her this cycle", date:"2026", rec:"Campaign finance reports", url:"https://weber-county-hive.github.io/candidates2026/hd11-calder-hall.html"}],
   pages:[{t:"Candidates 2026: HD-27 Loubet vs. Oates", u:"https://weber-county-hive.github.io/candidates2026/hd27-loubet-oates.html"}, {t:"Candidates 2026: HD-11 Calder vs. Hall", u:"https://weber-county-hive.github.io/candidates2026/hd11-calder-hall.html"}] },
@@ -11184,6 +11576,7 @@ const ENTRIES = [
 { id:"utah-republican-party", call:"EN 200.452", type:"org", name:"Utah Republican Party",
   who:["The state Republican Party. Its State Party Indicia postage program and party giving appear across Hive Ledger and candidate files."],
   links:[
+    {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $500 (1 payment, 2020)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
     {to:"union-pacific-railroad", rel:"Received $5,000 from Union Pacific Railroad", rec:"The Ledger: Energy Money", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/energy.html"},
     {to:"micron-technology-inc", rel:"Received $1,000 from Micron Technology, Inc.", rec:"The Ledger: Tech Money", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/tech.html"},
     {to:"domo-inc", rel:"Received $10,000 from Domo, Inc.", rec:"The Ledger: Tech Money", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/tech.html"},
@@ -11227,6 +11620,7 @@ const ENTRIES = [
 { id:"utah-medical-pac", call:"EN 200.458", type:"org", name:"Utah Medical PAC",
   who:["Political action committee of Utah's medical community. Gave $300 to Matt MacPherson (Aug. 2024) and $4,000 to the House Republican Election Committee; Joel Ferry's 2018–2022 reports list it as a giver."],
   links:[
+    {to:"casey-snider", rel:"Gave $1,000 to Rep. Casey Snider (2024–2025)", date:"2024\u20132025", rec:"Rep. Casey Snider campaign DEX exports", url:"https://disclosures.utah.gov/"},
     {to:"matt-macpherson", rel:"Gave $300 (Aug. 23, 2024)", date:"2024", rec:"His campaign report, as read on our page", url:"https://webercountyhive-coder.github.io/candidates2026/hd26-macpherson-finch.html"},
     {to:"uhrec", rel:"Gave $4,000", date:"2026", rec:"UHREC report, as read on our page", url:"https://webercountyhive-coder.github.io/pac/uhrec-pac.html"},
     {to:"joel-ferry", rel:"Gave to his 2018–2022 campaigns", rec:"His campaign reports, as read on our Ferry family page", url:"https://webercountyhive-coder.github.io/-Political-Pedigrees/ferry-family.html"}],
@@ -11241,6 +11635,9 @@ const ENTRIES = [
 { id:"utah-rural-electric-pac", call:"EN 200.460", type:"org", name:"Utah Rural Electric PAC",
   who:["PAC of Utah's rural electric cooperatives. Gave $4,000 to the Utah Republican Senate Campaign Committee (July 19, 2026) and $2,500 to the House Republican Election Committee."],
   links:[
+    {to:"calvin-roberts", rel:"Gave $1,000 to Calvin Roberts (2025)", date:"2025", rec:"Calvin Roberts campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"casey-snider", rel:"Gave $3,000 to Rep. Casey Snider (2024–2025)", date:"2024\u20132025", rec:"Rep. Casey Snider campaign DEX exports", url:"https://disclosures.utah.gov/"},
+    {to:"mike-mckell", rel:"Gave $2,000 to Sen. Mike McKell (2023–2024)", date:"2023\u20132024", rec:"Sen. Mike McKell campaign DEX exports", url:"https://disclosures.utah.gov/"},
     {to:"urscc", rel:"Gave $4,000 (July 19, 2026)", date:"2026", rec:"URSCC report", url:"https://webercountyhive-coder.github.io/pac/utah-republican-senate-campaign-committee.html"},
     {to:"uhrec", rel:"Gave $2,500", date:"2026", rec:"UHREC report", url:"https://webercountyhive-coder.github.io/pac/uhrec-pac.html"}],
   pages:[{t:"URSCC", u:"https://webercountyhive-coder.github.io/pac/utah-republican-senate-campaign-committee.html"}] },
@@ -11540,7 +11937,32 @@ const ENTRIES = [
   who:["Federal COVID-19 vaccine program (2020): over $12 billion in direct federal investment, with the Defense Department helping run distribution, as discussed in essay E-2026-004."],
   links:[
     {to:"donald-trump", rel:"Run by his administration", date:"2020", rec:"Essay E-2026-004, facts checked", url:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/E-2026-004.html"}],
-  pages:[{t:"Essay E-2026-004", u:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/E-2026-004.html"}] }
+  pages:[{t:"Essay E-2026-004", u:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/E-2026-004.html"}] },
+{ id:"nilson-foundation", call:"EN 200.507", type:"org", name:"Nilson Foundation Inc. (Ogden)", np:true,
+  who:["Utah nonprofit corporation formed July 21, 2026 (entity no. 14718161-0140), described on its website as an initiative of Nilson Homes. Officers on its state filing: Jed Nilson (president), Mike Ostermiller (treasurer, registered agent and incorporator), Anne Dunaway (secretary) and Steve Cameron (director). Its July 2026 flyers said \"501(c)(3) NONPROFIT\" and \"ALL DONATIONS ARE Tax-Deductible\"; IRS searches on Aug. 31 and Sept. 3, 2026 found no determination for it. The IRS has since approved it: a determination letter dated Oct. 20, 2026 recognizes it under Section 501(c)(3), effective July 21, 2026, with deductible gifts (EIN 42-4280366; IRS search and letter read Dec. 6, 2026)."],
+  links:[
+    {to:"jed-nilson", rel:"President: Jed Nilson", date:"July 21, 2026", rec:"Utah Division of Corporations entity record and Articles of Incorporation", url:"https://weber-county-hive.github.io/Transparency/nilson-foundation.html"},
+    {to:"mike-ostermiller", rel:"Treasurer, registered agent and incorporator: Mike Ostermiller", date:"July 21, 2026", rec:"Utah Division of Corporations entity record and Articles of Incorporation", url:"https://weber-county-hive.github.io/Transparency/nilson-foundation.html"},
+    {to:"anne-dunaway", rel:"Secretary: Anne Dunaway", date:"July 21, 2026", rec:"Utah Division of Corporations entity record and Articles of Incorporation", url:"https://weber-county-hive.github.io/Transparency/nilson-foundation.html"},
+    {to:"steve-cameron", rel:"Director: Steve Cameron", date:"July 21, 2026", rec:"Utah Division of Corporations entity record and Articles of Incorporation", url:"https://weber-county-hive.github.io/Transparency/nilson-foundation.html"},
+    {to:"nilson-homes", rel:"Website calls it \"an initiative of Nilson Homes\"; flyer email used the nilsonhomes.com domain", date:"2026", rec:"nilsonfoundation.com, read Sept. and Dec. 2026", url:"https://weber-county-hive.github.io/Transparency/nilson-foundation.html"},
+    {to:"healing-collective-utah", rel:"Same two founders formed The Healing Collective Utah in Aug. 2025", date:"2025\u20132026", rec:"Utah Division of Corporations entity record and Articles of Incorporation", url:"https://weber-county-hive.github.io/Transparency/nilson-foundation.html"}],
+  pages:[{t:"Transparency: Ten Days — The Nilson Foundation", u:"https://weber-county-hive.github.io/Transparency/nilson-foundation.html"}, {t:"IRS determination letter, Oct. 20, 2026", u:"https://apps.irs.gov/pub/epostcard/dl/FinalLetter_42-4280366_NILSONFOUNDATIONINC_07212026_v1.0.pdf"}] },
+{ id:"healing-collective-utah", call:"EN 200.508", type:"org", name:"The Healing Collective Utah Inc.", np:true,
+  who:["Utah nonprofit corporation incorporated Aug. 26, 2025 in Ogden. Officers on its Articles of Incorporation: Jed Nilson (president), Mike Ostermiller (treasurer), Heather Nilson (secretary), Kristy Ostermiller (director) and Mariah Law (registered agent and incorporator). Mike Ostermiller lists it as an unpaid board seat on his 2026 MIDA disclosure. The second nonprofit Nilson and Ostermiller filed together, about a year before the Nilson Foundation."],
+  links:[
+    {to:"jed-nilson", rel:"President: Jed Nilson", date:"Aug. 26, 2025", rec:"Utah Division of Corporations entity record and Articles of Incorporation", url:"https://weber-county-hive.github.io/Unelected-Power/mike-ostermiller.html"},
+    {to:"mike-ostermiller", rel:"Treasurer: Mike Ostermiller (also on his 2026 MIDA disclosure as an unpaid board seat)", date:"Aug. 26, 2025", rec:"Utah Division of Corporations entity record and Articles of Incorporation; his 2026 MIDA financial disclosure", url:"https://weber-county-hive.github.io/Unelected-Power/mike-ostermiller.html"},
+    {to:"heather-nilson", rel:"Secretary: Heather Nilson", date:"Aug. 26, 2025", rec:"Utah Division of Corporations entity record and Articles of Incorporation", url:"https://weber-county-hive.github.io/Unelected-Power/mike-ostermiller.html"},
+    {to:"kristy-ostermiller", rel:"Director: Kristy Ostermiller", date:"Aug. 26, 2025", rec:"Utah Division of Corporations entity record and Articles of Incorporation", url:"https://weber-county-hive.github.io/Unelected-Power/mike-ostermiller.html"},
+    {to:"mariah-law", rel:"Registered agent and incorporator: Mariah Law", date:"Aug. 26, 2025", rec:"Utah Division of Corporations entity record and Articles of Incorporation", url:"https://weber-county-hive.github.io/Unelected-Power/mike-ostermiller.html"},
+    {to:"nilson-foundation", rel:"Same two founders (Nilson and Ostermiller) formed the Nilson Foundation in July 2026", date:"2025\u20132026", rec:"Utah Division of Corporations entity record and Articles of Incorporation", url:"https://weber-county-hive.github.io/Transparency/nilson-foundation.html"}],
+  pages:[{t:"Unelected Power: Mike Ostermiller", u:"https://weber-county-hive.github.io/Unelected-Power/mike-ostermiller.html"}, {t:"Transparency: Ten Days — The Nilson Foundation", u:"https://weber-county-hive.github.io/Transparency/nilson-foundation.html"}] },
+{ id:"utah-hospitals-association", call:"EN 200.509", type:"org", name:"Utah Hospitals & Health Systems Association",
+  who:["Trade association for Utah hospitals and health systems. Utah HOSPAC's statement of organization names it as the group the PAC represents."],
+  links:[
+    {to:"utah-hospac", rel:"Its PAC: Utah HOSPAC", date:"2008", rec:"HOSPAC statement of organization, filed with the Lieutenant Governor", url:"https://disclosures.utah.gov/"}],
+  pages:[] }
 ];
 
 // Lobbying clients from the state lobbyist register (our Oct. 27, 2026 copy). active = registered then; ended = past registrations (years).
