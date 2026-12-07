@@ -21,7 +21,7 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
 .how{background:var(--card);border:1px solid var(--border);border-left:5px solid var(--gold);border-radius:8px;padding:16px 18px;margin-bottom:22px}
 .how ul{margin:8px 0 0 22px}
 .controls{position:sticky;top:0;z-index:5;background:var(--paper);padding:10px 0 12px;border-bottom:1px solid var(--border);margin-bottom:16px}
-#q,#mq,#pq,#bq,#lq{width:100%;font:19px Inter,sans-serif;padding:14px 16px;border:2px solid var(--border);border-radius:10px;background:#fff}
+#q,#mq,#pq,#bq,#lq,#blq{width:100%;font:19px Inter,sans-serif;padding:14px 16px;border:2px solid var(--border);border-radius:10px;background:#fff}
 #q:focus,#mq:focus,#pq:focus,#bq:focus,#lq:focus{outline:none;border-color:var(--gold)}
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 .filters button{font:600 16px Inter,sans-serif;padding:10px 16px;border-radius:999px;border:2px solid var(--dark);background:#fff;color:var(--dark);cursor:pointer}
@@ -124,6 +124,7 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
   <button id="t-pids" role="tab" aria-selected="false">PIDs</button>
   <button id="t-boards" role="tab" aria-selected="false">Boards &amp; committees</button>
   <button id="t-lobby" role="tab" aria-selected="false">Lobbyists</button>
+  <button id="t-bills" role="tab" aria-selected="false">Bills</button>
 </div>
 <div id="tab-people">
 <div class="how" id="compare" style="border-left-color:#2f5f8a">
@@ -144,6 +145,7 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
     <button data-f="person">People</button>
     <button data-f="org">Organizations</button>
     <button data-f="np">Nonprofits</button>
+    <button data-f="cs">Court cases</button>
   </div>
   <div class="count" id="count"></div>
 </div>
@@ -215,6 +217,21 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
   </div>
   <div id="llist"></div>
 </div>
+<div id="tab-bills" hidden>
+  <div class="how" style="border-left-color:#2f5f8a">
+    <strong>Bills</strong> Every bill with a case file in our Legislative Docket. Tap a bill to see its sponsors, how it ended, the grade on our case page, and the biggest givers to each sponsor from the Money in politics tab.
+    <ul>
+      <li>Sponsors come from each bill's case page. "Not listed yet" means the page doesn't name them in a way we could read.</li>
+      <li>Giving to a sponsor is legal and reported. It is shown next to the bill so you can see both, not to say one caused the other.</li>
+    </ul>
+  </div>
+  <div class="controls">
+    <input id="blq" type="search" placeholder="Search a bill number, title, topic or sponsor" aria-label="Search bills">
+    <div class="filters" id="blfilters"></div>
+    <div class="count" id="blcount"></div>
+  </div>
+  <div id="bllist"></div>
+</div>
 <div class="tipbox">
   <strong>Have a record that shows a tie we missed, or one we got wrong?</strong> Obituaries, business filings, deeds, minutes and campaign reports all help. We never name tipsters.
   <p style="margin-top:10px"><a href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">Send a tip or a record →</a></p>
@@ -230,30 +247,34 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
   <p><a href="index.html">Master Index (Hive library)</a> · <a href="https://webercountyhive-coder.github.io/-Political-Pedigrees/">Political Pedigrees</a> · <a href="tips.html">Tips we checked</a> · <a href="https://webercountyhive.substack.com/">Read on Substack</a></p>
 </div>
 
-<script src="encyclopedia-data.js?v=17"></script>
+<script src="encyclopedia-data.js?v=20"></script>
 <script src="money-data.js?v=5"></script>
 <script>
 (function(){
   var byId={}; ENTRIES.forEach(function(e){byId[e.id]=e;});
   document.getElementById('upd').textContent=ENC_UPDATED;
   function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');}
-  function sortName(e){var n=e.name.replace(/^(Rep\.|Sen\.|Gov\.|Speaker)\s+/,'');return e.type==='person'?(n.split(' ').slice(-1)[0]+' '+n):n;}
+  function bare(n){return String(n).replace(/^(Rep\.|Sen\.|Gov\.|Lt\. Gov\.|Speaker|Senate President|Sheriff|Mayor|Commissioner)\s+/,'').replace(/\s*\([^)]*\)\s*$/,'').replace(/\s*"[^"]*"\s*/g,' ').replace(/,?\s+(Jr\.?|Sr\.?|II|III)$/,'').trim();}
+  function sortName(e){if(e.type!=='person')return e.name.replace(/^(The|Case:)\s+/,'');var n=bare(e.name),w=n.split(/\s+/);return w[w.length-1]+' '+n;}
+  function words(s){return String(s||'').toLowerCase().replace(/[.,'"’()]/g,' ').split(/\s+/).filter(Boolean);}
+  function nickOk(a,b){var N={mike:'michael',michael:'mike',cal:'calvin',calvin:'cal',dan:'daniel',daniel:'dan',jim:'james',james:'jim',steve:'steven',steven:'steve',chris:'christopher',christopher:'chris',brad:'bradley',bradley:'brad',tim:'timothy',timothy:'tim',ken:'kenneth',kenneth:'ken',doug:'douglas',douglas:'doug',tami:'tamara',tamara:'tami',jeff:'jeffrey',jeffrey:'jeff',greg:'gregory',gregory:'greg',ron:'ronald',ronald:'ron',jon:'jonathan',jonathan:'jon',rob:'robert',robert:'rob',bob:'robert',dave:'david',david:'dave',matt:'matthew',matthew:'matt',joe:'joseph',joseph:'joe',kate:'katherine',katherine:'kate'};return a===b||N[a]===b;}
+  function matches(hayWords,term){var q=words(term);return q.every(function(x){return hayWords.some(function(h){return h.indexOf(x)===0||nickOk(x,h)})});}
   var filter='all', list=document.getElementById('list'), q=document.getElementById('q');
 
   function render(){
     var term=q.value.trim().toLowerCase();
     var shown=ENTRIES.filter(function(e){
-      if(filter==='np'){if(!e.np)return false;}else if(filter!=='all'&&e.type!==filter)return false;
+      if(filter==='np'){if(!e.np)return false;}else if(filter==='cs'){if(!e.cs)return false;}else if(filter!=='all'&&e.type!==filter)return false;
       if(!term)return true;
       var hay=(e.name+' '+(e.aka||'')+' '+e.call+' '+e.who.join(' ')+' '+e.links.map(function(l){return (l.name||'')+' '+l.rel}).join(' ')).toLowerCase();
-      return hay.indexOf(term)>=0;
-    }).sort(function(a,b){return sortName(a).localeCompare(sortName(b));});
+      return hay.indexOf(term)>=0||matches(words(hay),term);
+    }).map(function(e){e._hit=term&&(e.name.toLowerCase().indexOf(term)>=0||matches(words(e.name+' '+(e.aka||'')),term))?0:1;return e;}).sort(function(a,b){return (a._hit-b._hit)||sortName(a).localeCompare(sortName(b));});
     document.getElementById('count').textContent=shown.length+' of '+ENTRIES.length+' entries';
     var html='', cur='';
     shown.forEach(function(e){
-      var L=sortName(e).charAt(0).toUpperCase();
+      var L=(term&&e._hit===0)?'Name matches':sortName(e).charAt(0).toUpperCase();
       if(L!==cur){ if(cur)html+='</div>'; cur=L; html+='<div class="letter">'+L+'</div><div class="grid">'; }
-      html+='<button class="entry" data-id="'+e.id+'"><span class="nm">'+esc(e.name)+'</span><span class="meta"><span class="badge b-'+e.type+'">'+(e.np?'Nonprofit':e.type==='org'?'Organization':'Person')+'</span>'+esc(e.call)+' · '+e.links.length+' connections</span></button>';
+      html+='<button class="entry" data-id="'+e.id+'"><span class="nm">'+esc(e.name)+'</span><span class="meta"><span class="badge b-'+e.type+'">'+(e.cs?'Court case':e.np?'Nonprofit':e.type==='org'?'Organization':'Person')+'</span>'+esc(e.call)+' · '+e.links.length+' connections</span></button>';
     });
     if(cur)html+='</div>';
     list.innerHTML=html||'<p>No entries match. Try another spelling.</p>';
@@ -262,8 +283,9 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
   function open(id){
     var e=byId[id]; if(!e)return;
     var h='<div class="chead"><div class="cbar"><button id="cback">← Back</button><button id="cclose">Close ✕</button></div>'+
-      '<div class="callno">'+esc(e.call)+' · '+(e.np?'NONPROFIT':e.type==='org'?'ORGANIZATION':'PERSON')+'</div><h2 id="cname">'+esc(e.name)+'</h2>'+(e.aka?'<div class="aka">Also: '+esc(e.aka)+'</div>':'')+'</div><div class="cbody">';
+      '<div class="callno">'+esc(e.call)+' · '+(e.cs?'COURT CASE':e.np?'NONPROFIT':e.type==='org'?'ORGANIZATION':'PERSON')+'</div><h2 id="cname">'+esc(e.name)+'</h2>'+(e.aka?'<div class="aka">Also: '+esc(e.aka)+'</div>':'')+'</div><div class="cbody">';
     h+='<h3>Who '+(e.type==='org'?'it is':'they are')+'</h3><ul class="who">'+e.who.map(function(w){return '<li>'+esc(w)+'</li>'}).join('')+'</ul>';
+    if(typeof BILLDATA!=='undefined'){var bs=BILLDATA.filter(function(b){return b.sp.some(function(x){return x.id===e.id})});if(bs.length)h+='<h3>Bills sponsored ('+bs.length+')</h3><ul class="who">'+bs.map(function(b){var r=b.sp.find(function(x){return x.id===e.id}).role;return '<li><a href="'+esc(b.u)+'">'+esc(b.bill)+' ('+esc(b.year)+'): '+esc(b.title)+'</a> <span class="note">'+esc(r)+(b.grade?' · grade '+esc(b.grade):'')+'</span></li>'}).join('')+'</ul>';}
     if(yearsOf(e).length){h+='<h3>How it grew, year by year</h3><div class="gctl"><button class="gbtn" id="gprev">◀</button><span class="gyear" id="gyear"></span><button class="gbtn" id="gnext">Next year ▶</button><input type="range" id="grange" aria-label="Show through year"></div><div class="chart" id="gchart"></div><p class="note">Each box is a tie from the record, placed in the year it first shows up. Tap a name to open that card. Ties with no date are listed below the chart only.</p>';}
     h+='<h3>Connected to ('+e.links.length+')</h3><ul class="conn">';
     e.links.forEach(function(l){
@@ -363,7 +385,7 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
   }
   /* overlap */
   var dl=document.getElementById('enc-names'); dl.innerHTML=ENTRIES.map(function(e){return '<option value="'+esc(e.name)+'">';}).join('');
-  function findByName(v){ v=(v||'').trim().toLowerCase(); if(!v) return null; return ENTRIES.find(function(e){return e.name.toLowerCase()===v;})||ENTRIES.find(function(e){return e.name.toLowerCase().indexOf(v)>=0;}); }
+  function findByName(v){ v=(v||'').trim().toLowerCase(); if(!v) return null; return ENTRIES.find(function(e){return e.name.toLowerCase()===v;})||ENTRIES.find(function(e){return e.name.toLowerCase().indexOf(v)>=0;})||ENTRIES.find(function(e){return matches(words(e.name+' '+(e.aka||'')),v);}); }
   document.getElementById('cgo').onclick=function(){
     var sel=['c1','c2','c3'].map(function(k){return findByName(document.getElementById(k).value);}).filter(Boolean);
     var out=document.getElementById('cout');
@@ -393,10 +415,10 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
 </script>
 <script>
 (function(){
-  var TABS=['people','money','pids','boards','lobby'], HASH={money:'#money',pids:'#pids',boards:'#boards',lobby:'#lobbyists'};
+  var TABS=['people','money','pids','boards','lobby','bills'], HASH={money:'#money',pids:'#pids',boards:'#boards',lobby:'#lobbyists',bills:'#bills'};
   window.showTab=function(n){TABS.forEach(function(k){var b=document.getElementById('t-'+k),s=document.getElementById('tab-'+k);s.hidden=(k!==n);b.classList.toggle('on',k===n);b.setAttribute('aria-selected',k===n);});
     if(n==='money'&&window.moneyDraw)window.moneyDraw(); if(window.tabDraw&&window.tabDraw[n])window.tabDraw[n]();
-    var h=HASH[n]; if(h&&location.hash!==h)history.replaceState(null,'',h); if(n==='people'&&/^#(money|pids|boards|lobbyists)$/.test(location.hash))history.replaceState(null,'',location.pathname+location.search);};
+    var h=HASH[n]; if(h&&location.hash!==h)history.replaceState(null,'',h); if(n==='people'&&/^#(money|pids|boards|lobbyists|bills)$/.test(location.hash))history.replaceState(null,'',location.pathname+location.search);};
   TABS.forEach(function(k){document.getElementById('t-'+k).onclick=function(){window.showTab(k)};});
   function show(m){window.showTab(m?'money':'people');}
   if(typeof MONEY==='undefined')return;
@@ -491,7 +513,7 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
   /* ---------- Boards ---------- */
   if(typeof BOARDS!=='undefined'){
     var bq='',bf='All',bo={};
-    function kind(e){var n=e.name;if(/Interim|House |Senate |Confirmation/.test(n))return 'Legislature';if(/PID|Infrastructure District|PIDs/.test(n))return 'PID boards';if(/Salt Lake|GSL|Great Salt/.test(n))return 'Great Salt Lake';if(/Nuclear|Energy/.test(n))return 'Energy & nuclear';if(/Commission$|County Commission|Regional|Economic Development District|WFRC|WFEDD/.test(n)&&/Weber County|Regional|WFEDD/.test(n))return 'Regional & county';return 'State boards & authorities';}
+    function kind(e){var n=e.name;if(/Interim|House |Senate |Confirmation/.test(n))return 'Legislature';if(/PID|Infrastructure District|PIDs/.test(n))return 'PID boards';if(/Salt Lake|GSL|Great Salt/.test(n))return 'Great Salt Lake';if(/Nuclear|Energy/.test(n))return 'Energy & nuclear';if(/City Council|Redevelopment|School District|Fire District|Sewer|Water Conservancy|Housing Authority|County Commission/.test(n))return 'Local government';if(/Regional|WFEDD|WFRC/.test(n))return 'Regional councils';return 'State boards & authorities';}
     var B=BOARDS.filter(function(i){return byId[i]}).map(function(i){return byId[i]});
     var kinds=['All'];B.forEach(function(e){var k=kind(e);if(kinds.indexOf(k)<0)kinds.push(k)});
     var bfe=document.getElementById('bfilters');
@@ -545,7 +567,34 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
     wire(document.getElementById('llist'),lo,drawL);
     window.tabDraw.lobby=drawL;
   }
-  var hm={'#pids':'pids','#boards':'boards','#lobbyists':'lobby','#money':'money'}; if(hm[location.hash]&&window.showTab)window.showTab(hm[location.hash]);
+
+  /* ---------- Bills ---------- */
+  if(typeof BILLDATA!=='undefined'){
+    var GIV={};if(typeof MONEY!=='undefined')MONEY.forEach(function(m){m.recipients.forEach(function(r){if(r.to){(GIV[r.to]=GIV[r.to]||[]).push({n:m.name,a:r.amount,id:m.enc})}})});
+    Object.keys(GIV).forEach(function(k){GIV[k].sort(function(a,b){return b.a-a.a})});
+    var ST={law:'Became law',failed:'Did not pass',vetoed:'Vetoed',pending:'Pending'};
+    var blq='',blf='All',blo={};
+    var yrs=['All'];BILLDATA.forEach(function(b){var y=String(b.year).slice(0,4);if(yrs.indexOf(y)<0)yrs.push(y)});yrs=['All'].concat(yrs.slice(1).sort().reverse());
+    var blfe=document.getElementById('blfilters');
+    blfe.innerHTML=yrs.map(function(y){return '<button data-y="'+y+'"'+(y==='All'?' class="on"':'')+'>'+y+'</button>'}).join('');
+    blfe.onclick=function(ev){var b=ev.target.closest('button');if(!b)return;blf=b.dataset.y;[].forEach.call(blfe.children,function(x){x.classList.toggle('on',x===b)});drawBl()};
+    document.getElementById('blq').oninput=function(){blq=this.value.toLowerCase().trim();drawBl()};
+    function blbody(b){var h='<p>'+esc(b.summary)+'</p>';
+      if(b.vote)h+='<p class="mnote">'+esc(b.vote)+'</p>';
+      h+='<h4>Sponsors</h4>';
+      if(!b.sp.length)h+='<p class="mnote">Not listed yet on the case page in a form we could read.</p>';
+      else h+='<table>'+b.sp.map(function(x){var g=(GIV[x.id]||[]).slice(0,3);return '<tr><td>'+link(x.id,x.name)+'<div class="mnote">'+esc(x.role)+'</div></td><td>'+(g.length?'<span class="mnote">Top givers in our Money tab:</span><br>'+g.map(function(z){return (z.id?link(z.id,z.n):esc(z.n))+' '+fmt(z.a)}).join('<br>'):'<span class="mnote">No givers in our Money tab yet</span>')+'</td></tr>'}).join('')+'</table>';
+      h+='<p><a href="'+esc(b.u)+'" target="_blank" rel="noopener">Read the case file ('+esc(b.case)+') ↗</a></p>';return h;}
+    function drawBl(){
+      var L=BILLDATA.filter(function(b){if(blf!=='All'&&String(b.year).slice(0,4)!==blf)return false;if(!blq)return true;return (b.bill+' '+b.title+' '+b.tags.join(' ')+' '+b.sp.map(function(x){return x.name}).join(' ')).toLowerCase().indexOf(blq)>=0});
+      document.getElementById('blcount').textContent=L.length+' bills with case files';
+      document.getElementById('bllist').innerHTML=L.map(function(b,i){var k=b.case+'|'+b.bill;
+        return '<div class="mrow"><button aria-expanded="'+!!blo[k]+'" data-k="'+esc(k)+'"><div class="mtop"><span class="mname">'+esc(b.bill)+' ('+esc(b.year)+'): '+esc(b.title)+'</span><span class="mtot">'+(b.grade?'Grade '+esc(b.grade):'')+'</span></div><div class="mmeta">'+esc(ST[b.status]||b.status)+(b.sp.length?' · '+b.sp.map(function(x){return esc(x.name)}).join(', '):'')+'</div></button>'+(blo[k]?'<div class="mbody">'+blbody(b)+'</div>':'')+'</div>'}).join('');
+    }
+    wire(document.getElementById('bllist'),blo,drawBl);
+    window.tabDraw.bills=drawBl;
+  }
+  var hm={'#pids':'pids','#boards':'boards','#lobbyists':'lobby','#money':'money','#bills':'bills'}; if(hm[location.hash]&&window.showTab)window.showTab(hm[location.hash]);
   window.addEventListener('hashchange',function(){if(hm[location.hash])window.showTab(hm[location.hash]);});
 })();
 </script>
