@@ -347,6 +347,7 @@ const ENTRIES = [
 { id:"kerry-gibson", call:"EN 100.15", type:"person", name:"Kerry Gibson",
   who:["Former Weber County commissioner; registered lobbyist.","Officer of the Northern Utah Leadership PAC (closed)."],
   links:[
+    {to:"gc-gibson-v-ebert", rel:"Signed the original court petition to remove James Ebert; Katrina Gibson's signature replaced his the next day", date:"2026", rec:"Court record, Case No. 260903727, as reported by the Hive June 4, 2026", url:"https://weber-county-hive.github.io/-Political-Pedigrees/gibson-family.html"},
     {to:"rrj-consulting", rel:"Paid through RRJ for Ogden work, per our page", rec:"Our Ogden lobbying page", url:"https://weber-county-hive.github.io/Ogden-City/ogden-lobbying-and-grants.html", check:true},
     {to:"legislative-solutions", rel:"Owner", rec:"State lobbyist register, firm records (our Oct. 27, 2026 copy)", url:R.lobby},
     {to:"monica-thornburg", rel:"She was registered for nine of his clients plus Plain City, 2024–2025", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
@@ -816,6 +817,7 @@ const ENTRIES = [
 { id:"david-shallenberger", call:"EN 100.41", type:"person", name:"Rep. David Shallenberger",
   who:["Utah House District 58. His wife, Lara, is a Ferry granddaughter."],
   links:[
+    {to:"bar-h-ranch", rel:"House sponsor of H.B. 60 (2026), which took effect the day after Bar H withdrew", date:"2026", rec:"KSL, May 8, 2026; enrolled H.B. 60", url:"https://webercountyhive-coder.github.io/bait-and-switch/weber-hive-bait-and-switch.html"},
     {to:"tourism-works-pac", rel:"Got $250 from it, per its state reports", rec:"The Ledger: Everything Else", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/everythingelse.html"},
     {to:"uhrec", rel:"Got $1,000 from it, per its state reports", rec:"The Ledger: The Biggest Donors, So Far", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/biggest-donors-flip.html"},
     {to:"utah-house", rel:"Member, House District 58", date:"2027", rec:"Utah House Directory", url:"https://weber-county-hive.github.io/Utah-House/index.html"},
@@ -1458,6 +1460,7 @@ const ENTRIES = [
 { id:"keven-stratton", call:"EN 100.81", type:"person", name:"Keven Stratton",
   who:["Named on Hive pages as Sen. Keven Stratton.", "Appears on 14 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
+    {to:"bar-h-ranch", rel:"Senate sponsor of H.B. 60 (2026)", date:"2026", rec:"Enrolled H.B. 60", url:"https://webercountyhive-coder.github.io/bait-and-switch/weber-hive-bait-and-switch.html"},
     {to:"veracity-enterprises", rel:"Name listed with Stratton Law Group, registered agent of Veracity Enterprises", rec:"State business registry, as read on our page", url:"https://weber-county-hive.github.io/Bill-Tracker/water-land-property-rights-local-power-bills.html", check:true},
     {to:"uvu-center-for-constitutional-studies", rel:"Took part in UVU CCS federalism programming", rec:"Our Federalism page", url:"https://weber-county-hive.github.io/committees/weber-hive-committee-federalism.html"},
     {to:"federalism-commission", rel:"Senate chair, Federalism Commission", date:"2026", rec:"Commission roster, as listed on our page", url:"https://weber-county-hive.github.io/committees/weber-hive-committee-federalism.html"},
@@ -3328,6 +3331,7 @@ const ENTRIES = [
 { id:"teresa-wilhelmsen", call:"EN 100.331", type:"person", name:"Teresa Wilhelmsen",
   who:["Utah State Engineer, head of the Division of Water Rights. Approved Keller Cattle Corporation's 556.7 acre-feet on July 18, 2024; named in the Mango / Spiral Jetty lawsuit over that decision."],
   links:[
+    {to:"wf-a55167", rel:"Water application before her office", rec:"Utah Division of Water Rights", url:"https://webercountyhive-coder.github.io/public-lands/weber-hive-hansel-valley-questions-no-one-studied.html"},
     {to:"wf-e6757", rel:"Water application before her office", rec:"Utah Division of Water Rights tracker", url:"https://webercountyhive-coder.github.io/Transparency/weber-hive-powder-mountain-water.html"},
     {to:"wf-e6743", rel:"Water application before her office", rec:"Utah Division of Water Rights tracker", url:"https://webercountyhive-coder.github.io/Transparency/weber-hive-powder-mountain-water.html"},
     {to:"wf-e6863", rel:"Water application before her office", rec:"Utah Division of Water Rights tracker", url:"https://webercountyhive-coder.github.io/Transparency/weber-hive-powder-mountain-water.html"},
@@ -3341,6 +3345,7 @@ const ENTRIES = [
 { id:"tom-stone", call:"EN 100.332", type:"person", name:"Tom Stone",
   who:["Chair of CAMS (Community Alliance for Main Street) in Heber City; co-founded it in 2003. Disqualified from a 2024 Wasatch County School Board race for missing a financial disclosure deadline, then sued the county clerk."],
   links:[
+    {to:"gc-stone-v-wasatch-clerk", rel:"Plaintiff; sued the county clerk after his 2024 disqualification", date:"2024", rec:"Our Blank Box page", url:"https://weber-county-hive.github.io/Transparency/weber-hive-blank-box.html"},
     {to:"cams-heber", rel:"Chair, CAMS", date:"Jan. 2026", rec:"CAMS board roster, January 2026", url:"https://weber-county-hive.github.io/Transparency/matt-brower.html"}],
   pages:[{t:"Transparency: Matt Brower", u:"https://weber-county-hive.github.io/Transparency/matt-brower.html"}, {t:"Transparency: The Blank Box", u:"https://weber-county-hive.github.io/Transparency/weber-hive-blank-box.html"}] },
 { id:"jeff-bradshaw", call:"EN 100.333", type:"person", name:"Jeff Bradshaw",
@@ -5070,6 +5075,7 @@ const ENTRIES = [
 { id:"nordic-village-pid", call:"EN 200.45", type:"org", name:"Nordic Village PID No. 1",
   who:["Public infrastructure district for Nordic Village (Ogden Valley). Weber County authorized up to $80 million in bonds; the Series 2025 bonds closed June 5, 2025. Our June research lists $39.38 million across the Series 2025 bonds; the published case file counts $24,355,615 in PID debt and calls Zions Bank trustee for a $25 million issue. Which bonds make up each figure is being checked.", "Created by Resolutions 52-2024 and 53-2024 (moved by Froerer, seconded by Bolos, unanimous). Trustees: Brandon Henrie, Laurent Jouffray, Brook Cole. Roughly a third of the $120,870,032 project falls on the public: $24,355,615 in PID debt plus diverted tax increment (Nordic Village case file)."],
   links:[
+    {to:"gc-nordic-pid-resident-challenge", rel:"Residents challenged its creation in 2024 (case record not yet confirmed)", date:"2024", rec:"Publisher's knowledge; GRAMA 26-1377 pending", url:"https://webercountyhive-coder.github.io/PIDS-Utah/nordic-village-case-file.html", check:true},
     {to:"weber-school-district", rel:"School district shares 50% of its growth with the project area", date:"2024", rec:"Nordic Village plan", url:"https://weber-county-hive.github.io/PIDS-Utah/weber-pid-school-funds.html"},
     {to:"weber-basin-water", rel:"Water district shares its growth with the project area", date:"2024", rec:"Nordic Village plan", url:"https://weber-county-hive.github.io/Transparency/weber-fire-district-growth.html"},
     {to:"weber-fire-district", rel:"Fire district shares 50% of its growth with the project area", date:"2024", rec:"Nordic Village plan and interlocal agreement", url:"https://weber-county-hive.github.io/Transparency/weber-fire-district-growth.html"},
@@ -5528,6 +5534,7 @@ const ENTRIES = [
 { id:"cams-heber", call:"EN 200.91", type:"org", name:"CAMS (Community Alliance for Main Street)",
   np:true, who:["Heber City nonprofit that runs downtown events. Heber City agreed to pay it $39,900 a year for three years (Jan. 2026). City Manager Matt Brower sits on its board and signed the contract for the city; Erik Rowland (MIDA board) also sits on its board."],
   links:[
+    {to:"gc-stone-v-wasatch-clerk", rel:"Its board chair brought the suit", date:"2024", rec:"Our Blank Box page", url:"https://weber-county-hive.github.io/Transparency/weber-hive-blank-box.html"},
     {to:"rachel-kahler", rel:"Tied to CAMS: Rachel Kahler", rec:"Our Blank Box page", url:"https://weber-county-hive.github.io/Transparency/weber-hive-blank-box.html", check:true},
     {to:"nicole-ferguson", rel:"Board member (January 2026)", date:"Jan. 2026", rec:"CAMS board roster, January 2026", url:"https://weber-county-hive.github.io/Transparency/matt-brower.html"},
     {to:"kelsey-berg", rel:"Board member (January 2026)", date:"Jan. 2026", rec:"CAMS board roster, January 2026", url:"https://weber-county-hive.github.io/Transparency/matt-brower.html"},
@@ -7711,6 +7718,7 @@ const ENTRIES = [
 { id:"oleary-ventures", call:"EN 200.290", type:"org", name:"O'Leary Ventures",
   who:["Company behind the Stratos data center project. CEO Paul Palandjian described about 4,000 construction workers over 10 to 15 years. Lincoln Shurtz (Apr. 26–May 27, 2026) and Casey Hill (May 4–June 11, 2026), both of Lincoln Hill Partners, were registered to lobby for it around the time MIDA approved Stratos."],
   links:[
+    {to:"wf-a55167", rel:"O'Leary Digital affiliate is the responsible party on a55167", date:"2026", rec:"Utah Division of Water Rights record", url:"https://webercountyhive-coder.github.io/public-lands/weber-hive-hansel-valley-questions-no-one-studied.html"},
     {to:"kevin-oleary", rel:"Investor: Kevin O'Leary", rec:"Hive Data Centers files", url:"https://webercountyhive-coder.github.io/referendum/pid-mida-referendums-blocked.html"},
     {to:"rf-box-elder-stratos", rel:"Joined Box Elder County asking the court to dismiss the referendum appeal", date:"2026", rec:"ABC4; Salt Lake Tribune, as cited on our page", url:"https://webercountyhive-coder.github.io/referendum/pid-mida-referendums-blocked.html"},
     {to:"paul-palandjian", rel:"CEO: Paul Palandjian", rec:"Hive Data Centers files", url:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-national-math.html"},
@@ -8160,6 +8168,7 @@ const ENTRIES = [
 { id:"rf-box-elder-stratos", call:"EN 200.333", type:"org", name:"Referendum and lawsuit: Box Elder Stratos referendum (B.E.A.R.)",
   cs:true, rf:true, who:["Residents (Box Elder Accountability Referendum) filed applications May 8 and 11, 2026 against Resolutions 26-11 and 26-12 approving the Stratos MIDA agreement. County Attorney Stephen R. Hadfield ruled them \"administrative\" and not referable May 28, so signatures never opened. The group appealed in First District Court; the county and O'Leary Digital asked for dismissal and the sponsors asked for summary judgment. No ruling as of Sept. 15, 2026."],
   links:[
+    {to:"wf-a55167", rel:"Related: water filing for the same project", rec:"Hive files", url:"https://webercountyhive-coder.github.io/public-lands/weber-hive-hansel-valley-questions-no-one-studied.html"},
     {to:"box-elder-county", rel:"County whose resolutions were challenged; defendant", date:"2026", rec:"Utah News Dispatch; Salt Lake Tribune, as cited on our page", url:"https://webercountyhive-coder.github.io/referendum/pid-mida-referendums-blocked.html"},
     {to:"mida", rel:"MIDA-approved project agreement", date:"2026", rec:"Our Referendum Docket page", url:"https://webercountyhive-coder.github.io/referendum/pid-mida-referendums-blocked.html"},
     {to:"oleary-ventures", rel:"O'Leary Digital joined the county asking the court to dismiss", date:"2026", rec:"ABC4; Salt Lake Tribune, as cited on our page", url:"https://webercountyhive-coder.github.io/referendum/pid-mida-referendums-blocked.html"},
@@ -8259,9 +8268,10 @@ const ENTRIES = [
   links:[
     {to:"joel-ferry", rel:"Candidate the suit sought to remove", date:"2022", rec:"Salt Lake Tribune, Sept. 8, 2022", url:"https://webercountyhive-coder.github.io/-Political-Pedigrees/ferry-family.html"}],
   pages:[{t:"Political Pedigrees: Ferry family", u:"https://webercountyhive-coder.github.io/-Political-Pedigrees/ferry-family.html"}] },
-{ id:"gc-gibson-v-ebert", call:"EN 200.347", type:"org", name:"Case: Katrina Gibson petition to disqualify James Ebert (Second District)",
+{ id:"gc-gibson-v-ebert", call:"EN 200.347", type:"org", name:"Case: Katrina Gibson petition to disqualify James Ebert (Second District No. 260903727)",
   cs:true, who:["A petition in Second District Court sought to disqualify candidate James Ebert over the timing of his conflict-of-interest filing. It was dismissed; his late form was corrected after a complaint."],
   links:[
+    {to:"kerry-gibson", rel:"Signed the original petition; Katrina Gibson's signature replaced his the next day", date:"2026", rec:"Court record, Case No. 260903727 (both versions), as reported by the Hive June 4, 2026", url:"https://weber-county-hive.github.io/-Political-Pedigrees/gibson-family.html"},
     {to:"katrina-gibson", rel:"Petitioner", date:"2026", rec:"Second District Court record, as cited on our page", url:"https://webercountyhive-coder.github.io/politics-for-begginers/weber-hive-beginners-coi.html"},
     {to:"james-ebert", rel:"Respondent", date:"2026", rec:"Second District Court record, as cited on our page", url:"https://webercountyhive-coder.github.io/politics-for-begginers/weber-hive-beginners-coi.html"}],
   pages:[{t:"Politics for Beginners: conflicts of interest", u:"https://webercountyhive-coder.github.io/politics-for-begginers/weber-hive-beginners-coi.html"}] },
@@ -8357,7 +8367,33 @@ const ENTRIES = [
     {to:"teresa-wilhelmsen", rel:"Decided by the State Engineer", rec:"Utah Division of Water Rights tracker", url:"https://webercountyhive-coder.github.io/Transparency/weber-hive-powder-mountain-water.html"},
     {to:"wolf-creek-water-sewer", rel:"Applicant", date:"2025", rec:"State exchange tracker", url:"https://webercountyhive-coder.github.io/Transparency/weber-hive-powder-mountain-water.html"},
     {to:"gc-wolf-creek-v-water-district", rel:"Same Ogden Valley water supply", rec:"Hive files", url:"https://webercountyhive-coder.github.io/Transparency/weber-hive-powder-mountain-water.html"}],
-  pages:[{t:"Wells at the Top", u:"https://webercountyhive-coder.github.io/Transparency/weber-hive-powder-mountain-water.html"}] }
+  pages:[{t:"Wells at the Top", u:"https://webercountyhive-coder.github.io/Transparency/weber-hive-powder-mountain-water.html"}] },
+{ id:"bar-h-ranch", call:"EN 200.362", type:"org", name:"Bar H Ranch, Inc.",
+  who:["Owner of water right 13-2 (Salt Wells Spring Stream, Hansel Valley, Box Elder County). Withdrew a water application May 5, 2026 after about 3,800 public protests (KSL), the day before H.B. 60 took effect; change application a55167 on the same right was filed Oct. 15, 2026, with O'Leary Digital Utah DC Sub I, LLC listed as under contract to buy it."],
+  links:[
+    {to:"wf-a55167", rel:"Its water right 13-2 is the subject of a55167", date:"2026", rec:"Utah Division of Water Rights record, as read on our page", url:"https://webercountyhive-coder.github.io/public-lands/weber-hive-hansel-valley-questions-no-one-studied.html"},
+    {to:"david-shallenberger", rel:"Bar H withdrew its earlier application the day before H.B. 60 (his bill) took effect", date:"2026", rec:"KSL, May 8, 2026; enrolled H.B. 60", url:"https://webercountyhive-coder.github.io/bait-and-switch/weber-hive-bait-and-switch.html"},
+    {to:"keven-stratton", rel:"Same timing: H.B. 60 (his Senate sponsorship) took effect the next day", date:"2026", rec:"Enrolled H.B. 60", url:"https://webercountyhive-coder.github.io/bait-and-switch/weber-hive-bait-and-switch.html"}],
+  pages:[{t:"Hansel Valley: questions no one studied", u:"https://webercountyhive-coder.github.io/public-lands/weber-hive-hansel-valley-questions-no-one-studied.html"}, {t:"Bait and Switch", u:"https://webercountyhive-coder.github.io/bait-and-switch/weber-hive-bait-and-switch.html"}] },
+{ id:"wf-a55167", call:"EN 200.363", type:"org", name:"Water filing: a55167 (Hansel Valley, Stratos data center)",
+  wt:true, who:["Change application filed Oct. 15, 2026 with the Utah Division of Water Rights on water right 13-2 (Bar H Ranch), seeking 1,712 acre-feet a year from Salt Wells Spring Stream. The state record lists O'Leary Digital Utah DC Sub I, LLC as under contract to buy the right and responsible for the application. Protest deadline Dec. 1, 2026. An earlier Bar H application drew about 3,800 protests and was withdrawn May 5, 2026."],
+  links:[
+    {to:"bar-h-ranch", rel:"Water right owner (13-2)", date:"2026", rec:"Utah Division of Water Rights record, as read on our page", url:"https://webercountyhive-coder.github.io/public-lands/weber-hive-hansel-valley-questions-no-one-studied.html"},
+    {to:"oleary-ventures", rel:"O'Leary Digital Utah DC Sub I, LLC is listed as buyer under contract and responsible for the application", date:"2026", rec:"Utah Division of Water Rights record", url:"https://webercountyhive-coder.github.io/public-lands/weber-hive-hansel-valley-questions-no-one-studied.html"},
+    {to:"teresa-wilhelmsen", rel:"Decided by the State Engineer", rec:"Utah Division of Water Rights", url:"https://webercountyhive-coder.github.io/public-lands/weber-hive-hansel-valley-questions-no-one-studied.html"},
+    {to:"rf-box-elder-stratos", rel:"Water for the same Stratos project", rec:"Hive files", url:"https://webercountyhive-coder.github.io/public-lands/weber-hive-hansel-valley-questions-no-one-studied.html"}],
+  pages:[{t:"Hansel Valley: questions no one studied", u:"https://webercountyhive-coder.github.io/public-lands/weber-hive-hansel-valley-questions-no-one-studied.html"}] },
+{ id:"gc-stone-v-wasatch-clerk", call:"EN 200.364", type:"org", name:"Case: Tom Stone v. Wasatch County clerk (2024 disqualification)",
+  cs:true, who:["CAMS board chair Tom Stone was disqualified from a 2024 Wasatch County School Board race for missing a financial disclosure deadline, then sued the county clerk over it."],
+  links:[
+    {to:"tom-stone", rel:"Plaintiff", date:"2024", rec:"Our Blank Box page", url:"https://weber-county-hive.github.io/Transparency/weber-hive-blank-box.html"},
+    {to:"cams-heber", rel:"Plaintiff is CAMS board chair Tom Stone", date:"2024", rec:"Our Blank Box page", url:"https://weber-county-hive.github.io/Transparency/weber-hive-blank-box.html"}],
+  pages:[{t:"Transparency: The Blank Box", u:"https://weber-county-hive.github.io/Transparency/weber-hive-blank-box.html"}] },
+{ id:"gc-nordic-pid-resident-challenge", call:"EN 200.365", type:"org", name:"Case: Ogden Valley residents' challenge to Nordic Village PID (2024)",
+  cs:true, who:["Valley residents, who raised money through a donation site, filed a legal challenge to the Nordic Village PID within the 30-day contest window after its Nov. 20, 2024 creation (per the publisher's own knowledge). The case number, the parties and the outcome have not been confirmed in a court record; GRAMA request 26-1377 (filed June 11, 2026) asks Weber County for those records."],
+  links:[
+    {to:"nordic-village-pid", rel:"Challenged the PID's creation (record not yet confirmed)", date:"2024", rec:"Publisher's knowledge; GRAMA 26-1377 pending", url:"https://webercountyhive-coder.github.io/PIDS-Utah/nordic-village-case-file.html", check:true}],
+  pages:[{t:"PIDS-Utah: Nordic Village case file", u:"https://webercountyhive-coder.github.io/PIDS-Utah/nordic-village-case-file.html"}] }
 ];
 
 // Lobbying clients from the state lobbyist register (our Oct. 27, 2026 copy). active = registered then; ended = past registrations (years).
