@@ -5,7 +5,7 @@
 // pages: Hive pages where this entry appears.
 // To add someone: copy an entry, give it a new id and the next call number.
 
-const ENC_UPDATED = "Dec. 6, 2026";
+const ENC_UPDATED = "Dec. 7, 2026";
 
 const R = {
   dex:      "https://disclosures.utah.gov/Search/AdvancedSearch",
@@ -5928,6 +5928,49 @@ const ENTRIES = [
     {to:"utah-petroleum-association-pac", rel:"Vice chairman of the Utah Petroleum Association PAC", rec:"PAC ledger overview (our research database)", url:"https://disclosures.utah.gov/"}],
   pages:[] },
 
+{ id:"brandi-hammon", call:"EN 100.615", type:"person", name:"Brandi Hammon", aka:"Brandi Hammond",
+  who:[
+    "One of six Ogden Valley incorporation sponsors (with Mark Ferrin, primary sponsor; Richard Webb; Jeannie Wendell; Shanna Francis; Nick Dahlkamp).",
+    "Named president of Powder Mountain in Nov. 2025, after serving as its chief revenue officer; founded and led Mountain Luxury Real Estate and Lodging (SAM Magazine, Nov. 5, 2025).",
+    "Told Utah Business in Nov. 2025: \"I was part of the incorporation process for Ogden Valley.\""
+  ],
+  links:[
+    {to:"ogden-valley-city", rel:"Incorporation sponsor; the state said boundaries \"are determined by the sponsors\"", date:"2023–2024", rec:"Lt. Governor's Office, first public hearing answers", url:"https://ltgovernor.utah.gov/wp-content/uploads/Ogden-Valley-First-Public-Hearing-Answers.pdf"},
+    {to:"powder-mountain", rel:"President (from Nov. 2025); earlier chief revenue officer", date:"2023–2026", rec:"SAM Magazine, Nov. 5, 2025", url:"https://www.saminfo.com/faces-and-places/brandi-hammon-named-president-of-powder-mountain"},
+    {to:"shanna-francis", rel:"Fellow incorporation sponsor", date:"2023–2024", rec:"Sponsors' overview", url:"https://www.mountainluxury.com/blog/ogden-valley-incorporation/"},
+    {to:"jeannie-wendell", rel:"Fellow incorporation sponsor", date:"2023–2024", rec:"Sponsors' overview", url:"https://www.mountainluxury.com/blog/ogden-valley-incorporation/"},
+    {to:"", name:"Mountain Luxury Real Estate and Lodging", rel:"Founded and led it; Jennifer Stickler later named its president", rec:"SAM Magazine; Mountain Luxury blog", url:"https://www.saminfo.com/faces-and-places/brandi-hammon-named-president-of-powder-mountain"},
+    {to:"", name:"Utah Business interview", rel:"Discussed her role in the incorporation process", date:"Nov. 4, 2025", rec:"Utah Business", url:"https://www.utahbusiness.com/industry/2025/11/04/brandi-hammon-new-powder-president/"}
+  ],
+  pages:[{t:"Transparency: Powder Mountain's Rewritten Agreement (TR 100.25)", u:"https://weber-county-hive.github.io/Transparency/powder-mountain-rewritten-agreement.html"}] },
+
+{ id:"shanna-francis", call:"EN 100.616", type:"person", name:"Shanna Francis",
+  who:[
+    "One of six Ogden Valley incorporation sponsors.",
+    "Co-founded The Ogden Valley News in 1998 with Jeannie Wendell.",
+    "Ran for Ogden Valley City mayor in 2025; led the primary and lost the November general election to Janet Wampler."
+  ],
+  links:[
+    {to:"ogden-valley-city", rel:"Incorporation sponsor; 2025 mayoral candidate", date:"2023–2025", rec:"Lt. Governor's Office hearing answers; Weber County election results", url:"https://ltgovernor.utah.gov/wp-content/uploads/Ogden-Valley-First-Public-Hearing-Answers.pdf"},
+    {to:"janet-wampler", rel:"Lost the 2025 general election for mayor to Wampler", date:"Nov. 2025", rec:"Weber County election results (as cited in our research)", url:"", check:true},
+    {to:"jeannie-wendell", rel:"Co-founded The Ogden Valley News together", date:"1998", rec:"City Weekly profile, 2006 (as cited in our research)", url:"", check:true},
+    {to:"brandi-hammon", rel:"Fellow incorporation sponsor", date:"2023–2024", rec:"Sponsors' overview", url:"https://www.mountainluxury.com/blog/ogden-valley-incorporation/"}
+  ],
+  pages:[{t:"Transparency: Powder Mountain's Rewritten Agreement (TR 100.25)", u:"https://weber-county-hive.github.io/Transparency/powder-mountain-rewritten-agreement.html"}] },
+
+{ id:"jeannie-wendell", call:"EN 100.617", type:"person", name:"Jeannie Wendell", aka:"Jeanie Wendell",
+  who:[
+    "One of six Ogden Valley incorporation sponsors.",
+    "Co-founded The Ogden Valley News in 1998 with Shanna Francis. State business records (as cited in our research) list her as president, director and treasurer of S R Communications, Corp., which does business as The Ogden Valley News."
+  ],
+  links:[
+    {to:"ogden-valley-city", rel:"Incorporation sponsor", date:"2023–2024", rec:"Lt. Governor's Office hearing answers", url:"https://ltgovernor.utah.gov/wp-content/uploads/Ogden-Valley-First-Public-Hearing-Answers.pdf"},
+    {to:"shanna-francis", rel:"Co-founded The Ogden Valley News together", date:"1998", rec:"City Weekly profile, 2006 (as cited in our research)", url:"", check:true},
+    {to:"brandi-hammon", rel:"Fellow incorporation sponsor", date:"2023–2024", rec:"Sponsors' overview", url:"https://www.mountainluxury.com/blog/ogden-valley-incorporation/"},
+    {to:"", name:"S R Communications, Corp. (The Ogden Valley News)", rel:"President, director and treasurer", rec:"Utah Division of Corporations (as cited in our research)", url:"", check:true}
+  ],
+  pages:[{t:"Transparency: Powder Mountain's Rewritten Agreement (TR 100.25)", u:"https://weber-county-hive.github.io/Transparency/powder-mountain-rewritten-agreement.html"}] },
+
 /* ---------- ORGANIZATIONS ---------- */
 { id:"nilson-homes", call:"EN 200.01", type:"org", name:"Nilson Homes", aka:"Nilson and Company Inc; Nilson land companies",
   who:["Homebuilder (South Weber). Its land is held in many separate LLCs managed by Bryan Arrington, David Lowry and Nordic Management."],
@@ -7201,6 +7244,9 @@ const ENTRIES = [
     {to:"wf-e6863", rel:"Developer's 1,000 acre-foot application", date:"2026", rec:"State advertising list", url:"https://webercountyhive-coder.github.io/Transparency/weber-hive-powder-mountain-water.html"},
     {to:"wf-e6560", rel:"Water application for the mountain", date:"2023", rec:"Hive Transparency file", url:"https://webercountyhive-coder.github.io/Transparency/weber-hive-powder-mountain-water.html"},
     {to:"nicole-cottle", rel:"Registered lobbyist", date:"2024", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
+    {to:"brandi-hammon", rel:"President (from Nov. 2025)", date:"2025", rec:"SAM Magazine, Nov. 5, 2025", url:"https://www.saminfo.com/faces-and-places/brandi-hammon-named-president-of-powder-mountain"},
+    {to:"weber-school-district", rel:"Summit Eden project area: school district share $901,678 in the latest year (50%)", date:"2025", rec:"Utah GOED RDA report", url:"https://goedcommunity.utah.gov/RDA/s/rda-project-area-yearly-audit/a39Pl00000GSj7RIAT/2025-summit-eden"},
+    {to:"ogden-valley-city", rel:"Outside the city boundary", date:"2023", rec:"Feasibility study", url:"https://ltgovernor.utah.gov/wp-content/uploads/Ogden-Valley-Incorporation-Feasibility-Study-FINAL.pdf"},
     {to:"wolf-creek", rel:"Same Wolf Creek Dr. corridor in Eden", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby}],
   pages:[{t:"Map: Ogden Valley development", u:"https://webercountyhive-coder.github.io/utah-maps/ogden-valley-development.html"}] },
 { id:"deer-valley-resort", call:"EN 200.84", type:"org", name:"Deer Valley Resort",
@@ -9951,6 +9997,10 @@ const ENTRIES = [
   links:[
     {to:"gc-ogden-valley-v-tax-commission", rel:"Plaintiff in GC 002 against the Tax Commission", date:"2026", rec:"Court filings, as cited on our page", url:"https://webercountyhive-coder.github.io/GOVERNMENT-IN-COURT/ogden-valley-city-v-tax-commission.html"},
     {to:"janet-wampler", rel:"Mayor", rec:"Our case page", url:"https://webercountyhive-coder.github.io/GOVERNMENT-IN-COURT/ogden-valley-city-v-tax-commission.html"},
+    {to:"brandi-hammon", rel:"Incorporation sponsor", date:"2023–2024", rec:"Lt. Governor's Office hearing answers", url:"https://ltgovernor.utah.gov/wp-content/uploads/Ogden-Valley-First-Public-Hearing-Answers.pdf"},
+    {to:"shanna-francis", rel:"Incorporation sponsor", date:"2023–2024", rec:"Lt. Governor's Office hearing answers", url:"https://ltgovernor.utah.gov/wp-content/uploads/Ogden-Valley-First-Public-Hearing-Answers.pdf"},
+    {to:"jeannie-wendell", rel:"Incorporation sponsor", date:"2023–2024", rec:"Lt. Governor's Office hearing answers", url:"https://ltgovernor.utah.gov/wp-content/uploads/Ogden-Valley-First-Public-Hearing-Answers.pdf"},
+    {to:"powder-mountain", rel:"Outside the city boundary; the state study cut 84310 sales 20% for Powder Mountain", date:"Dec. 2023", rec:"Feasibility study, p. 26", url:"https://ltgovernor.utah.gov/wp-content/uploads/Ogden-Valley-Incorporation-Feasibility-Study-FINAL.pdf"},
     {to:"corbin-gordon", rel:"City attorney (pro bono on the appeal)", rec:"Our case page", url:"https://webercountyhive-coder.github.io/GOVERNMENT-IN-COURT/ogden-valley-city-v-tax-commission.html"}],
   pages:[{t:"Government in Court: Ogden Valley City v. Tax Commission", u:"https://webercountyhive-coder.github.io/GOVERNMENT-IN-COURT/ogden-valley-city-v-tax-commission.html"}] },
 { id:"gc-better-utah-v-mida", call:"EN 200.310", type:"org", name:"Case: Alliance for a Better Utah et al. v. MIDA et al. (GC 003)",
