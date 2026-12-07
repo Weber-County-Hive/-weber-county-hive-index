@@ -96,6 +96,8 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
 .mbody td.a{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .mbody a.enc{color:var(--blue);font-weight:700;cursor:pointer;text-decoration:underline}
 .mbody h4{margin:14px 0 4px;font-size:16px}.mnote{color:var(--dim);font-size:14px}
+.mlist .to,.lobby .to{font:700 16px Inter,sans-serif;background:none;border:0;color:var(--blue);text-decoration:underline;cursor:pointer;padding:0;text-align:left}
+.mlist{margin:6px 0 10px 18px;padding:0}.mlist li{margin:4px 0;font-size:16px}
 </style>
 </head>
 <body>
@@ -178,7 +180,7 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
 </div>
 
 <script src="encyclopedia-data.js?v=14"></script>
-<script src="money-data.js?v=1"></script>
+<script src="money-data.js?v=2"></script>
 <script>
 (function(){
   var byId={}; ENTRIES.forEach(function(e){byId[e.id]=e;});
@@ -230,6 +232,26 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
           '<p class="note">'+b.total+' clients over time.</p></div>';
       });
     }
+    if(typeof MONEY!=='undefined'){
+      var fm=function(n){return '$'+Math.round(n).toLocaleString('en-US')};
+      var gave=MONEY.filter(function(m){return m.enc===e.id});
+      var got=[];MONEY.forEach(function(m){m.recipients.forEach(function(r){if(r.to===e.id)got.push({g:m,r:r})})});
+      if(gave.length||got.length){
+        h+='<h3>Money in politics</h3>';
+        gave.forEach(function(m){
+          h+='<div class="lobby"><p><strong>Gave '+fm(m.total)+'</strong> to '+m.recipients.length+' recipient'+(m.recipients.length===1?'':'s')+' (as counted on <a href="'+esc(m.src.u)+'" target="_blank" rel="noopener">'+esc(m.src.t)+' ↗</a>)</p><ul class="mlist">'+
+            m.recipients.slice(0,8).map(function(r){return '<li>'+(r.to&&byId[r.to]?'<button class="to" data-id="'+r.to+'">'+esc(r.name)+'</button>':esc(r.name))+' — '+(r.amount!=null?fm(r.amount):'')+'</li>'}).join('')+'</ul>'+
+            (m.recipients.length>8?'<p class="note">'+(m.recipients.length-8)+' more in the Money in politics tab.</p>':'')+
+            (m.lob&&m.lob.length?'<p><strong>Lobbyists hired:</strong> '+m.lob.map(function(l){return byId[l.id]?'<button class="to" data-id="'+l.id+'">'+esc(byId[l.id].name)+'</button>':esc(l.id)}).join(', ')+'</p>':'')+'</div>';
+        });
+        if(got.length){
+          got.sort(function(a,b){return (b.r.amount||0)-(a.r.amount||0)});
+          h+='<p class="note">Givers in the Money in politics tab whose reports show money to '+esc(e.name)+':</p><ul class="mlist">'+
+            got.map(function(x,i){return '<li'+(i>=10?' class="more" hidden':'')+'>'+(x.g.enc&&byId[x.g.enc]?'<button class="to" data-id="'+x.g.enc+'">'+esc(x.g.name)+'</button>':esc(x.g.name))+' — '+(x.r.amount!=null?fm(x.r.amount):'')+(x.r.note?' <span class="note">('+esc(x.r.note)+')</span>':'')+'</li>'}).join('')+'</ul>'+
+            (got.length>10?'<button class="showall" id="mshow">Show all '+got.length+'</button>':'');
+        }
+      }
+    }
     if(e.pages&&e.pages.length){h+='<h3>On Hive pages ('+e.pages.length+')</h3><div class="pages">'+e.pages.map(function(p,i){return '<a href="'+esc(p.u)+'"'+(i>=6?' class="more" hidden':'')+'>'+esc(p.t)+' →</a>'}).join('')+'</div>'+(e.pages.length>6?'<button class="showall" id="showall">Show all '+e.pages.length+' pages</button>':'');}
     h+='<p style="margin-top:22px;font:15px Inter,sans-serif;color:#5b5850">Link to this entry: <a href="#'+e.id+'">encyclopedia.html#'+e.id+'</a></p></div>';
     var c=document.getElementById('card'); c.innerHTML=h; c.classList.add('open'); c.scrollTop=0;
@@ -237,6 +259,7 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
     document.getElementById('cclose').onclick=function(){ history.pushState(null,'',location.pathname+location.search); close(); };
     document.getElementById('cback').onclick=function(){ history.back(); };
     setupGrowth(e);
+    var ms=document.getElementById('mshow'); if(ms) ms.onclick=function(){ c.querySelectorAll('.mlist .more').forEach(function(a){a.hidden=false}); ms.remove(); };
     var sa=document.getElementById('showall'); if(sa) sa.onclick=function(){ c.querySelectorAll('.pages .more').forEach(function(a){a.hidden=false}); sa.remove(); };
     c.querySelector('#cname').focus&&c.querySelector('#cname').setAttribute('tabindex','-1');
   }
