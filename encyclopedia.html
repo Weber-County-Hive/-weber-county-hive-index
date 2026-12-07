@@ -146,6 +146,8 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
     <button data-f="org">Organizations</button>
     <button data-f="np">Nonprofits</button>
     <button data-f="cs">Court cases</button>
+    <button data-f="rf">Referendums</button>
+    <button data-f="wt">Water</button>
   </div>
   <div class="count" id="count"></div>
 </div>
@@ -247,7 +249,7 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
   <p><a href="index.html">Master Index (Hive library)</a> · <a href="https://webercountyhive-coder.github.io/-Political-Pedigrees/">Political Pedigrees</a> · <a href="tips.html">Tips we checked</a> · <a href="https://webercountyhive.substack.com/">Read on Substack</a></p>
 </div>
 
-<script src="encyclopedia-data.js?v=20"></script>
+<script src="encyclopedia-data.js?v=21"></script>
 <script src="money-data.js?v=5"></script>
 <script>
 (function(){
@@ -264,7 +266,7 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
   function render(){
     var term=q.value.trim().toLowerCase();
     var shown=ENTRIES.filter(function(e){
-      if(filter==='np'){if(!e.np)return false;}else if(filter==='cs'){if(!e.cs)return false;}else if(filter!=='all'&&e.type!==filter)return false;
+      if(filter==='np'){if(!e.np)return false;}else if(filter==='cs'){if(!e.cs)return false;}else if(filter==='rf'){if(!e.rf)return false;}else if(filter==='wt'){if(!e.wt)return false;}else if(filter!=='all'&&e.type!==filter)return false;
       if(!term)return true;
       var hay=(e.name+' '+(e.aka||'')+' '+e.call+' '+e.who.join(' ')+' '+e.links.map(function(l){return (l.name||'')+' '+l.rel}).join(' ')).toLowerCase();
       return hay.indexOf(term)>=0||matches(words(hay),term);
@@ -274,7 +276,7 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
     shown.forEach(function(e){
       var L=(term&&e._hit===0)?'Name matches':sortName(e).charAt(0).toUpperCase();
       if(L!==cur){ if(cur)html+='</div>'; cur=L; html+='<div class="letter">'+L+'</div><div class="grid">'; }
-      html+='<button class="entry" data-id="'+e.id+'"><span class="nm">'+esc(e.name)+'</span><span class="meta"><span class="badge b-'+e.type+'">'+(e.cs?'Court case':e.np?'Nonprofit':e.type==='org'?'Organization':'Person')+'</span>'+esc(e.call)+' · '+e.links.length+' connections</span></button>';
+      html+='<button class="entry" data-id="'+e.id+'"><span class="nm">'+esc(e.name)+'</span><span class="meta"><span class="badge b-'+e.type+'">'+(e.rf?'Referendum':e.cs?'Court case':(e.wt&&/^wf-/.test(e.id))?'Water filing':e.np?'Nonprofit':e.type==='org'?'Organization':'Person')+'</span>'+esc(e.call)+' · '+e.links.length+' connections</span></button>';
     });
     if(cur)html+='</div>';
     list.innerHTML=html||'<p>No entries match. Try another spelling.</p>';
@@ -283,7 +285,7 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
   function open(id){
     var e=byId[id]; if(!e)return;
     var h='<div class="chead"><div class="cbar"><button id="cback">← Back</button><button id="cclose">Close ✕</button></div>'+
-      '<div class="callno">'+esc(e.call)+' · '+(e.cs?'COURT CASE':e.np?'NONPROFIT':e.type==='org'?'ORGANIZATION':'PERSON')+'</div><h2 id="cname">'+esc(e.name)+'</h2>'+(e.aka?'<div class="aka">Also: '+esc(e.aka)+'</div>':'')+'</div><div class="cbody">';
+      '<div class="callno">'+esc(e.call)+' · '+(e.rf?'REFERENDUM':e.cs?'COURT CASE':(e.wt&&/^wf-/.test(e.id))?'WATER FILING':e.np?'NONPROFIT':e.type==='org'?'ORGANIZATION':'PERSON')+(e.wt&&!/^wf-/.test(e.id)?' · WATER':'')+'</div><h2 id="cname">'+esc(e.name)+'</h2>'+(e.aka?'<div class="aka">Also: '+esc(e.aka)+'</div>':'')+'</div><div class="cbody">';
     h+='<h3>Who '+(e.type==='org'?'it is':'they are')+'</h3><ul class="who">'+e.who.map(function(w){return '<li>'+esc(w)+'</li>'}).join('')+'</ul>';
     if(typeof BILLDATA!=='undefined'){var bs=BILLDATA.filter(function(b){return b.sp.some(function(x){return x.id===e.id})});if(bs.length)h+='<h3>Bills sponsored ('+bs.length+')</h3><ul class="who">'+bs.map(function(b){var r=b.sp.find(function(x){return x.id===e.id}).role;return '<li><a href="'+esc(b.u)+'">'+esc(b.bill)+' ('+esc(b.year)+'): '+esc(b.title)+'</a> <span class="note">'+esc(r)+(b.grade?' · grade '+esc(b.grade):'')+'</span></li>'}).join('')+'</ul>';}
     if(yearsOf(e).length){h+='<h3>How it grew, year by year</h3><div class="gctl"><button class="gbtn" id="gprev">◀</button><span class="gyear" id="gyear"></span><button class="gbtn" id="gnext">Next year ▶</button><input type="range" id="grange" aria-label="Show through year"></div><div class="chart" id="gchart"></div><p class="note">Each box is a tie from the record, placed in the year it first shows up. Tap a name to open that card. Ties with no date are listed below the chart only.</p>';}
