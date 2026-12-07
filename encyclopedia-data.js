@@ -885,6 +885,7 @@ const ENTRIES = [
 { id:"david-shallenberger", call:"EN 100.41", type:"person", name:"Rep. David Shallenberger",
   who:["Utah House District 58. His wife, Lara, is a Ferry granddaughter."],
   links:[
+    {to:"utah-privacy-commission", rel:"Primary sponsor of H.B. 450 (2026), which restructured the commission and made the annual privacy report a protected record", date:"2026", rec:"H.B. 450 enrolled text, as read on our page", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-privacy-report-hb450.html"},
     {to:"house-nrae", rel:"Member, House Natural Resources, Agriculture, and Environment Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTNAE"},
     {to:"leg-hstedw", rel:"Member, House Economic Development and Workforce Services Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTEDW"},
     {to:"leg-intbus", rel:"Member, Business and Labor Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTBUS"},
@@ -999,6 +1000,7 @@ const ENTRIES = [
 { id:"kirk-cullimore", call:"EN 100.49", type:"person", name:"Kirk Cullimore",
   who:["Named on Hive pages as Sen. Kirk Cullimore.", "Appears on 48 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
+    {to:"utah-privacy-commission", rel:"Senate sponsor of H.B. 450 (2026)", date:"2026", rec:"H.B. 450 enrolled text", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-privacy-report-hb450.html"},
     {to:"elevate-pac", rel:"Named as a target of Elevate PAC's 2025 recruiting partnership (KSL)", date:"2025", rec:"KSL, July 29, 2025, as cited on our page", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/before-the-ballot.html"},
     {to:"beehive-development-agency", rel:"Primary sponsor of S.B. 337 (2025), the Beehive Development Agency bill", date:"2025", rec:"Utah Legislature", url:"https://webercountyhive-coder.github.io/Unelected-Power/who-decides-part-3-mida.html"},
     {to:"nucleus-institute", rel:"Senate sponsor of H.B. 530 (2025), the Nucleus Institute Act", date:"2025", rec:"Utah Legislature, as read on our page", url:"https://webercountyhive-coder.github.io/Bill-Tracker/water-land-property-rights-local-power-bills.html"},
@@ -1303,7 +1305,7 @@ const ENTRIES = [
     {to:"mike-kohler", rel:"Only no vote on Kohler's H.B. 535 (2026)", rec:"House vote record", url:R.gslKyle},
     {to:"lincoln-fillmore", rel:"Carried Fillmore's S.J.R. 2 (Amendment B) in the House", rec:"Bill records", url:R.amdB},
     {to:"utah-taxpayers-association", rel:"Its PAC gave $200", rec:"State campaign finance", url:R.uta}],
-  pages:[{t:"Candidates 2026: Kyle vs. James vs. Shelton — Case File", u:"https://weber-county-hive.github.io/candidates2026/jason-kyle-hd8.html"},{t:"Candidates 2026: Weber County Voter Guide 2026", u:"https://weber-county-hive.github.io/candidates2026/weber-2026-voter-guide.html"},{t:"Transparency: The 2026 Amendments, Part 2: Amendment B and the numbers", u:"https://weber-county-hive.github.io/Transparency/utah-amendments-2026-part-2.html"},{t:"Transparency: Amendment B: Myth vs. Fact, Part 2", u:"https://weber-county-hive.github.io/Transparency/amendment-b-myth-vs-fact-part-2.html"},{t:"Transparency: Amendment B: Myth vs. Fact", u:"https://weber-county-hive.github.io/Transparency/amendment-b-myth-vs-fact.html"},{t:"Transparency: The 2026 Amendments, Part 4: Who decides, and words to know", u:"https://weber-county-hive.github.io/Transparency/utah-amendments-2026-part-4.html"},{t:"Transparency: The 2026 Amendments, Part 3: Fact or fiction, and the comments", u:"https://weber-county-hive.github.io/Transparency/utah-amendments-2026-part-3.html"},{t:"PAC Files: H3 PAC", u:"https://weber-county-hive.github.io/pac/h3-pac.html"},{t:"Committees: The Room Where It's Decided — Judiciary", u:"https://weber-county-hive.github.io/committees/weber-hive-committee-judiciary.html"},{t:"Candidates 2026: SD-20: Winterton vs. McRae", u:"https://weber-county-hive.github.io/candidates2026/sd20-winterton-mcrae.html"},{t:"Utah House: Rep. Jason Kyle — Utah House Directory", u:"https://weber-county-hive.github.io/Utah-House/weber-hive-kyle.html"},{t:"Transparency: Who Decides, Part 2: The Courts", u:"https://weber-county-hive.github.io/Transparency/who-decides-part-2-courts.html"},{t:"Transparency: Who Sits at the Utah Taxpayers Association's Table", u:"https://weber-county-hive.github.io/Transparency/utah-taxpayers-association.html"},{t:"Transparency: The 2026 Amendments, Part 1: Amendment A, and how you are told", u:"https://weber-county-hive.github.io/Transparency/utah-amendments-2026.html"},{t:"HOW WE FOUND IT: Tactical Campaigns, the PAC and the Party", u:"https://weber-county-hive.github.io/HOW-WE-FOUND-IT/tactical-pac-party.html"},{t:"Bill Tracker: Ten Years of Petition Laws, 2016–2026", u:"https://weber-county-hive.github.io/Bill-Tracker/weber-hive-petition-laws-2016-2026.html"}, {t:"Substack: ", u:"https://webercountyhive.substack.com/p/two-bills-no-tax-cuts-what-rep-jason"}] },
+  pages:[{t:"Map: Utah 2026 races we covered", u:"https://webercountyhive-coder.github.io/utah-maps/utah-2026-races.html"}, {t:"Candidates 2026: Kyle vs. James vs. Shelton — Case File", u:"https://weber-county-hive.github.io/candidates2026/jason-kyle-hd8.html"},{t:"Candidates 2026: Weber County Voter Guide 2026", u:"https://weber-county-hive.github.io/candidates2026/weber-2026-voter-guide.html"},{t:"Transparency: The 2026 Amendments, Part 2: Amendment B and the numbers", u:"https://weber-county-hive.github.io/Transparency/utah-amendments-2026-part-2.html"},{t:"Transparency: Amendment B: Myth vs. Fact, Part 2", u:"https://weber-county-hive.github.io/Transparency/amendment-b-myth-vs-fact-part-2.html"},{t:"Transparency: Amendment B: Myth vs. Fact", u:"https://weber-county-hive.github.io/Transparency/amendment-b-myth-vs-fact.html"},{t:"Transparency: The 2026 Amendments, Part 4: Who decides, and words to know", u:"https://weber-county-hive.github.io/Transparency/utah-amendments-2026-part-4.html"},{t:"Transparency: The 2026 Amendments, Part 3: Fact or fiction, and the comments", u:"https://weber-county-hive.github.io/Transparency/utah-amendments-2026-part-3.html"},{t:"PAC Files: H3 PAC", u:"https://weber-county-hive.github.io/pac/h3-pac.html"},{t:"Committees: The Room Where It's Decided — Judiciary", u:"https://weber-county-hive.github.io/committees/weber-hive-committee-judiciary.html"},{t:"Candidates 2026: SD-20: Winterton vs. McRae", u:"https://weber-county-hive.github.io/candidates2026/sd20-winterton-mcrae.html"},{t:"Utah House: Rep. Jason Kyle — Utah House Directory", u:"https://weber-county-hive.github.io/Utah-House/weber-hive-kyle.html"},{t:"Transparency: Who Decides, Part 2: The Courts", u:"https://weber-county-hive.github.io/Transparency/who-decides-part-2-courts.html"},{t:"Transparency: Who Sits at the Utah Taxpayers Association's Table", u:"https://weber-county-hive.github.io/Transparency/utah-taxpayers-association.html"},{t:"Transparency: The 2026 Amendments, Part 1: Amendment A, and how you are told", u:"https://weber-county-hive.github.io/Transparency/utah-amendments-2026.html"},{t:"HOW WE FOUND IT: Tactical Campaigns, the PAC and the Party", u:"https://weber-county-hive.github.io/HOW-WE-FOUND-IT/tactical-pac-party.html"},{t:"Bill Tracker: Ten Years of Petition Laws, 2016–2026", u:"https://weber-county-hive.github.io/Bill-Tracker/weber-hive-petition-laws-2016-2026.html"}, {t:"Substack: ", u:"https://webercountyhive.substack.com/p/two-bills-no-tax-cuts-what-rep-jason"}] },
 { id:"ken-ivory", call:"EN 100.60", type:"person", name:"Ken Ivory",
   who:["Named on Hive pages as Rep. Ken Ivory.", "Appears on 11 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
@@ -1953,6 +1955,7 @@ const ENTRIES = [
 { id:"chase-everton", call:"EN 100.97", type:"person", name:"Chase Everton",
   who:["Lincoln Hill Partners principal; ran Utah Policy Advocates (2017–2021) before the merger.", "Former Utah Republican Party political director; lobbying clients include Meta, the Utah Jazz and Qualtrics."],
   links:[
+    {to:"meta-platforms", rel:"Meta Platforms is his client since 2017", date:"2017", rec:"State lobbyist register", url:R.lobby},
     {to:"utah-taxpayers-association", rel:"Firm on the state register", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
     {to:"silicon-slopes-commons", rel:"Registered lobbyist for Silicon Slopes Commons", date:"2018\u20132021", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
     {to:"vivint-inc", rel:"Registered lobbyist for NRG - Vivint Smart Home", date:"2026\u2013active", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
@@ -2985,6 +2988,9 @@ const ENTRIES = [
 { id:"kristen-chevrier", call:"EN 100.197", type:"person", name:"Kristen Chevrier",
   who:["Republican, Utah House District 54 (Utah).", "Re-elected; in the Legislature since Jan. 1, 2025, about 2 years.", "Won with 10,777 of 15,791 votes (68.3%); margin 5,763 over Kristina Robinson, Nov. 3, 2026."],
   links:[
+    {to:"gc-dillon-v-jacksonville-beach", rel:"Her H.B. 468 is compared to this case on our page", date:"2025", rec:"Our Surveillance page", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-facial-recognition-dillon.html"},
+    {to:"leg-sstrul", rel:"H.B. 468 (2025) died in Senate Rules", date:"2025", rec:"Utah Legislature", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-facial-recognition-dillon.html"},
+    {to:"flock-safety", rel:"Primary sponsor of H.B. 468 (2025), which would have banned attaching facial recognition to license plate readers; it passed the House 64-2 and Senate Transportation 6-0-2, then died in Senate Rules", date:"2025", rec:"Utah Legislature, as read on our page", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-facial-recognition-dillon.html"},
     {to:"leg-appsoc", rel:"Member, Social Services Appropriations Subcommittee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=APPSOC"},
     {to:"leg-inthhs", rel:"Member, Health and Human Services Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTHHS"},
     {to:"leg-hsthhs", rel:"Member, House Health and Human Services Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTHHS"},
@@ -3846,6 +3852,8 @@ const ENTRIES = [
 { id:"lee-perry", call:"EN 100.292", type:"person", name:"Lee Perry",
   who:["Commissioner, Box Elder County; member of the Wasatch Front Regional Council."],
   links:[
+    {to:"box-elder-county", rel:"County commissioner", rec:"Box Elder County", url:"https://webercountyhive-coder.github.io/candidates2026/box-elder-seat-a-smith-williams.html"},
+    {to:"rf-box-elder-stratos", rel:"Voted to approve the Stratos agreement (May 2026); lost his 2026 primary", date:"2026", rec:"Box Elder County records", url:"https://webercountyhive-coder.github.io/candidates2026/box-elder-seat-a-smith-williams.html"},
     {to:"wfrc", rel:"Commissioner, Box Elder County, Wasatch Front Regional Council (WFRC)", date:"2026", rec:"WFRC roster, as listed on our page", url:"https://weber-county-hive.github.io/committees/weber-hive-committee-wfrc-wfedd.html"}],
   pages:[{t:"Committees Board: Two Councils, One Building: WFRC and WFEDD", u:"https://weber-county-hive.github.io/committees/weber-hive-committee-wfrc-wfedd.html"}] },
 { id:"joy-petro", call:"EN 100.293", type:"person", name:"Joy Petro",
@@ -4098,6 +4106,7 @@ const ENTRIES = [
 { id:"rachel-kahler", call:"EN 100.338", type:"person", name:"Rachel Kahler",
   who:["2026 Wasatch County Council Seat A candidate. Her conflict-of-interest form, bundled into her declaration of candidacy, left all three disclosure lines blank; public records show at least three board seats or businesses."],
   links:[
+    {to:"jami-hewlett", rel:"Both 2026 Wasatch County Council Seat A candidates", date:"2026", rec:"Candidate filings, as read on our pages", url:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/L-2026-002.html"},
     {to:"red-white-blue-festival", rel:"Director, Red White and Blue Festival Inc.", rec:"Utah Division of Corporations / OpenCorporates, as read on our page", url:"https://weber-county-hive.github.io/Transparency/weber-hive-blank-box.html"},
     {to:"north-village-ssd", rel:"Served two years on its board, per her own words", rec:"Her letter L-2026-001 and campaign post, as read on our pages", url:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/L-2026-001.html"},
     {to:"cams-heber", rel:"Tied to CAMS, per our Blank Box page", rec:"Our Blank Box page", url:"https://weber-county-hive.github.io/Transparency/weber-hive-blank-box.html", check:true}],
@@ -4272,6 +4281,7 @@ const ENTRIES = [
 { id:"ryan-arbon", call:"EN 100.365", type:"person", name:"Sheriff Ryan Arbon",
   who:["Weber County Sheriff. Signed the county's 287(g) agreement with ICE (handwritten date June 5, 2025); the County Commission approved it 3–0 on June 24, 2025 and ICE signed July 2, 2025. Feb.–Aug. 2026: 404 deputy encounters, 93 sent to ICE. Member of the Utah Privacy Commission. His 2026 Convention Report shows $879.97, all spent."],
   links:[
+    {to:"weber-county-sheriffs-office", rel:"Heads the Weber County Sheriff's Office", rec:"Weber County", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-5-million-searches.html"},
     {to:"weber-commission", rel:"Commission approved his 287(g) agreement 3–0", date:"June 24, 2025", rec:"County Commission minutes, June 24, 2025", url:"https://weber-county-hive.github.io/Transparency/how-immigration-works.html"},
     {to:"utah-privacy-commission", rel:"Member", date:"2026", rec:"privacy.utah.gov membership, as read on our page", url:"https://weber-county-hive.github.io/Transparency/bramwell-odp-enforcement.html"},
     {to:"gage-froerer", rel:"287(g) approval, June 24, 2025: Seconded by Gage Froerer", date:"June 24, 2025", rec:"County Commission minutes", url:"https://weber-county-hive.github.io/Transparency/how-immigration-works.html"},
@@ -4721,6 +4731,7 @@ const ENTRIES = [
 { id:"tom-westmoreland", call:"EN 100.436", type:"person", name:"Tom Westmoreland",
   who:["Eagle Mountain mayor during FY2022–FY2025, per the city's audited reports."],
   links:[
+    {to:"meta-platforms", rel:"Mayor during the campus's growth; quoted on its property tax", rec:"Our Data Centers page", url:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-meta-eagle-mountain.html"},
     {to:"rf-eagle-mountain-tax-2", rel:"Mayor in the years of the finance history", rec:"Eagle Mountain audited reports and agendas, as read on our pages", url:"https://webercountyhive-coder.github.io/referendum/eagle-mountain-tax-referendum-2.html"},
     {to:"eagle-mountain-city", rel:"City official", rec:"Eagle Mountain audited reports (ACFRs)", url:"https://webercountyhive-coder.github.io/referendum/eagle-mountain-finance-history.html"}],
   pages:[{t:"Eagle Mountain finance history", u:"https://webercountyhive-coder.github.io/referendum/eagle-mountain-finance-history.html"}] },
@@ -4977,6 +4988,7 @@ const ENTRIES = [
 { id:"brenna-williams", call:"EN 100.482", type:"person", name:"Brenna Williams",
   who:["Organizer of Box Elder Accountability Referendum (B.E.A.R.), the group that filed the Stratos referendum applications."],
   links:[
+    {to:"alan-williams", rel:"Spouse", rec:"Our Box Elder page", url:"https://webercountyhive-coder.github.io/candidates2026/box-elder-seat-a-smith-williams.html"},
     {to:"rf-box-elder-stratos", rel:"Organizer (B.E.A.R.)", date:"2026", rec:"News reports, as cited on our page", url:"https://webercountyhive-coder.github.io/referendum/pid-mida-referendums-blocked.html"}],
   pages:[{t:"Two referendums, zero votes", u:"https://webercountyhive-coder.github.io/referendum/pid-mida-referendums-blocked.html"}] },
 { id:"kevin-oleary", call:"EN 100.483", type:"person", name:"Kevin O'Leary",
@@ -5566,6 +5578,135 @@ const ENTRIES = [
     {to:"leg-intrev", rel:"Member, Revenue and Taxation Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTREV"}],
   pages:[{t:"Utah Legislature: member page", u:"https://house.utleg.gov"}] },
 
+{ id:"josh-byrd", call:"EN 100.583", type:"person", name:"Josh Byrd",
+  who:["Weber County Sheriff's chief deputy; signed the statewide DPS/SIAC license plate reader data-sharing MOU naming Weber County (the County Commission vote page is blank)."],
+  links:[
+    {to:"weber-county-sheriffs-office", rel:"Chief deputy; signed the statewide ALPR data-sharing MOU", rec:"Utah DPS/SIAC MOU, as read on our page", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-nobody-approves-each-search.html"}],
+  pages:[{t:"Surveillance: Nobody approves each search", u:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-nobody-approves-each-search.html"}] },
+{ id:"colby-ryan", call:"EN 100.584", type:"person", name:"Colby Ryan",
+  who:["Weber County Sheriff's lieutenant; told KSL the office audits searches monthly (Aug. 13, 2026)."],
+  links:[
+    {to:"weber-county-sheriffs-office", rel:"Lieutenant; described monthly audits (KSL)", date:"2026", rec:"KSL, Aug. 13, 2026", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-nobody-approves-each-search.html"}],
+  pages:[{t:"Surveillance: Nobody approves each search", u:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-nobody-approves-each-search.html"}] },
+{ id:"wendy-hart", call:"EN 100.585", type:"person", name:"Wendy Hart",
+  who:["Alpine School Board member; the lone no vote on the 2018 Eagle Mountain data center deal."],
+  links:[
+    {to:"alpine-school-district", rel:"Voted no (May 23, 2018)", date:"2018", rec:"Deseret News, May 23, 2018", url:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-meta-eagle-mountain.html"}],
+  pages:[{t:"Meta's Eagle Mountain campus", u:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-meta-eagle-mountain.html"}] },
+{ id:"scott-carlson", call:"EN 100.586", type:"person", name:"Scott Carlson",
+  who:["Alpine School Board member; voted yes on the 2018 deal while voicing \"serious concerns about the process.\""],
+  links:[
+    {to:"alpine-school-district", rel:"Voted yes, with concerns (May 23, 2018)", date:"2018", rec:"Deseret News, May 23, 2018", url:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-meta-eagle-mountain.html"}],
+  pages:[{t:"Meta's Eagle Mountain campus", u:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-meta-eagle-mountain.html"}] },
+{ id:"vance-smith", call:"EN 100.587", type:"person", name:"Vance Smith",
+  who:["2026 Box Elder County Commission Seat A Republican nominee; beat incumbent Boyd Bingham in the primary (4,165 to 3,849). Former county Planning & Zoning commissioner; his disclosure form lists about a dozen companies he has built since 2016."],
+  links:[
+    {to:"boyd-bingham", rel:"Beat him in the 2026 primary", date:"2026", rec:"Box Elder primary results", url:"https://webercountyhive-coder.github.io/candidates2026/box-elder-seat-a-smith-williams.html"},
+    {to:"alan-williams", rel:"General election opponents, Seat A", date:"2026", rec:"Candidate filings", url:"https://webercountyhive-coder.github.io/candidates2026/box-elder-seat-a-smith-williams.html"},
+    {to:"box-elder-county", rel:"Seat A nominee; former Planning & Zoning commissioner", date:"2026", rec:"Candidate filings", url:"https://webercountyhive-coder.github.io/candidates2026/box-elder-seat-a-smith-williams.html"}],
+  pages:[{t:"Map: Utah 2026 races we covered", u:"https://webercountyhive-coder.github.io/utah-maps/utah-2026-races.html"}, {t:"Box Elder Seat A", u:"https://webercountyhive-coder.github.io/candidates2026/box-elder-seat-a-smith-williams.html"}] },
+{ id:"alan-williams", call:"EN 100.588", type:"person", name:"Alan Williams",
+  who:["Unaffiliated 2026 Box Elder County Commission Seat A candidate; spouse of Stratos referendum organizer Brenna Williams."],
+  links:[
+    {to:"vance-smith", rel:"General election opponents", date:"2026", rec:"Candidate filings", url:"https://webercountyhive-coder.github.io/candidates2026/box-elder-seat-a-smith-williams.html"},
+    {to:"brenna-williams", rel:"Spouse", rec:"Our Box Elder page", url:"https://webercountyhive-coder.github.io/candidates2026/box-elder-seat-a-smith-williams.html"}],
+  pages:[{t:"Box Elder Seat A", u:"https://webercountyhive-coder.github.io/candidates2026/box-elder-seat-a-smith-williams.html"}] },
+{ id:"boyd-bingham", call:"EN 100.589", type:"person", name:"Boyd Bingham",
+  who:["Box Elder County commissioner who voted to approve the Stratos project in May 2026 and lost his 2026 primary to Vance Smith."],
+  links:[
+    {to:"vance-smith", rel:"Lost the 2026 primary to Vance Smith", date:"2026", rec:"Box Elder primary results", url:"https://webercountyhive-coder.github.io/candidates2026/box-elder-seat-a-smith-williams.html"},
+    {to:"rf-box-elder-stratos", rel:"Voted to approve the Stratos agreement (May 2026); lost his 2026 primary", date:"2026", rec:"Box Elder County records", url:"https://webercountyhive-coder.github.io/candidates2026/box-elder-seat-a-smith-williams.html"},
+    {to:"box-elder-county", rel:"County commissioner", rec:"Box Elder County", url:"https://webercountyhive-coder.github.io/candidates2026/box-elder-seat-a-smith-williams.html"}],
+  pages:[{t:"Box Elder Seat A", u:"https://webercountyhive-coder.github.io/candidates2026/box-elder-seat-a-smith-williams.html"}] },
+{ id:"amy-roskelley", call:"EN 100.590", type:"person", name:"Amy Roskelley",
+  who:["Vice president of operations and development, Marriott Companies of Ogden; spoke for Altura (KSL) and signed the annexation petition for Westside Investments."],
+  links:[
+    {to:"marriott-companies", rel:"Vice president of operations and development", rec:"KSL", url:"https://webercountyhive-coder.github.io/developments/altura.html"},
+    {to:"westside-investments", rel:"Petitioned through her", rec:"City notice", url:"https://webercountyhive-coder.github.io/developments/altura.html"}],
+  pages:[{t:"Developments: Altura", u:"https://webercountyhive-coder.github.io/developments/altura.html"}] },
+{ id:"brock-loomis", call:"EN 100.591", type:"person", name:"Brock Loomis",
+  who:["Developer who presented Altura at the Sept. 16, 2026 North Ogden Planning Commission meeting."],
+  links:[
+    {to:"altura-north-ogden", rel:"Developer who presented Altura at the Sept. 16, 2026 North Ogden Planning Commission meeting.", date:"2026", rec:"Citizen Portal; KSL, as cited on our page", url:"https://webercountyhive-coder.github.io/developments/altura.html"}],
+  pages:[{t:"Developments: Altura", u:"https://webercountyhive-coder.github.io/developments/altura.html"}] },
+{ id:"eric-langvart", call:"EN 100.592", type:"person", name:"Eric Langvart",
+  who:["Designer who walked through Altura's site plan Sept. 16, 2026."],
+  links:[
+    {to:"altura-north-ogden", rel:"Designer who walked through Altura's site plan Sept. 16, 2026.", date:"2026", rec:"Citizen Portal; KSL, as cited on our page", url:"https://webercountyhive-coder.github.io/developments/altura.html"}],
+  pages:[{t:"Developments: Altura", u:"https://webercountyhive-coder.github.io/developments/altura.html"}] },
+{ id:"jon-call", call:"EN 100.593", type:"person", name:"Jon Call",
+  who:["North Ogden city attorney; told KSL Altura \"is not a city-pushed project.\""],
+  links:[
+    {to:"altura-north-ogden", rel:"North Ogden city attorney", date:"2026", rec:"Citizen Portal; KSL, as cited on our page", url:"https://webercountyhive-coder.github.io/developments/altura.html"},
+    {to:"north-ogden-city", rel:"City attorney", rec:"KSL", url:"https://webercountyhive-coder.github.io/developments/altura.html"}],
+  pages:[{t:"Developments: Altura", u:"https://webercountyhive-coder.github.io/developments/altura.html"}] },
+{ id:"peter-crosby", call:"EN 100.594", type:"person", name:"Peter Crosby",
+  who:["Democratic candidate for Utah's 2nd Congressional District (2026); sent the Hive a statement in his own words."],
+  links:[
+    {to:"blake-moore", rel:"2026 general election opponent", date:"2026", rec:"Candidate statement", url:"https://webercountyhive-coder.github.io/candidates2026/crosby-statement-ut2.html"}],
+  pages:[{t:"Map: Utah 2026 races we covered", u:"https://webercountyhive-coder.github.io/utah-maps/utah-2026-races.html"}, {t:"In his own words: Peter Crosby", u:"https://webercountyhive-coder.github.io/candidates2026/crosby-statement-ut2.html"}] },
+{ id:"blake-moore", call:"EN 100.595", type:"person", name:"Rep. Blake Moore",
+  who:["U.S. Representative; Peter Crosby's opponent in the 2026 UT-2 race, per our candidate page."],
+  links:[
+    {to:"peter-crosby", rel:"2026 general election opponent", date:"2026", rec:"Candidate statement", url:"https://webercountyhive-coder.github.io/candidates2026/crosby-statement-ut2.html"}],
+  pages:[{t:"In his own words: Peter Crosby", u:"https://webercountyhive-coder.github.io/candidates2026/crosby-statement-ut2.html"}] },
+{ id:"jami-hewlett", call:"EN 100.596", type:"person", name:"Jami Hewlett",
+  who:["2026 Wasatch County Council Seat A candidate. Sent the Hive letter L-2026-002 explaining her updated conflict-of-interest form and her inherited interest in Twelve Point Muley LLC (her own words)."],
+  links:[
+    {to:"twelve-point-muley-llc", rel:"Inherited interest, per her letter and updated disclosure", date:"2026", rec:"Her letter L-2026-002 and disclosure form", url:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/L-2026-002.html"},
+    {to:"rachel-kahler", rel:"Both 2026 Wasatch County Council Seat A candidates", date:"2026", rec:"Candidate filings, as read on our pages", url:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/L-2026-002.html"}],
+  pages:[{t:"Letter L-2026-002", u:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/L-2026-002.html"}] },
+{ id:"trent-nelson", call:"EN 100.597", type:"person", name:"Judge Trent Nelson",
+  who:["Weber County justice court judge named in 2016 by the Weber County Nominating Commission and certified by the Utah Judicial Council. The only one of 57 judges on 2026 ballots that JPEC found does not meet standards."],
+  links:[
+    {to:"jpec", rel:"JPEC found he does not meet performance standards (2026)", date:"2026", rec:"JPEC 2026 findings, as read on our page", url:"https://webercountyhive-coder.github.io/candidates2026/judges-index.html"},
+    {to:"utah-judicial-council", rel:"Certified by the council (2016)", date:"2016", rec:"Our judges page", url:"https://webercountyhive-coder.github.io/candidates2026/how-judges-get-on-your-ballot.html"}],
+  pages:[{t:"How judges get on your ballot", u:"https://webercountyhive-coder.github.io/candidates2026/how-judges-get-on-your-ballot.html"}, {t:"The 57 judges", u:"https://webercountyhive-coder.github.io/candidates2026/judges-index.html"}] },
+
+{ id:"robert-dillon", call:"EN 100.598", type:"person", name:"Robert Dillon",
+  who:["Fort Myers commercial crabber arrested in August 2024 after a 93% facial-recognition match for a Jacksonville Beach crime; plaintiff in Dillon v. City of Jacksonville Beach (2026)."],
+  links:[
+    {to:"gc-dillon-v-jacksonville-beach", rel:"Plaintiff", date:"2026", rec:"Federal complaint (66 pages); ACLU of Florida, June 10, 2026", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-facial-recognition-dillon.html"}],
+  pages:[{t:"Surveillance: The safeguard Utah killed", u:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-facial-recognition-dillon.html"}] },
+{ id:"chris-heimerdinger", call:"EN 100.599", type:"person", name:"Chris Heimerdinger",
+  who:["Author of the Tennis Shoes Among the Nephites series, discussed in the publisher's essay E-2026-002 (checked: confirmed)."],
+  links:[
+    {to:"tennis-shoes-series", rel:"Author", rec:"Tennis Shoes Adventure Series overview, as checked in the essay", url:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/E-2026-002.html"}],
+  pages:[{t:"Essay E-2026-002", u:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/E-2026-002.html"}] },
+{ id:"donald-trump", call:"EN 100.600", type:"person", name:"President Donald Trump",
+  who:["U.S. President. Discussed in the publisher's essays E-2026-003 and E-2026-004 (Operation Warp Speed, 2020 election, executive authority), each fact checked and listed at the end of the essay."],
+  links:[
+    {to:"mike-pence", rel:"Vice President Mike Pence", rec:"Essay E-2026-003, facts checked", url:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/E-2026-003.html"},
+    {to:"john-kelly", rel:"Former chief of staff John Kelly", date:"2023", rec:"CNN, Oct. 2023, as checked in the essay", url:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/E-2026-003.html"},
+    {to:"operation-warp-speed", rel:"His administration's vaccine program", date:"2020", rec:"Essay E-2026-004, facts checked", url:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/E-2026-004.html"}],
+  pages:[{t:"Essay E-2026-003", u:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/E-2026-003.html"}, {t:"Essay E-2026-004", u:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/E-2026-004.html"}] },
+{ id:"mike-pence", call:"EN 100.601", type:"person", name:"Mike Pence",
+  who:["Former Vice President; named in essay E-2026-003 regarding pressure to reject certified electors in 2020, as described in the federal indictment."],
+  links:[
+    {to:"donald-trump", rel:"His vice president (2017–2021)", rec:"Essay E-2026-003, facts checked", url:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/E-2026-003.html"}],
+  pages:[{t:"Essay E-2026-003", u:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/E-2026-003.html"}] },
+{ id:"john-kelly", call:"EN 100.602", type:"person", name:"Gen. John Kelly",
+  who:["Former White House chief of staff; confirmed on the record to CNN in October 2023 the account first reported by Jeffrey Goldberg, per essay E-2026-003. Trump has denied the account."],
+  links:[
+    {to:"donald-trump", rel:"Former White House chief of staff; confirmed a reported account Trump denies", date:"2023", rec:"CNN, Oct. 2023, as checked in the essay", url:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/E-2026-003.html"},
+    {to:"jeffrey-goldberg", rel:"Confirmed Goldberg's 2020 report (Oct. 2023)", date:"2020", rec:"The Atlantic; CNN, as checked in the essay", url:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/E-2026-003.html"}],
+  pages:[{t:"Essay E-2026-003", u:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/E-2026-003.html"}] },
+{ id:"jeffrey-goldberg", call:"EN 100.603", type:"person", name:"Jeffrey Goldberg",
+  who:["Journalist at The Atlantic; first reported in September 2020 the account later confirmed by John Kelly, per essay E-2026-003."],
+  links:[
+    {to:"john-kelly", rel:"Kelly later confirmed his 2020 report", date:"2020", rec:"The Atlantic; CNN, as checked in the essay", url:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/E-2026-003.html"}],
+  pages:[{t:"Essay E-2026-003", u:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/E-2026-003.html"}] },
+{ id:"jim-bob-duggar", call:"EN 100.604", type:"person", name:"Jim Bob Duggar",
+  who:["Former Arkansas state representative, named in essay E-2026-003."],
+  links:[
+    {to:"josh-duggar", rel:"Father", rec:"Essay E-2026-003, facts checked", url:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/E-2026-003.html"}],
+  pages:[{t:"Essay E-2026-003", u:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/E-2026-003.html"}] },
+{ id:"josh-duggar", call:"EN 100.605", type:"person", name:"Josh Duggar",
+  who:["Son of Jim Bob Duggar and former executive director of the Family Research Council's political arm; convicted in December 2021 of receiving child sexual abuse material (a possession count was vacated), as stated and checked in essay E-2026-003."],
+  links:[
+    {to:"jim-bob-duggar", rel:"Son", rec:"Essay E-2026-003, facts checked", url:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/E-2026-003.html"}],
+  pages:[{t:"Essay E-2026-003", u:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/E-2026-003.html"}] },
+
 /* ---------- ORGANIZATIONS ---------- */
 { id:"nilson-homes", call:"EN 200.01", type:"org", name:"Nilson Homes", aka:"Nilson and Company Inc; Nilson land companies",
   who:["Homebuilder (South Weber). Its land is held in many separate LLCs managed by Bryan Arrington, David Lowry and Nordic Management."],
@@ -5946,7 +6087,7 @@ const ENTRIES = [
     {to:"nilson-homes", rel:"Nilson items", rec:"Minutes", url:R.cc082024},
     {to:"ramp", rel:"Approves RAMP awards", rec:"Minutes, May 7, 2024", url:R.cc050724}
   ],
-  pages:[P.na] },
+  pages:[{t:"Map: Weber County sales tax 2026", u:"https://webercountyhive-coder.github.io/utah-maps/weber-county-sales-tax-2026.html"}, P.na] },
 
 { id:"bennet-llc", call:"EN 200.15", type:"org", name:"Bennet LLC", aka:"managed by BlackPine, LLC",
   who:["Formed Aug. 19, 2025. Registered agent Daniel Stephens; manager BlackPine, LLC.","The Gibson home at 5454 W. 1150 S. was deeded to it Jan. 8, 2026 (Entry #3400311)."],
@@ -6284,7 +6425,7 @@ const ENTRIES = [
     {to:"shane-dunleavy", rel:"Co-owner, Wolf Creek Resort Holdings (with Lewis)", rec:"Laura Warburton case file", url:R.warb},
     {to:"john-lewis", rel:"Lewis entity (Wolf Creek Management / Wolf Creek Resort)", rec:"Hive case files", url:R.wcCourt},
     {to:"kerry-gibson", rel:"Wolf Creek Management is his lobbying client (active); Katrina Gibson also registered for it in 2025", rec:"State lobbyist register", url:R.lobby},],
-  pages:[{t:"Transparency: Wells at the Top: Powder Mountain's Water", u:"https://weber-county-hive.github.io/Transparency/weber-hive-powder-mountain-water.html"},{t:"GOVERNMENT IN COURT: Wolf Creek Resort Holdings v. Water District", u:"https://webercountyhive-coder.github.io/GOVERNMENT-IN-COURT/wolf-creek-v-water-district.html"},{t:"Follow the Deed: The Trustee Signed His Own Deal", u:"https://weber-county-hive.github.io/followthedeed/weber-hive-nordic-village-froerer.html"},{t:"Follow the Deed: The Lots That Wait", u:"https://weber-county-hive.github.io/followthedeed/weber-hive-osprey-ranch.html"},{t:"Politics For Begginers: The Box Was Empty. Here's How We Still Know.", u:"https://weber-county-hive.github.io/politics-for-begginers/weber-hive-beginners-coi.html"},{t:"Unelected Power: Laura Warburton", u:"https://weber-county-hive.github.io/Unelected-Power/laura-warburton.html"},{t:"Political Pedigrees: The Gibson Family — Political Pedigrees in Utah", u:"https://webercountyhive-coder.github.io/-Political-Pedigrees/gibson-family.html"},{t:"Transparency: Powder Mountain's Rewritten Agreement: What It Keeps, Drops and Costs", u:"https://weber-county-hive.github.io/Transparency/powder-mountain-rewritten-agreement.html"},{t:"Bothsidesofthetable: The Last Straw: How Ogden Valley City Became a City", u:"https://weber-county-hive.github.io/bothsidesofthetable/weber-hive-ogden-valley-last-straw.html"},{t:"PIDS Utah: The Boundary That Left Them Out", u:"https://weber-county-hive.github.io/PIDS-Utah/ogden-valley-boundary-exclusion.html"}, {t:"Substack: ", u:"https://webercountyhive.substack.com/p/what-katrina-gibson-didnt-disclose"},{t:"Substack: ", u:"https://webercountyhive.substack.com/p/the-undisclosed-conflict-laura-warburton-0bc"}] },
+  pages:[{t:"Map: Ogden Valley development", u:"https://webercountyhive-coder.github.io/utah-maps/ogden-valley-development.html"}, {t:"Transparency: Wells at the Top: Powder Mountain's Water", u:"https://weber-county-hive.github.io/Transparency/weber-hive-powder-mountain-water.html"},{t:"GOVERNMENT IN COURT: Wolf Creek Resort Holdings v. Water District", u:"https://webercountyhive-coder.github.io/GOVERNMENT-IN-COURT/wolf-creek-v-water-district.html"},{t:"Follow the Deed: The Trustee Signed His Own Deal", u:"https://weber-county-hive.github.io/followthedeed/weber-hive-nordic-village-froerer.html"},{t:"Follow the Deed: The Lots That Wait", u:"https://weber-county-hive.github.io/followthedeed/weber-hive-osprey-ranch.html"},{t:"Politics For Begginers: The Box Was Empty. Here's How We Still Know.", u:"https://weber-county-hive.github.io/politics-for-begginers/weber-hive-beginners-coi.html"},{t:"Unelected Power: Laura Warburton", u:"https://weber-county-hive.github.io/Unelected-Power/laura-warburton.html"},{t:"Political Pedigrees: The Gibson Family — Political Pedigrees in Utah", u:"https://webercountyhive-coder.github.io/-Political-Pedigrees/gibson-family.html"},{t:"Transparency: Powder Mountain's Rewritten Agreement: What It Keeps, Drops and Costs", u:"https://weber-county-hive.github.io/Transparency/powder-mountain-rewritten-agreement.html"},{t:"Bothsidesofthetable: The Last Straw: How Ogden Valley City Became a City", u:"https://weber-county-hive.github.io/bothsidesofthetable/weber-hive-ogden-valley-last-straw.html"},{t:"PIDS Utah: The Boundary That Left Them Out", u:"https://weber-county-hive.github.io/PIDS-Utah/ogden-valley-boundary-exclusion.html"}, {t:"Substack: ", u:"https://webercountyhive.substack.com/p/what-katrina-gibson-didnt-disclose"},{t:"Substack: ", u:"https://webercountyhive.substack.com/p/the-undisclosed-conflict-laura-warburton-0bc"}] },
 { id:"northern-utah-economic-alliance", call:"EN 200.31", type:"org", name:"Northern Utah Economic Alliance",
   who:["Economic development group; Chris Roybal is president.", "Appears on 10 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
@@ -6441,7 +6582,7 @@ const ENTRIES = [
     {to:"brook-cole", rel:"Trustee", rec:"PID records", url:R.nordicFro},
     {to:"liberty-village-llc", rel:"A Lewis/Dunleavy parcel (220100071) ended up titled to the PID", rec:"Weber County parcel records", url:R.nordicFro},
     {to:"clyde-companies", rel:"GWC Capital land signed into the PID for $10", rec:"Weber County deed records", url:R.nordicFro}],
-  pages:[{t:"Follow the Deed: Nordic Village and Froerer", u:R.nordicFro}] },
+  pages:[{t:"Map: Ogden Valley development", u:"https://webercountyhive-coder.github.io/utah-maps/ogden-valley-development.html"}, {t:"Follow the Deed: Nordic Village and Froerer", u:R.nordicFro}] },
 { id:"nvla", call:"EN 200.46", type:"org", name:"Nordic Valley Land Associates LLC",
   who:["Managed by Kier Development LLC and J&G Investment Partnership LLC, both listing Gage Froerer as manager.", "Transferred its land to Nordic Village Venture LLC for zero consideration on Jan. 27, 2023; dissolved Jan. 20, 2026, after the PID bonds closed."],
   links:[
@@ -6827,7 +6968,7 @@ const ENTRIES = [
     {to:"wf-e6560", rel:"Water application for the mountain", date:"2023", rec:"Hive Transparency file", url:"https://webercountyhive-coder.github.io/Transparency/weber-hive-powder-mountain-water.html"},
     {to:"nicole-cottle", rel:"Registered lobbyist", date:"2024", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
     {to:"wolf-creek", rel:"Same Wolf Creek Dr. corridor in Eden", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby}],
-  pages:[] },
+  pages:[{t:"Map: Ogden Valley development", u:"https://webercountyhive-coder.github.io/utah-maps/ogden-valley-development.html"}] },
 { id:"deer-valley-resort", call:"EN 200.84", type:"org", name:"Deer Valley Resort",
   who:["Park City-area resort expanding into MIDA's Deer Valley East Village. Lobbyist: Steve Barth (since 2021)."],
   links:[
@@ -7391,6 +7532,7 @@ const ENTRIES = [
 { id:"forge-the-future-project", call:"EN 200.115", type:"org", name:"Forge the Future Project",
   who:["Political action committee registered with the state. Formed 6/15/2026; its Statement of Organization names Meta Platforms Inc. Its reports show $152,500 for Tami Tran and $98,900 for Logan Monson on 6/11/2026, through FP1 Strategies LLC.", "Officers named in its state filings: Josh Althouse (chair), Khaki Brownlow (treasurer), Brian Baker.", "Tech giver in our Money in politics tab: $251,446 reported (independent expenditures out, 2026 (2026 Primary Report, 4/14-6/11/2026); $270,000 received, $18,553.64 unspent).", "Each amount comes from state campaign finance reports, as counted on our Ledger page linked below."],
   links:[
+    {to:"meta-platforms", rel:"Meta's Utah PAC", date:"2026", rec:"Our Ledger page", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/money-shift.html"},
     {to:"utah-lt-governor-elections", rel:"Registered PAC; files its reports here", rec:"State disclosure site", url:"https://disclosures.utah.gov/Search/PublicSearch"},
     {to:"tamara-tran", rel:"Gave $152,503", rec:"The Ledger: Tech Money", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/tech.html"},
     {to:"logan-monson", rel:"Gave $98,943", rec:"The Ledger: Tech Money", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/tech.html"},
@@ -8857,6 +8999,8 @@ const ENTRIES = [
 { id:"utah-privacy-commission", call:"EN 200.240", type:"org", name:"Utah Privacy Commission",
   who:["Develops privacy standards and reviews government privacy practices. H.B. 450 (2026) restructured it to 12 to 14 members, adding a general public seat and a K-12 seat."],
   links:[
+    {to:"kirk-cullimore", rel:"H.B. 450 (2026) Senate sponsor", date:"2026", rec:"H.B. 450 enrolled text", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-privacy-report-hb450.html"},
+    {to:"david-shallenberger", rel:"Restructured by his H.B. 450 (2026)", date:"2026", rec:"H.B. 450 enrolled text, as read on our page", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-privacy-report-hb450.html"},
     {to:"ryan-arbon", rel:"Member: Sheriff Ryan Arbon", date:"2026", rec:"privacy.utah.gov membership, as read on our page", url:"https://weber-county-hive.github.io/Transparency/bramwell-odp-enforcement.html"},
     {to:"privacy-governing-board", rel:"Its agendas are approved by the Privacy Governing Board", rec:"Board Wave page", url:"https://weber-county-hive.github.io/committees/weber-hive-committee-board-rubric.html"},
     {to:"utah-senate", rel:"Restructured by H.B. 450 (2026)", rec:"Surveillance series", url:"https://weber-county-hive.github.io/committees/weber-hive-committee-board-rubric.html"}],
@@ -8972,7 +9116,7 @@ const ENTRIES = [
     {to:"lorene-kamalu", rel:"Non-voting · Commissioner, Davis County", date:"2026", rec:"WFRC roster, as listed on our page", url:"https://weber-county-hive.github.io/committees/weber-hive-committee-wfrc-wfedd.html"},
     {to:"troy-walker", rel:"Non-voting · Mayor, Draper", date:"2026", rec:"WFRC roster, as listed on our page", url:"https://weber-county-hive.github.io/committees/weber-hive-committee-wfrc-wfedd.html"},
     {to:"wfedd", rel:"Shares a building and staff with WFEDD", rec:"Our WFRC/WFEDD page", url:"https://weber-county-hive.github.io/committees/weber-hive-committee-wfrc-wfedd.html"}],
-  pages:[{t:"Committees Board: Two Councils, One Building: WFRC and WFEDD", u:"https://weber-county-hive.github.io/committees/weber-hive-committee-wfrc-wfedd.html"}] },
+  pages:[{t:"Map: Half a mile around every transit station", u:"https://webercountyhive-coder.github.io/utah-maps/transit-half-mile-stations.html"}, {t:"Committees Board: Two Councils, One Building: WFRC and WFEDD", u:"https://weber-county-hive.github.io/committees/weber-hive-committee-wfrc-wfedd.html"}] },
 { id:"wfedd", call:"EN 200.252", type:"org", name:"Wasatch Front Economic Development District (WFEDD) Strategy Committee",
   who:["25-seat committee that writes and updates the region's federal economic development strategy (CEDS), which decides which projects can reach federal development money. Housed with WFRC. Its core federal operating grant was $420,000 (2023–2026)."],
   links:[
@@ -9015,6 +9159,7 @@ const ENTRIES = [
 { id:"gsl-advisory-council", call:"EN 200.253", type:"org", name:"Great Salt Lake Advisory Council",
   who:["Statutory public body created by H.B. 343 (2010), housed under the Department of Environmental Quality, that advises state leaders on the lake. It commissioned the 161-project master list and a June 2026 study on what a shrinking lake costs the state."],
   links:[
+    {to:"bear-river-development", rel:"Water project affecting the lake", rec:"Our GSL page", url:"https://webercountyhive-coder.github.io/Great-Salt-Lake/weber-gsl-fact-vs-fiction.html"},
     {to:"timothy-hawkes", rel:"Chair (Aquaculture seat), per the DEQ roster", date:"2026", rec:"DEQ roster, as read on our page", url:"https://weber-county-hive.github.io/Great-Salt-Lake/weber-gsl-two-money-pots.html"},
     {to:"joe-havasi", rel:"Member (Extractive Industry seat)", date:"2026", rec:"DEQ roster", url:"https://weber-county-hive.github.io/Great-Salt-Lake/weber-gsl-two-money-pots.html"}],
   pages:[{t:"Great Salt Lake Docket: One Lake, Two Councils", u:"https://weber-county-hive.github.io/Great-Salt-Lake/weber-gsl-two-money-pots.html"}] },
@@ -9133,7 +9278,7 @@ const ENTRIES = [
     {to:"philo-development", rel:"Its Wasatch parcel developer: Philo Development", date:"2024", rec:"Trust lands board packet, Sept. 19, 2024", url:"https://weber-county-hive.github.io/Transparency/sitla-county-zoning-exemption.html"},
     {to:"mountain-venture-studios", rel:"Option agreement with Mountain Venture Studios", date:"2022\u20132024", rec:"Trust lands board packet, Sept. 19, 2024", url:"https://weber-county-hive.github.io/Transparency/sitla-county-zoning-exemption.html"},
     {to:"jake-garfield", rel:"Spoke for the Valar lease at the trust lands board (Aug. 20, 2026)", date:"Aug. 20, 2026", rec:"Trust Lands board transcript, Aug. 20, 2026", url:"https://webercountyhive-coder.github.io/Nuclear-Energy/consortium-and-people.html"}],
-  pages:[{t:"Transparency: SITLA county zoning exemption", u:"https://weber-county-hive.github.io/Transparency/sitla-county-zoning-exemption.html"}] },
+  pages:[{t:"Map: Trust lands sales", u:"https://webercountyhive-coder.github.io/utah-maps/trust-lands-sales.html"}, {t:"Transparency: SITLA county zoning exemption", u:"https://weber-county-hive.github.io/Transparency/sitla-county-zoning-exemption.html"}] },
 { id:"philo-development", call:"EN 200.273", type:"org", name:"Philo Development",
   who:["Developer that sought a \"legislative development agreement\" from Wasatch County for 144 lots on 740 acres of SITLA trust land, where zoning allows one unit per 160 acres. The trust lands board packet (Sept. 19, 2024) lists the developer as \"Mountain Venture Studios / Philo Development.\""],
   links:[
@@ -9339,7 +9484,7 @@ const ENTRIES = [
     {to:"cache-county-fire-district", rel:"Interlocal agreement with Cache County Fire District (Feb. 10, 2026)", date:"2026", rec:"Weber Fire District Resolution 04-2026", url:"https://webercountyhive-coder.github.io/Transparency/weber-fire-district-growth.html"},
     {to:"britt-clark", rel:"Fire chief", date:"2026", rec:"District records; KSL.com", url:"https://weber-county-hive.github.io/Transparency/weber-fire-district-growth.html"},
     {to:"nordic-village-pid", rel:"Shares 50% of its Nordic Village tax growth for 15 years", date:"2024", rec:"Nordic Village plan and interlocal agreement", url:"https://weber-county-hive.github.io/Transparency/weber-fire-district-growth.html"}],
-  pages:[{t:"Transparency: Weber Fire District growth", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-growth.html"}, {t:"Transparency: Roy/Riverdale annexation", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation.html"}] },
+  pages:[{t:"Map: Weber County tax increases 2026", u:"https://webercountyhive-coder.github.io/utah-maps/weber-county-tax-increases-2026.html"}, {t:"Transparency: Weber Fire District growth", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-growth.html"}, {t:"Transparency: Roy/Riverdale annexation", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation.html"}] },
 { id:"weber-basin-water", call:"EN 200.301", type:"org", name:"Weber Basin Water Conservancy District",
   who:["Regional water district. Its property-tax rate stayed essentially flat 2007–2021; it began seeking increases in 2022 and sought 29.9% in 2023. Signed a Nordic Village tax-growth sharing agreement. Credited with first showing that secondary water meters cut use 20–40%."],
   links:[
@@ -9352,7 +9497,7 @@ const ENTRIES = [
     {to:"roy-city", rel:"Both among six 2025 Weber increases the State Tax Commission blocked", date:"2025", rec:"Weber County combined 2025 notice; KSL", url:"https://webercountyhive-coder.github.io/Transparency/weber-county-tax-increases-since-2019.html"},
     {to:"ogden-rda", rel:"Shares about $5.4 million with the Airport project area", rec:"KSL, as cited on our page", url:"https://weber-county-hive.github.io/Ogden-City/ogden-housing-jobs-who-pays.html"},
     {to:"lmsa", rel:"Burns told LMSA his company would fund sewer lines \"with the assumption that LMSA or Central Weber Sewer will take it over\"", date:"July 15, 2024", rec:"LMSA minutes, July 15, 2024", url:"https://weber-county-hive.github.io/Ogden-City/gibson-ave-lync.html"}],
-  pages:[{t:"Hive: Records page", u:"https://weber-county-hive.github.io/Taxation/quiet-machine.html"}] },
+  pages:[{t:"Map: Weber County tax increases 2026", u:"https://webercountyhive-coder.github.io/utah-maps/weber-county-tax-increases-2026.html"}, {t:"Hive: Records page", u:"https://weber-county-hive.github.io/Taxation/quiet-machine.html"}] },
 { id:"weber-school-district", call:"EN 200.303", type:"org", name:"Weber School District",
   who:["School district for most of Weber County. Raised its rate in 2022, 2023 and 2025 (2025 proposal 20.94%). Shares 50% of its Nordic Village growth for 15 years; Roy's 1900 Southeast agreement sends an estimated $14.3 million of its share over 20 years to Roy's agency."],
   links:[
@@ -9567,7 +9712,7 @@ const ENTRIES = [
     {to:"brad-daw", rel:"Primary sponsor of H.B. 119 (2019), which lets a city attorney decide if a referendum is \"legally referable\"", rec:"Our Referendum Docket page", url:"https://webercountyhive-coder.github.io/referendum/harrisville-2024-bond-petition.html"},
     {to:"judy-weeks-rohner", rel:"Law that applied: H.B. 68 (2023), her bill", rec:"Our Referendum Docket page", url:"https://webercountyhive-coder.github.io/referendum/harrisville-2024-bond-petition.html"},
     {to:"rf-utah-referendum-law", rel:"Governed by Utah referendum law", rec:"Utah Code Title 20A, Ch. 7, as read on our pages", url:"https://webercountyhive-coder.github.io/referendum/utah-referendum-law-history.html"}],
-  pages:[{t:"Referendum Docket: Harrisville 2024 bond petition", u:"https://webercountyhive-coder.github.io/referendum/harrisville-2024-bond-petition.html"}] },
+  pages:[{t:"MAP 006: Citizen referendums", u:"https://webercountyhive-coder.github.io/utah-maps/citizen-referendums.html"}, {t:"Referendum Docket: Harrisville 2024 bond petition", u:"https://webercountyhive-coder.github.io/referendum/harrisville-2024-bond-petition.html"}] },
 { id:"harrisville-city", call:"EN 200.324", type:"org", name:"Harrisville City",
   who:["City in Weber County. Its council handled the 2024 lease revenue bond that residents petitioned to a vote."],
   links:[
@@ -9582,6 +9727,7 @@ const ENTRIES = [
 { id:"eagle-mountain-city", call:"EN 200.325", type:"org", name:"Eagle Mountain City",
   who:["City in Utah County. Adopted a 69.81% property-tax increase Aug. 18, 2026 (R-62-2026); its Redevelopment Agency Fund took in $10.46M (FY2024) and $15.03M (FY2025) in tax increment, per its audited reports."],
   links:[
+    {to:"meta-platforms", rel:"Meta's data center campus", date:"2018", rec:"City and county records, as read on our page", url:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-meta-eagle-mountain.html"},
     {to:"unified-fire-authority", rel:"Fire/EMS provider", rec:"Eagle Mountain city page, as cited on our page", url:"https://webercountyhive-coder.github.io/referendum/eagle-mountain-tax-referendum-2.html"},
     {to:"firefly-pid", rel:"Firefly PID is in Eagle Mountain", rec:"Hive PIDS-Utah files", url:"https://webercountyhive-coder.github.io/referendum/eagle-mountain-finance-history.html"},
     {to:"rf-eagle-mountain-tax-2", rel:"Its 2026 tax increase is challenged by referendum", date:"2026", rec:"Resolution R-62-2026; city pamphlet, as read on our page", url:"https://webercountyhive-coder.github.io/referendum/eagle-mountain-tax-referendum-2.html"},
@@ -9613,7 +9759,7 @@ const ENTRIES = [
     {to:"emily-buss", rel:"State senator for the area", rec:"Our Referendum Docket page", url:"https://webercountyhive-coder.github.io/referendum/eagle-mountain-tax-referendum-2.html"},
     {to:"rf-utah-referendum-law", rel:"Governed by Utah referendum law", rec:"Utah Code Title 20A, Ch. 7, as read on our pages", url:"https://webercountyhive-coder.github.io/referendum/utah-referendum-law-history.html"},
     {to:"rf-box-elder-stratos", rel:"Related fight over a ballot vote", rec:"Our Referendum Docket page", url:"https://webercountyhive-coder.github.io/referendum/pid-mida-referendums-blocked.html"}],
-  pages:[{t:"Referendum Docket: Eagle Mountain second tax referendum", u:"https://webercountyhive-coder.github.io/referendum/eagle-mountain-tax-referendum-2.html"}, {t:"Eagle Mountain finance history", u:"https://webercountyhive-coder.github.io/referendum/eagle-mountain-finance-history.html"}] },
+  pages:[{t:"MAP 006: Citizen referendums", u:"https://webercountyhive-coder.github.io/utah-maps/citizen-referendums.html"}, {t:"Referendum Docket: Eagle Mountain second tax referendum", u:"https://webercountyhive-coder.github.io/referendum/eagle-mountain-tax-referendum-2.html"}, {t:"Eagle Mountain finance history", u:"https://webercountyhive-coder.github.io/referendum/eagle-mountain-finance-history.html"}] },
 { id:"roy-city", call:"EN 200.327", type:"org", name:"Roy City",
   who:["City in Weber County. Adopted a 34.25% property-tax increase Aug. 11, 2026 (Resolution 26-24, 4-1), adding $1,749,050 a year. Residents petitioned it to a vote (Prop 10); the city ruled the petition insufficient Oct. 20, 2026 after names were removed."],
   links:[
@@ -9630,7 +9776,7 @@ const ENTRIES = [
     {to:"brittany-fowers", rel:"Official: Brittany Fowers", rec:"Roy city records", url:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"},
     {to:"matt-andrews", rel:"Official: Matt Andrews", rec:"Roy city records", url:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"},
     {to:"randy-scadden", rel:"Former council member", rec:"Roy city records", url:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"}],
-  pages:[{t:"Referendum Docket: Roy Prop 10", u:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"}] },
+  pages:[{t:"Map: Weber County tax increases 2026", u:"https://webercountyhive-coder.github.io/utah-maps/weber-county-tax-increases-2026.html"}, {t:"Referendum Docket: Roy Prop 10", u:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"}] },
 { id:"rf-roy-prop-10", call:"EN 200.328", type:"org", name:"Referendum: Roy Prop 10 (2026 property-tax increase)",
   rf:true, who:["Roy (Weber County). Petition against the 34.25% tax increase adopted Aug. 11, 2026. Sponsors turned in nearly 2,100 signatures Oct. 8; the county clerk said it met requirements; on Oct. 20 the city ruled it insufficient after signers asked to be removed, and says Prop 10 votes won't count. Roy's 2025 petition also fell short (576 valid of 1,743 needed)."],
   links:[
@@ -9660,7 +9806,7 @@ const ENTRIES = [
     {to:"stuart-adams", rel:"MIDA board chair; his 2026 disclosure lists Roy Medical Building LLC and Roy Medical Center LLC (no tie to Falcon Hill or the tax increase found)", rec:"Our Referendum Docket page", url:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"},
     {to:"sharon-bolos", rel:"Mother of council member Alexis Jackson; the county commission did not vote on Roy's budget", rec:"Our Referendum Docket page", url:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"},
     {to:"rf-utah-referendum-law", rel:"Governed by Utah referendum law", rec:"Utah Code Title 20A, Ch. 7, as read on our pages", url:"https://webercountyhive-coder.github.io/referendum/utah-referendum-law-history.html"}],
-  pages:[{t:"Referendum Docket: Roy Prop 10", u:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"}] },
+  pages:[{t:"MAP 006: Citizen referendums", u:"https://webercountyhive-coder.github.io/utah-maps/citizen-referendums.html"}, {t:"Referendum Docket: Roy Prop 10", u:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"}] },
 { id:"roy-city-citizens", call:"EN 200.329", type:"org", name:"Roy City Citizens",
   who:["Political issues committee behind the \"Vote FOR\" Prop 10 mailer; officers include Randy Scadden (treasurer) and Ashlyn Scadden, per its Oct. 22, 2026 state filing."],
   links:[
@@ -9704,10 +9850,13 @@ const ENTRIES = [
     {to:"brady-brammer", rel:"Substitute sponsor of H.B. 356 (2025)", rec:"Our Referendum Docket page", url:"https://webercountyhive-coder.github.io/referendum/uintah-prop-9-form-of-government.html"},
     {to:"ronald-winterton", rel:"State senator, District 20, which includes Uintah County", rec:"Our Referendum Docket page", url:"https://webercountyhive-coder.github.io/referendum/uintah-prop-9-form-of-government.html"},
     {to:"rf-utah-referendum-law", rel:"Governed by Utah referendum law", rec:"Utah Code Title 20A, Ch. 7, as read on our pages", url:"https://webercountyhive-coder.github.io/referendum/utah-referendum-law-history.html"}],
-  pages:[{t:"Referendum Docket: Uintah Prop 9", u:"https://webercountyhive-coder.github.io/referendum/uintah-prop-9-form-of-government.html"}] },
+  pages:[{t:"MAP 006: Citizen referendums", u:"https://webercountyhive-coder.github.io/utah-maps/citizen-referendums.html"}, {t:"Referendum Docket: Uintah Prop 9", u:"https://webercountyhive-coder.github.io/referendum/uintah-prop-9-form-of-government.html"}] },
 { id:"box-elder-county", call:"EN 200.332", type:"org", name:"Box Elder County",
   who:["County that approved a MIDA project agreement for the Stratos data center May 4, 2026. Its attorney rejected residents' referendum applications as administrative."],
   links:[
+    {to:"vance-smith", rel:"Seat A nominee", date:"2026", rec:"Candidate filings", url:"https://webercountyhive-coder.github.io/candidates2026/box-elder-seat-a-smith-williams.html"},
+    {to:"lee-perry", rel:"Commissioner", rec:"Box Elder County", url:"https://webercountyhive-coder.github.io/candidates2026/box-elder-seat-a-smith-williams.html"},
+    {to:"boyd-bingham", rel:"Commissioner", rec:"Box Elder County", url:"https://webercountyhive-coder.github.io/candidates2026/box-elder-seat-a-smith-williams.html"},
     {to:"box-elder-school-district", rel:"School district: Box Elder School District", rec:"Education docket", url:"https://webercountyhive-coder.github.io/Education/"},
     {to:"rf-box-elder-stratos", rel:"Its Stratos resolutions were challenged by referendum", date:"2026", rec:"Utah News Dispatch; Salt Lake Tribune, as cited on our page", url:"https://webercountyhive-coder.github.io/referendum/pid-mida-referendums-blocked.html"},
     {to:"stephen-hadfield", rel:"County attorney", rec:"Box Elder County", url:"https://webercountyhive-coder.github.io/referendum/pid-mida-referendums-blocked.html"}],
@@ -9715,6 +9864,8 @@ const ENTRIES = [
 { id:"rf-box-elder-stratos", call:"EN 200.333", type:"org", name:"Referendum and lawsuit: Box Elder Stratos referendum (B.E.A.R.)",
   cs:true, rf:true, who:["Residents (Box Elder Accountability Referendum) filed applications May 8 and 11, 2026 against Resolutions 26-11 and 26-12 approving the Stratos MIDA agreement. County Attorney Stephen R. Hadfield ruled them \"administrative\" and not referable May 28, so signatures never opened. The group appealed in First District Court; the county and O'Leary Digital asked for dismissal and the sponsors asked for summary judgment. No ruling as of Sept. 15, 2026."],
   links:[
+    {to:"lee-perry", rel:"Commissioner who approved the Stratos agreement", date:"2026", rec:"Box Elder County records", url:"https://webercountyhive-coder.github.io/candidates2026/box-elder-seat-a-smith-williams.html"},
+    {to:"boyd-bingham", rel:"Commissioner who approved the Stratos agreement", date:"2026", rec:"Box Elder County records", url:"https://webercountyhive-coder.github.io/candidates2026/box-elder-seat-a-smith-williams.html"},
     {to:"wf-a55167", rel:"Related: water filing for the same project", rec:"Hive files", url:"https://webercountyhive-coder.github.io/public-lands/weber-hive-hansel-valley-questions-no-one-studied.html"},
     {to:"box-elder-county", rel:"County whose resolutions were challenged; defendant", date:"2026", rec:"Utah News Dispatch; Salt Lake Tribune, as cited on our page", url:"https://webercountyhive-coder.github.io/referendum/pid-mida-referendums-blocked.html"},
     {to:"mida", rel:"MIDA-approved project agreement", date:"2026", rec:"Our Referendum Docket page", url:"https://webercountyhive-coder.github.io/referendum/pid-mida-referendums-blocked.html"},
@@ -9725,7 +9876,7 @@ const ENTRIES = [
     {to:"kevin-oleary", rel:"Investor whose company sought dismissal", date:"2026", rec:"ABC4, as cited on our page", url:"https://webercountyhive-coder.github.io/referendum/pid-mida-referendums-blocked.html"},
     {to:"rf-utah-referendum-law", rel:"Governed by Utah referendum law", rec:"Utah Code Title 20A, Ch. 7, as read on our pages", url:"https://webercountyhive-coder.github.io/referendum/utah-referendum-law-history.html"},
     {to:"rf-eagle-mountain-tax-2", rel:"Related fight over a ballot vote", rec:"Our Referendum Docket page", url:"https://webercountyhive-coder.github.io/referendum/pid-mida-referendums-blocked.html"}],
-  pages:[{t:"Referendum Docket: Two referendums, zero votes", u:"https://webercountyhive-coder.github.io/referendum/pid-mida-referendums-blocked.html"}, {t:"Data Centers: Stratos", u:"https://webercountyhive-coder.github.io/Data-Centers/stratos.html"}] },
+  pages:[{t:"MAP 006: Citizen referendums", u:"https://webercountyhive-coder.github.io/utah-maps/citizen-referendums.html"}, {t:"Referendum Docket: Two referendums, zero votes", u:"https://webercountyhive-coder.github.io/referendum/pid-mida-referendums-blocked.html"}, {t:"Data Centers: Stratos", u:"https://webercountyhive-coder.github.io/Data-Centers/stratos.html"}] },
 { id:"summit-county", call:"EN 200.334", type:"org", name:"Summit County",
   who:["County where residents petitioned against the Kimball Junction rezone (Ordinance 987); the clerk ruled the petition insufficient and the Legislature later approved the project (S.B. 26)."],
   links:[
@@ -9742,7 +9893,7 @@ const ENTRIES = [
     {to:"eve-furse", rel:"County clerk who ruled it insufficient", date:"2025", rec:"TownLift, June 2025", url:"https://webercountyhive-coder.github.io/referendum/pid-mida-referendums-blocked.html"},
     {to:"richard-mrazik", rel:"Judge who ruled it moot", date:"2025", rec:"Park Record, Aug. 26, 2025", url:"https://webercountyhive-coder.github.io/referendum/pid-mida-referendums-blocked.html"},
     {to:"rf-utah-referendum-law", rel:"Governed by Utah referendum law", rec:"Utah Code Title 20A, Ch. 7, as read on our pages", url:"https://webercountyhive-coder.github.io/referendum/utah-referendum-law-history.html"}],
-  pages:[{t:"Two referendums, zero votes", u:"https://webercountyhive-coder.github.io/referendum/pid-mida-referendums-blocked.html"}] },
+  pages:[{t:"MAP 006: Citizen referendums", u:"https://webercountyhive-coder.github.io/utah-maps/citizen-referendums.html"}, {t:"Two referendums, zero votes", u:"https://webercountyhive-coder.github.io/referendum/pid-mida-referendums-blocked.html"}] },
 { id:"wasatch-back-future", call:"EN 200.336", type:"org", name:"Wasatch Back Future",
   who:["Issues committee that urged Summit County residents not to sign, or to withdraw from, the Kimball Junction referendum; organizing officers were Dakota Pacific executives (TownLift)."],
   links:[
@@ -9804,6 +9955,7 @@ const ENTRIES = [
 { id:"aclu-of-utah", call:"EN 200.344", type:"org", name:"ACLU of Utah",
   who:["Civil liberties group; with authors and students, sued over H.B. 29 (2025) statewide book removals."],
   links:[
+    {to:"aclu-of-florida", rel:"Both ACLU state affiliates", rec:"ACLU", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-facial-recognition-dillon.html"},
     {to:"gc-caged-bird-v-brown", rel:"Brought the suit with authors and students", date:"2026", rec:"Deseret News, Jan. 6, 2026", url:"https://webercountyhive-coder.github.io/Education/weber-hive-book-removal-process.html"}],
   pages:[{t:"Education: book removal process", u:"https://webercountyhive-coder.github.io/Education/weber-hive-book-removal-process.html"}] },
 { id:"utah-state-board-of-education", call:"EN 200.345", type:"org", name:"Utah State Board of Education",
@@ -10433,6 +10585,7 @@ const ENTRIES = [
 { id:"leg-sstrul", call:"EN 200.401", type:"org", name:"Senate Rules Committee",
   who:["Utah Legislature committee, 2026 roster. Chair: Sen. Lincoln Fillmore. 9 legislator members."],
   links:[
+    {to:"kristen-chevrier", rel:"Her H.B. 468 (2025) died here", date:"2025", rec:"Utah Legislature", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-facial-recognition-dillon.html"},
     {to:"lincoln-fillmore", rel:"Chair (Sen. Lincoln Fillmore, R)", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTRUL"},
     {to:"keith-grover", rel:"Vice Chair (Sen. Keith Grover, R)", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTRUL"},
     {to:"luz-escamilla", rel:"Member (Sen. Luz Escamilla, D)", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTRUL"},
@@ -10912,6 +11065,7 @@ const ENTRIES = [
 { id:"utah-psc", call:"EN 200.432", type:"org", name:"Utah Public Service Commission",
   who:["Utah's utility regulator: three commissioners appointed by the governor and confirmed by the Senate; an independent state agency since 1983. Sets Rocky Mountain Power's rates; under S.B. 132 (2025) it reviews large-load utility contracts."],
   links:[
+    {to:"meta-platforms", rel:"Approved the Facebook contract", date:"2016", rec:"PSC Docket 16-035-27", url:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-meta-eagle-mountain.html"},
     {to:"gardner-policy-institute", rel:"Cited together on our statewide power page", date:"2026", rec:"Our Data Centers page", url:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-statewide-power.html"},
     {to:"pacificorp", rel:"Regulates Rocky Mountain Power's rates and contracts", rec:"Our Transparency page", url:"https://weber-county-hive.github.io/Transparency/clean-energy-charge.html"},
     {to:"pacificorp", rel:"Approved the 2016 renewable energy contract between Rocky Mountain Power and Facebook (Docket 16-035-27)", date:"2016", rec:"PSC Docket 16-035-27, as cited on our page", url:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-meta-eagle-mountain.html"}],
@@ -10919,11 +11073,13 @@ const ENTRIES = [
 { id:"jpec", call:"EN 200.433", type:"org", name:"Judicial Performance Evaluation Commission (JPEC)",
   who:["State commission that evaluates judges and publishes whether each meets performance standards before retention elections. In 2026 it found one of 57 judges on the ballot did not meet standards."],
   links:[
+    {to:"trent-nelson", rel:"Found Judge Trent Nelson does not meet standards", date:"2026", rec:"JPEC 2026 findings, as read on our page", url:"https://webercountyhive-coder.github.io/candidates2026/judges-index.html"},
     {to:"utah-judicial-council", rel:"Both part of how Utah oversees judges", rec:"Our Behind the Bench page", url:"https://webercountyhive-coder.github.io/Transparency/utah-judicial-oversight.html"}],
   pages:[{t:"Candidates 2026: the 57 judges", u:"https://webercountyhive-coder.github.io/candidates2026/judges-index.html"}, {t:"Behind the Bench", u:"https://webercountyhive-coder.github.io/Transparency/utah-judicial-oversight.html"}] },
 { id:"utah-judicial-council", call:"EN 200.434", type:"org", name:"Utah Judicial Council",
   who:["The courts' policymaking body, created by the 1984 Judicial Article voters approved. A Sept. 29, 2026 staff memo for the council on H.B. 540 discussed court audio fees."],
   links:[
+    {to:"trent-nelson", rel:"Certified Judge Trent Nelson (2016)", date:"2016", rec:"Our judges page", url:"https://webercountyhive-coder.github.io/candidates2026/how-judges-get-on-your-ballot.html"},
     {to:"jpec", rel:"Judicial evaluation body", rec:"Our Behind the Bench page", url:"https://webercountyhive-coder.github.io/Transparency/utah-judicial-oversight.html"}],
   pages:[{t:"Behind the Bench", u:"https://webercountyhive-coder.github.io/Transparency/utah-judicial-oversight.html"}] },
 { id:"nucleus-institute", call:"EN 200.435", type:"org", name:"Nucleus Institute",
@@ -10978,7 +11134,7 @@ const ENTRIES = [
   who:["Fire district in Weber County (Harrisville, North Ogden area). Its 2025 tax increase (about 7.3%) was among six the State Tax Commission blocked; it proposed another in 2026."],
   links:[
     {to:"roy-city", rel:"Both among six 2025 Weber increases the State Tax Commission blocked", date:"2025", rec:"Weber County combined 2025 notice; KSL", url:"https://webercountyhive-coder.github.io/Transparency/weber-county-tax-increases-since-2019.html"}],
-  pages:[{t:"Every Weber County tax increase since 2019", u:"https://webercountyhive-coder.github.io/Transparency/weber-county-tax-increases-since-2019.html"}] },
+  pages:[{t:"Map: Weber County tax increases 2026", u:"https://webercountyhive-coder.github.io/utah-maps/weber-county-tax-increases-2026.html"}, {t:"Every Weber County tax increase since 2019", u:"https://webercountyhive-coder.github.io/Transparency/weber-county-tax-increases-since-2019.html"}] },
 { id:"cache-county-fire-district", call:"EN 200.444", type:"org", name:"Cache County Fire District",
   who:["Weber Fire District approved an interlocal agreement with it Feb. 10, 2026 (Resolution 04-2026) for service on the Cache side of Powder Mountain; no dollar terms are public."],
   links:[
@@ -11006,12 +11162,12 @@ const ENTRIES = [
   links:[
     {to:"pat-burns", rel:"Trustee", date:"2025", rec:"District governing documents, as read on our page", url:"https://webercountyhive-coder.github.io/Ogden-City/gibson-ave-lync.html"},
     {to:"lync", rel:"Two of three trustees list Lync Construction email addresses", date:"2025", rec:"District governing documents", url:"https://webercountyhive-coder.github.io/Ogden-City/gibson-ave-lync.html"}],
-  pages:[{t:"Ogden City: Gibson Ave and Lync", u:"https://webercountyhive-coder.github.io/Ogden-City/gibson-ave-lync.html"}, {t:"Then vs. Now", u:"https://webercountyhive-coder.github.io/Transparency/weber-hive-then-vs-now.html"}] },
+  pages:[{t:"Map: How close to the lake", u:"https://webercountyhive-coder.github.io/utah-maps/how-close-to-the-lake.html"}, {t:"Ogden City: Gibson Ave and Lync", u:"https://webercountyhive-coder.github.io/Ogden-City/gibson-ave-lync.html"}, {t:"Then vs. Now", u:"https://webercountyhive-coder.github.io/Transparency/weber-hive-then-vs-now.html"}] },
 { id:"western-weber-planning-commission", call:"EN 200.449", type:"org", name:"Western Weber Planning Commission",
   who:["Weber County planning commission for the western county. Took up the 355-acre M-T zone rezone (Dec. 13, 2022) and West Weber subdivisions such as JDC Ranch and Taylor Landing."],
   links:[
     {to:"weber-commission", rel:"Advises the County Commission on west county land use", rec:"Weber County Planning Division packets", url:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-west-weber-nuclear.html"}],
-  pages:[{t:"Data Centers: West Weber", u:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-west-weber-nuclear.html"}] },
+  pages:[{t:"Map: How close to the lake", u:"https://webercountyhive-coder.github.io/utah-maps/how-close-to-the-lake.html"}, {t:"Data Centers: West Weber", u:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-west-weber-nuclear.html"}] },
 { id:"plain-city", call:"EN 200.450", type:"org", name:"Plain City",
   who:["City in Weber County. Its council heard Lync's Sage Creek subdivision (Oct. 16, 2025) with then-mayor Jon Beesley presiding; it contracted with Kerry Gibson's firm (Legislative Solutions) in 2025 and hired Lincoln Hill Partners."],
   links:[
@@ -11119,6 +11275,7 @@ const ENTRIES = [
 { id:"gardner-policy-institute", call:"EN 200.465", type:"org", name:"Kem C. Gardner Policy Institute", np:true,
   who:["University of Utah research institute. Its April 2026 report counted 48 operating Utah data centers (about 920 MW); it also supplies Great Salt Lake data cited on Hive pages."],
   links:[
+    {to:"gsl-strike-team", rel:"Runs the Great Salt Lake Strike Team", rec:"Our GSL page", url:"https://webercountyhive-coder.github.io/Great-Salt-Lake/weber-gsl-fact-vs-fiction.html"},
     {to:"utah-psc", rel:"Its data center report is cited alongside PSC rules", date:"2026", rec:"Our Data Centers page", url:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-statewide-power.html"}],
   pages:[{t:"Data Centers: statewide power", u:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-statewide-power.html"}] },
 { id:"hinckley-institute", call:"EN 200.466", type:"org", name:"Hinckley Institute of Politics", np:true,
@@ -11244,7 +11401,146 @@ const ENTRIES = [
     {to:"troy-williams", rel:"Lobbyist at this firm (state register)", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
     {to:"william-terry", rel:"Lobbyist at this firm (state register)", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
     {to:"equality-utah-pac", rel:"Its PAC", rec:"State filings", url:R.lobby}],
-  pages:[{t:"Lobbyists tab", u:"https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#lobbyists"}] }
+  pages:[{t:"Lobbyists tab", u:"https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#lobbyists"}] },
+{ id:"weber-county-sheriffs-office", call:"EN 200.485", type:"org", name:"Weber County Sheriff's Office",
+  who:["Runs ten Flock license plate reader cameras. Records it released under GRAMA show 5,171,087 searches of that network from Feb. 2022 to July 2026, 96.6% from outside Utah, by 3,343 agencies in 45 states; the office itself ranked 159th of 245 searchers in 2026."],
+  links:[
+    {to:"ryan-arbon", rel:"Sheriff", rec:"Weber County", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-5-million-searches.html"},
+    {to:"flock-safety", rel:"Its license plate camera vendor", rec:"Weber County GRAMA records, as read on our pages", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-private-company-public-power.html"},
+    {to:"utah-civic-compact", rel:"Its records were obtained by Utah Civic Compact", date:"2026", rec:"Weber County written responses, Aug. 6, 2026", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-nobody-approves-each-search.html"},
+    {to:"josh-byrd", rel:"Chief deputy Josh Byrd signed the ALPR MOU", rec:"Utah DPS/SIAC MOU, as read on our page", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-nobody-approves-each-search.html"},
+    {to:"colby-ryan", rel:"Lt. Colby Ryan on monthly audits", date:"2026", rec:"KSL, Aug. 13, 2026", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-nobody-approves-each-search.html"},
+    {to:"houston-police-department", rel:"Largest outside searcher of its network", rec:"Weber County GRAMA production", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-5-million-searches.html"},
+    {to:"us-postal-inspection-service", rel:"Federal searcher of its network", rec:"Weber County GRAMA production", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-5-million-searches.html"}],
+  pages:[{t:"Surveillance: Ten cameras, five million searches", u:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-5-million-searches.html"}, {t:"Surveillance: Nobody approves each search", u:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-nobody-approves-each-search.html"}] },
+{ id:"flock-safety", call:"EN 200.486", type:"org", name:"Flock Safety (Flock Group Inc.)",
+  who:["Private company that sells license plate reader cameras and runs the network Weber County's cameras feed. It announced privacy reforms Aug. 13, 2026, including a 7-day retention default that agencies may opt into; case codes and audit tools are required by Jan. 1, 2027."],
+  links:[
+    {to:"weber-county-sheriffs-office", rel:"Camera vendor (contractor under S.B. 250)", rec:"Weber County GRAMA records, as read on our pages", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-private-company-public-power.html"},
+    {to:"kristen-chevrier", rel:"Her H.B. 468 (2025) would have banned facial recognition on plate readers; died in Senate Rules", date:"2025", rec:"Utah Legislature, as read on our page", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-facial-recognition-dillon.html"},
+    {to:"washington-terrace", rel:"Debated in Washington Terrace", date:"2026", rec:"Our Surveillance page", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-questions-residents-ask.html"}],
+  pages:[{t:"Surveillance: Private company, public power", u:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-private-company-public-power.html"}, {t:"Surveillance: The reform nobody has to take", u:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-reform-nobody-has-to-take.html"}] },
+{ id:"utah-civic-compact", call:"EN 200.487", type:"org", name:"Utah Civic Compact",
+  who:["Group that obtained Weber County's license plate reader records under GRAMA (the 5,171,087-row dataset and written responses) and posted them at utahciviccompact.org/alpr."],
+  links:[
+    {to:"weber-county-sheriffs-office", rel:"Obtained its ALPR records under GRAMA (Aug. 2026)", date:"2026", rec:"Weber County written responses, Aug. 6, 2026", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-nobody-approves-each-search.html"}],
+  pages:[{t:"Surveillance: Ten cameras, five million searches", u:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-5-million-searches.html"}] },
+{ id:"houston-police-department", call:"EN 200.488", type:"org", name:"Houston Police Department",
+  who:["Made 36.8% of all-time searches of Weber County's camera network, from 1,400 miles away, per the county's GRAMA records."],
+  links:[
+    {to:"weber-county-sheriffs-office", rel:"36.8% of all searches of its network", rec:"Weber County GRAMA production", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-5-million-searches.html"}],
+  pages:[{t:"Surveillance: Ten cameras, five million searches", u:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-5-million-searches.html"}] },
+{ id:"us-postal-inspection-service", call:"EN 200.489", type:"org", name:"U.S. Postal Inspection Service",
+  who:["Made 103,558 of the 125,719 federal-agency searches of Weber County's camera network, per the county's records."],
+  links:[
+    {to:"weber-county-sheriffs-office", rel:"103,558 searches of its network", rec:"Weber County GRAMA production", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-5-million-searches.html"}],
+  pages:[{t:"Surveillance: Ten cameras, five million searches", u:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-5-million-searches.html"}] },
+{ id:"washington-terrace", call:"EN 200.490", type:"org", name:"Washington Terrace",
+  who:["Weber County city where the mayor cited the governor's concerns in a Flock camera debate, per our Surveillance page."],
+  links:[
+    {to:"flock-safety", rel:"City debate over Flock cameras", date:"2026", rec:"Our Surveillance page", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-questions-residents-ask.html"}],
+  pages:[{t:"Surveillance: The questions residents keep asking", u:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-questions-residents-ask.html"}] },
+{ id:"meta-platforms", call:"EN 200.491", type:"org", name:"Meta Platforms (Facebook)",
+  who:["Runs the Eagle Mountain data center campus, approved in 2018 under the name Stadion, LLC. The campus used about 2.9% of Utah's electricity; a 2018 agreement keeps its monthly water use confidential; tax breaks were estimated at $150 million for Phase 1 and up to $750 million for all phases. Its Utah PAC is Forge the Future Project."],
+  links:[
+    {to:"stadion-llc", rel:"Negotiated in 2018 as Stadion, LLC", date:"2018", rec:"Deseret News, May 2018, as cited on our page", url:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-meta-eagle-mountain.html"},
+    {to:"eagle-mountain-city", rel:"Data center campus and tax breaks", date:"2018", rec:"City and county records, as read on our page", url:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-meta-eagle-mountain.html"},
+    {to:"forge-the-future-project", rel:"Its Utah PAC", date:"2026", rec:"Our Ledger page", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/money-shift.html"},
+    {to:"chase-everton", rel:"Registered lobbyist for Meta since 2017", date:"2017", rec:"State lobbyist register", url:R.lobby},
+    {to:"utah-psc", rel:"PSC approved its renewable contract with Rocky Mountain Power (2016)", date:"2016", rec:"PSC Docket 16-035-27", url:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-meta-eagle-mountain.html"},
+    {to:"tom-westmoreland", rel:"Eagle Mountain mayor quoted on Meta", rec:"Our Data Centers page", url:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-meta-eagle-mountain.html"}],
+  pages:[{t:"Meta's Eagle Mountain campus", u:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-meta-eagle-mountain.html"}] },
+{ id:"stadion-llc", call:"EN 200.492", type:"org", name:"Stadion, LLC",
+  who:["Delaware company created to negotiate the 2018 Eagle Mountain data center tax breaks; it was Facebook."],
+  links:[
+    {to:"meta-platforms", rel:"The name Facebook used during the 2018 negotiation", date:"2018", rec:"Deseret News, May 2018, as cited on our page", url:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-meta-eagle-mountain.html"},
+    {to:"alpine-school-district", rel:"Tax deal approved by the Alpine board", date:"2018", rec:"Deseret News, May 23, 2018", url:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-meta-eagle-mountain.html"}],
+  pages:[{t:"Meta's Eagle Mountain campus", u:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-meta-eagle-mountain.html"}] },
+{ id:"alpine-school-district", call:"EN 200.493", type:"org", name:"Alpine School District (board)",
+  who:["Its board approved the Eagle Mountain data center tax deal 6-1 on May 23, 2018, before the company was named; Wendy Hart voted no."],
+  links:[
+    {to:"stadion-llc", rel:"Approved the tax deal 6-1 (May 23, 2018)", date:"2018", rec:"Deseret News, May 23, 2018", url:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-meta-eagle-mountain.html"},
+    {to:"wendy-hart", rel:"Board member: Wendy Hart", date:"2018", rec:"Deseret News, May 23, 2018", url:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-meta-eagle-mountain.html"},
+    {to:"scott-carlson", rel:"Board member: Scott Carlson", date:"2018", rec:"Deseret News, May 23, 2018", url:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-meta-eagle-mountain.html"}],
+  pages:[{t:"Meta's Eagle Mountain campus", u:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-meta-eagle-mountain.html"}] },
+{ id:"altura-north-ogden", call:"EN 200.494", type:"org", name:"Altura (North Ogden development)",
+  who:["Proposed development on North Ogden's bench: up to 1,637 homes (vs. 960 single-family approved in 2000 as North View Estates), with 291 acres in the city and 209 acres to be annexed. Planning Commission tabled it Sept. 16, 2026; nothing approved."],
+  links:[
+    {to:"north-ogden-city", rel:"Annexation and agreement under review", date:"2026", rec:"City notices and minutes, as read on our page", url:"https://webercountyhive-coder.github.io/developments/altura.html"},
+    {to:"marriott-companies", rel:"Developer: Marriott Companies", date:"2026", rec:"KSL", url:"https://webercountyhive-coder.github.io/developments/altura.html"},
+    {to:"westside-investments", rel:"Annexation petitioner", date:"2026", rec:"City notice", url:"https://webercountyhive-coder.github.io/developments/altura.html"},
+    {to:"brock-loomis", rel:"Named in the record: Brock Loomis", date:"2026", rec:"Citizen Portal; KSL, as cited on our page", url:"https://webercountyhive-coder.github.io/developments/altura.html"},
+    {to:"eric-langvart", rel:"Named in the record: Eric Langvart", date:"2026", rec:"Citizen Portal; KSL, as cited on our page", url:"https://webercountyhive-coder.github.io/developments/altura.html"},
+    {to:"jon-call", rel:"Named in the record: Jon Call", date:"2026", rec:"Citizen Portal; KSL, as cited on our page", url:"https://webercountyhive-coder.github.io/developments/altura.html"}],
+  pages:[{t:"Developments: Altura", u:"https://webercountyhive-coder.github.io/developments/altura.html"}] },
+{ id:"north-ogden-city", call:"EN 200.495", type:"org", name:"North Ogden City",
+  who:["City in Weber County reviewing the Altura annexation and development agreement; its council accepted the annexation petition for review 5-0 on Sept. 8, 2026."],
+  links:[
+    {to:"altura-north-ogden", rel:"Altura under review", date:"2026", rec:"City notices and minutes, as read on our page", url:"https://webercountyhive-coder.github.io/developments/altura.html"},
+    {to:"jon-call", rel:"City attorney", rec:"KSL", url:"https://webercountyhive-coder.github.io/developments/altura.html"}],
+  pages:[{t:"Developments: Altura", u:"https://webercountyhive-coder.github.io/developments/altura.html"}] },
+{ id:"marriott-companies", call:"EN 200.496", type:"org", name:"Marriott Companies (Ogden)",
+  who:["Developer of Altura, per KSL; the Marriott family owns the land (Building Salt Lake)."],
+  links:[
+    {to:"altura-north-ogden", rel:"Developer (KSL)", date:"2026", rec:"KSL", url:"https://webercountyhive-coder.github.io/developments/altura.html"},
+    {to:"amy-roskelley", rel:"VP: Amy Roskelley", rec:"KSL", url:"https://webercountyhive-coder.github.io/developments/altura.html"}],
+  pages:[{t:"Developments: Altura", u:"https://webercountyhive-coder.github.io/developments/altura.html"}] },
+{ id:"westside-investments", call:"EN 200.497", type:"org", name:"Westside Investments LC",
+  who:["Annexation petitioner for Altura, through Amy Roskelley (city notice)."],
+  links:[
+    {to:"altura-north-ogden", rel:"Annexation petitioner", date:"2026", rec:"City notice", url:"https://webercountyhive-coder.github.io/developments/altura.html"},
+    {to:"amy-roskelley", rel:"Petitioner of record through Amy Roskelley", rec:"City notice", url:"https://webercountyhive-coder.github.io/developments/altura.html"}],
+  pages:[{t:"Developments: Altura", u:"https://webercountyhive-coder.github.io/developments/altura.html"}] },
+{ id:"twelve-point-muley-llc", call:"EN 200.498", type:"org", name:"Twelve Point Muley LLC",
+  who:["Company in which Jami Hewlett reports an inherited interest, per her letter L-2026-002 and updated disclosure form."],
+  links:[
+    {to:"jami-hewlett", rel:"Interest held by Jami Hewlett (inherited), per her letter", date:"2026", rec:"Her letter L-2026-002 and disclosure form", url:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/L-2026-002.html"}],
+  pages:[{t:"Letter L-2026-002", u:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/L-2026-002.html"}] },
+{ id:"gsl-strike-team", call:"EN 200.499", type:"org", name:"Great Salt Lake Strike Team",
+  who:["Research group at the Kem C. Gardner Policy Institute; found basin-wide water depletion in the early 2020s about 5% higher than in the early 1990s, with agriculture's share falling from about 71% to 65%."],
+  links:[
+    {to:"gardner-policy-institute", rel:"Part of the institute", rec:"Our GSL page", url:"https://webercountyhive-coder.github.io/Great-Salt-Lake/weber-gsl-fact-vs-fiction.html"}],
+  pages:[{t:"GSL Fact vs. Fiction", u:"https://webercountyhive-coder.github.io/Great-Salt-Lake/weber-gsl-fact-vs-fiction.html"}] },
+{ id:"bear-river-development", call:"EN 200.500", type:"org", name:"Bear River Development (proposed pipeline)",
+  who:["State water project; a 2016 study (Wurtsbaugh et al.) estimated a completed pipeline would lower the lake about 8.5 more inches and expose about 30 more square miles of lakebed."],
+  links:[
+    {to:"gsl-advisory-council", rel:"Project in the lake's water picture", rec:"Our GSL page", url:"https://webercountyhive-coder.github.io/Great-Salt-Lake/weber-gsl-fact-vs-fiction.html"}],
+  pages:[{t:"GSL Fact vs. Fiction", u:"https://webercountyhive-coder.github.io/Great-Salt-Lake/weber-gsl-fact-vs-fiction.html"}] },
+{ id:"gc-dillon-v-jacksonville-beach", call:"EN 200.501", type:"org", name:"Case: Dillon v. City of Jacksonville Beach (federal, Florida, 2026)",
+  cs:true, who:["Federal civil-rights suit filed June 10, 2026 in the Middle District of Florida by Robert Dillon, a Fort Myers man arrested in August 2024 after a facial-recognition system scored him a 93% match for a crime 300 miles away. Defendants: the Jacksonville Beach Police Department and the Jacksonville and Pinellas County Sheriff's Offices. Our Surveillance page compares it with Utah's H.B. 468 (2025), which would have banned attaching facial recognition to license plate readers."],
+  links:[
+    {to:"robert-dillon", rel:"Plaintiff", date:"2026", rec:"Federal complaint (66 pages); ACLU of Florida, June 10, 2026", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-facial-recognition-dillon.html"},
+    {to:"pinellas-county-sheriff", rel:"Defendant: Pinellas County Sheriff's Office", date:"2026", rec:"Federal complaint, as cited on our page", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-facial-recognition-dillon.html"},
+    {to:"jacksonville-beach-police", rel:"Defendant: Jacksonville Beach Police Department", date:"2026", rec:"Federal complaint", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-facial-recognition-dillon.html"},
+    {to:"aclu-of-florida", rel:"Plaintiff's lawyers include the ACLU of Florida", date:"2026", rec:"ACLU of Florida press release, June 10, 2026", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-facial-recognition-dillon.html"},
+    {to:"kristen-chevrier", rel:"Our page compares the case to her H.B. 468 (2025), which would have banned facial recognition on plate readers", date:"2025", rec:"Our Surveillance page", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-facial-recognition-dillon.html"}],
+  pages:[{t:"Surveillance: The safeguard Utah killed", u:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-facial-recognition-dillon.html"}] },
+{ id:"pinellas-county-sheriff", call:"EN 200.502", type:"org", name:"Pinellas County Sheriff's Office (Florida)",
+  who:["Operates FACES, the facial-recognition system shared with other Florida agencies that returned the 93% match in Robert Dillon's case; a defendant in his suit."],
+  links:[
+    {to:"gc-dillon-v-jacksonville-beach", rel:"Defendant; operates FACES", date:"2026", rec:"Federal complaint, as cited on our page", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-facial-recognition-dillon.html"}],
+  pages:[{t:"Surveillance: The safeguard Utah killed", u:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-facial-recognition-dillon.html"}] },
+{ id:"jacksonville-beach-police", call:"EN 200.503", type:"org", name:"Jacksonville Beach Police Department (Florida)",
+  who:["Its detective submitted cellphone photos of surveillance footage to FACES; a defendant in Dillon v. City of Jacksonville Beach."],
+  links:[
+    {to:"gc-dillon-v-jacksonville-beach", rel:"Defendant", date:"2026", rec:"Federal complaint", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-facial-recognition-dillon.html"}],
+  pages:[{t:"Surveillance: The safeguard Utah killed", u:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-facial-recognition-dillon.html"}] },
+{ id:"aclu-of-florida", call:"EN 200.504", type:"org", name:"ACLU of Florida", np:true,
+  who:["Represents Robert Dillon with the national ACLU and the firm Hoguet Newman Regal & Kenney."],
+  links:[
+    {to:"gc-dillon-v-jacksonville-beach", rel:"Represents the plaintiff", date:"2026", rec:"ACLU of Florida press release, June 10, 2026", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-facial-recognition-dillon.html"},
+    {to:"aclu-of-utah", rel:"Both ACLU state affiliates", rec:"ACLU", url:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-facial-recognition-dillon.html"}],
+  pages:[{t:"Surveillance: The safeguard Utah killed", u:"https://webercountyhive-coder.github.io/Surveillance/weber-hive-facial-recognition-dillon.html"}] },
+{ id:"tennis-shoes-series", call:"EN 200.505", type:"org", name:"Tennis Shoes Among the Nephites (book series)",
+  who:["Book series by Chris Heimerdinger; its main characters are Jim Hawkins, his sister Jenny and Garth Plimpton. Discussed in essay E-2026-002."],
+  links:[
+    {to:"chris-heimerdinger", rel:"Author: Chris Heimerdinger", rec:"Tennis Shoes Adventure Series overview, as checked in the essay", url:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/E-2026-002.html"}],
+  pages:[{t:"Essay E-2026-002", u:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/E-2026-002.html"}] },
+{ id:"operation-warp-speed", call:"EN 200.506", type:"org", name:"Operation Warp Speed",
+  who:["Federal COVID-19 vaccine program (2020): over $12 billion in direct federal investment, with the Defense Department helping run distribution, as discussed in essay E-2026-004."],
+  links:[
+    {to:"donald-trump", rel:"Run by his administration", date:"2020", rec:"Essay E-2026-004, facts checked", url:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/E-2026-004.html"}],
+  pages:[{t:"Essay E-2026-004", u:"https://webercountyhive-coder.github.io/Letters-Essays-to-the-Collective/E-2026-004.html"}] }
 ];
 
 // Lobbying clients from the state lobbyist register (our Oct. 27, 2026 copy). active = registered then; ended = past registrations (years).
