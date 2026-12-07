@@ -6,13 +6,14 @@
 <title>The Hive Encyclopedia — Who's Connected to Whom, by the Record</title>
 <meta name="description" content="Every person and organization in Weber County Hive research, with who they are connected to, how, and the public record that shows it.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Source+Serif+4:wght@400;600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="hive-bee.png">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Playfair+Display:wght@700;800&family=Source+Serif+4:wght@400;600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#f4f0e6;--card:#faf7ef;--ink:#1c1c1a;--dim:#5b5850;--border:#ddd6c4;--dark:#17130c;--dark2:#2a2013;--gold:#d4af37;--blue:#2f5f8a;--check:#8a6d1d;--checkbg:#fbf1d2;}
+:root{--paper:#FFF9EC;--card:#FFFFFF;--ink:#14213D;--dim:#3E4C66;--border:#E9DFC4;--dark:#0F1F3D;--dark2:#1B2F57;--gold:#D4AF37;--blue:#1B3A6B;--check:#8a6d1d;--checkbg:#fbf1d2;}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--paper);color:var(--ink);font-family:'Source Serif 4',Georgia,serif;font-size:19px;line-height:1.55}
 a{color:var(--blue)}
-.hero{background:linear-gradient(160deg,var(--dark2),var(--dark) 70%);color:#efe6cc;text-align:center;padding:48px 20px 40px;border-bottom:4px solid var(--gold)}
+.hero{background:linear-gradient(160deg,var(--dark2),var(--dark) 70%);color:#F5EBD3;text-align:center;padding:48px 20px 40px;border-bottom:4px solid var(--gold)}
 .eyebrow{font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:3px;color:var(--gold);text-transform:uppercase}
 .hero h1{font-family:'Playfair Display',serif;font-size:clamp(34px,7vw,56px);line-height:1.1;margin:10px 0 12px;color:#fff}
 .hero p{max-width:720px;margin:0 auto;font-size:20px;color:#e6dcc0}
@@ -34,7 +35,7 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
 .entry .nm{font:700 21px 'Playfair Display',serif;display:block}
 .entry .meta{font:14px Inter,sans-serif;color:var(--dim);display:block;margin-top:3px}
 .badge{display:inline-block;font:600 12px Inter,sans-serif;letter-spacing:.5px;text-transform:uppercase;padding:2px 8px;border-radius:4px;margin-right:6px;vertical-align:2px}
-.b-person{background:#e3edf6;color:#1f4766}.b-org{background:#efe3c4;color:#5c4510}
+.b-person{background:#FFF3D6;color:#0F1F3D}.b-org{background:#F5EBD3;color:#0F1F3D}
 .tag-chk{display:inline-block;font:600 13px Inter,sans-serif;background:var(--checkbg);color:var(--check);border:1px solid #e3cf8f;border-radius:4px;padding:1px 7px;margin-left:6px}
 .cmp-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .cmp-row input{flex:1 1 200px;font:18px Inter,sans-serif;padding:12px;border:2px solid var(--border);border-radius:10px}
@@ -42,7 +43,7 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
 .chart{background:#fff;border:1px solid var(--border);border-radius:10px;padding:10px;margin-top:12px;overflow-x:auto}
 .chart svg{max-width:100%;height:auto}
 .gctl{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0}
-.gctl input[type=range]{flex:1 1 200px;accent-color:#2f5f8a}
+.gctl input[type=range]{flex:1 1 200px;accent-color:#1B3A6B}
 .gyear{font:700 22px 'Playfair Display',serif;min-width:70px}
 .note{font:15px Inter,sans-serif;color:var(--dim);margin-top:6px}
 .lobby{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:12px 14px;margin-bottom:10px}
@@ -51,11 +52,11 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
 #veil{position:fixed;inset:0;background:rgba(23,19,12,.55);z-index:20;display:none}
 #card{position:fixed;z-index:21;top:0;right:0;bottom:0;width:min(760px,100%);background:var(--paper);overflow-y:auto;display:none;box-shadow:-6px 0 24px rgba(0,0,0,.25)}
 #card.open,#veil.open{display:block}
-.chead{background:var(--dark);color:#efe6cc;padding:16px 18px 18px;border-bottom:4px solid var(--gold);position:sticky;top:0;z-index:2}
+.chead{background:var(--dark);color:#F5EBD3;padding:16px 18px 18px;border-bottom:4px solid var(--gold);position:sticky;top:0;z-index:2}
 .cbar{display:flex;gap:8px;justify-content:space-between;margin-bottom:10px}
 .cbar button{font:600 16px Inter,sans-serif;background:transparent;color:var(--gold);border:2px solid var(--gold);border-radius:8px;padding:8px 14px;cursor:pointer}
 .chead h2{font:800 clamp(28px,6vw,38px) 'Playfair Display',serif;color:#fff;line-height:1.15}
-.chead .aka{font-size:17px;color:#d8cba6}
+.chead .aka{font-size:17px;color:#E9DFC4}
 .chead .callno{font:500 14px 'IBM Plex Mono',monospace;color:var(--gold);letter-spacing:1px}
 .cbody{padding:18px}
 .cbody h3{font:700 22px 'Playfair Display',serif;margin:20px 0 8px}
@@ -71,12 +72,12 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
 .conn .src a{font-weight:600}
 .showall{margin-top:10px;font:600 16px Inter,sans-serif;padding:10px 16px;border-radius:8px;border:2px solid var(--dark);background:#fff;cursor:pointer}
 .pages a{display:block;font:600 17px Inter,sans-serif;padding:10px 0;border-bottom:1px solid var(--border)}
-.tipbox{background:var(--dark);color:#efe6cc;border-radius:10px;padding:16px 18px;margin-top:26px}
+.tipbox{background:var(--dark);color:#F5EBD3;border-radius:10px;padding:16px 18px;margin-top:26px}
 .tipbox a{color:var(--gold);font-weight:700}
 .hb-foot{background:#0d0b0a;color:#b8956a;text-align:center;padding:26px 20px 30px;font-family:Georgia,serif;margin-top:30px}
-.hb-foot .hb-name{display:block;font-size:18px;color:#d4af37}
+.hb-foot .hb-name{display:block;font-size:18px;color:#D4AF37}
 .hb-foot p{max-width:720px;margin:10px auto 0;font-size:16px}
-.hb-foot a{color:#d4af37}
+.hb-foot a{color:#D4AF37}
 @media(max-width:600px){body{font-size:18px}.grid{grid-template-columns:1fr}}
 
 .tabs{display:flex;gap:8px;margin:18px 0 6px;flex-wrap:wrap}
@@ -98,10 +99,73 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
 .mbody h4{margin:14px 0 4px;font-size:16px}.mnote{color:var(--dim);font-size:14px}
 .mlist .to,.lobby .to{font:700 16px Inter,sans-serif;background:none;border:0;color:var(--blue);text-decoration:underline;cursor:pointer;padding:0;text-align:left}
 .mlist{margin:6px 0 10px 18px;padding:0}.mlist li{margin:4px 0;font-size:16px}
+:root{--brandbar:#0d0b0a}
+.hb-bar{background:#0d0b0a;border-bottom:1px solid #3a2f1c;padding:10px 20px}
+.hb-bar a{display:flex;align-items:center;gap:12px;max-width:1100px;margin:0 auto;text-decoration:none}
+.hb-bar img{width:52px;height:52px;border-radius:50%;display:block;flex:none}
+.hb-name{font-family:'Cinzel','Trajan Pro',Georgia,serif;color:#d4af37;font-size:16px;letter-spacing:.14em;text-transform:uppercase;line-height:1.2;display:block}
+.hb-sub{font-family:Georgia,serif;font-style:italic;color:#b8956a;font-size:12.5px;display:block;margin-top:2px}
+.hb-line-top{font-family:Georgia,serif;color:#e8d9b5;font-size:12.5px;display:block;margin-top:3px;line-height:1.4}
+.hbx-slim{background:#0e2438;color:#dbe7f0;font:600 14px/1.4 Arial,sans-serif;padding:7px 20px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.hbx-slim a{color:#F3E3B3;text-decoration:underline}
+.hb-foot{background:#0d0b0a;color:#b8956a;text-align:center;padding:26px 20px 30px;font-family:Georgia,serif;line-height:1.5;margin-top:40px}
+.hb-foot img{width:52px;height:52px;display:block;margin:0 auto 10px;border-radius:50%}
+.hb-foot .hb-name,.hb-foot .hb-sub{display:block}
+.hb-foot .hb-tag{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#8a7650;margin-top:8px;display:block}
+.hb-line{max-width:720px;margin:14px auto 0;color:#e8d9b5;font-size:15.5px;line-height:1.5}
+.hb-tips{margin:16px 0 4px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.hb-btn{display:inline-block;border:2px solid #d4af37;background:#d4af37;color:#0d0b0a!important;font:700 15px Georgia,serif;padding:10px 18px;border-radius:6px;text-decoration:none!important}
+.hb-btn2{background:transparent;color:#d4af37!important}
+.hb-small{font-size:12.5px;color:#8a7650;margin:6px auto 0;max-width:720px}
+.hb-small a{color:#d4af37;text-decoration:underline}
+.beebook{display:block;margin:0 auto 10px;width:240px;max-width:70%;height:auto}
+.beebook .bee{animation:hover 3.2s ease-in-out infinite;transform-origin:120px 46px}
+.beebook .wing{animation:flap .22s ease-in-out infinite alternate}
+@keyframes hover{0%,100%{transform:translate(0,0)}50%{transform:translate(6px,-6px)}}
+@keyframes flap{from{opacity:.95}to{opacity:.55}}
+@media (prefers-reduced-motion:reduce){.beebook .bee,.beebook .wing{animation:none}}
 </style>
 </head>
 <body>
+<div class="hbx-top"><div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="hive-bee.png" alt="The Hive bee seal"><span><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-line-top">The people's publication. We investigate what's best for the public as a whole, not any party or special interest.</span></span></a></div>
+<div class="hbx-slim"><span>Master Index · The Hive Encyclopedia · EN</span><span><a href="index.html">← Hive library (every repo)</a></span></div></div>
 <header class="hero">
+  <svg class="beebook" viewBox="0 0 240 150" role="img" aria-label="A bee flying over an open book">
+    <defs>
+      <linearGradient id="pgL" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#E8DCC0"/><stop offset=".18" stop-color="#FFFDF6"/><stop offset="1" stop-color="#FFF8E8"/></linearGradient>
+      <linearGradient id="pgR" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E8DCC0"/><stop offset=".18" stop-color="#FFFDF6"/><stop offset="1" stop-color="#FFF8E8"/></linearGradient>
+    </defs>
+    <ellipse cx="120" cy="136" rx="92" ry="6" fill="#000" opacity=".25"/>
+    <path d="M18 120 Q70 108 120 128 Q170 108 222 120 L222 128 Q170 116 120 136 Q70 116 18 128 Z" fill="#D4AF37"/>
+    <path d="M22 116 Q72 104 120 124 L120 130 Q72 110 22 122 Z" fill="#F1E3BC"/>
+    <path d="M218 116 Q168 104 120 124 L120 130 Q168 110 218 122 Z" fill="#F1E3BC"/>
+    <path d="M120 122 Q76 98 26 106 L28 70 Q76 62 120 86 Z" fill="url(#pgL)" stroke="#D4AF37" stroke-width="1.5"/>
+    <path d="M120 122 Q164 98 214 106 L212 70 Q164 62 120 86 Z" fill="url(#pgR)" stroke="#D4AF37" stroke-width="1.5"/>
+    <g stroke="#9AA6BF" stroke-width="2" stroke-linecap="round" fill="none">
+      <path d="M42 80 Q78 74 108 90"/><path d="M42 89 Q78 83 108 99"/><path d="M42 98 Q78 92 100 104"/>
+      <path d="M132 90 Q162 74 198 80"/><path d="M132 99 Q162 83 198 89"/><path d="M140 104 Q162 92 198 98"/>
+    </g>
+    <path d="M120 86 L120 122" stroke="#C9B37A" stroke-width="2"/>
+    <path d="M70 60 Q95 30 118 44" fill="none" stroke="#F5EBD3" stroke-width="2" stroke-dasharray="3 6" stroke-linecap="round" opacity=".8"/>
+    <g class="bee"><g transform="translate(-6 -4)">
+      <defs>
+        <linearGradient id="bbody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD54A"/><stop offset="1" stop-color="#E9A400"/></linearGradient>
+        <linearGradient id="bwing" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset="1" stop-color="#CFE3FF" stop-opacity=".55"/></linearGradient>
+        <clipPath id="bclip"><ellipse cx="138" cy="50" rx="22" ry="14"/></clipPath>
+      </defs>
+      <path class="wing" d="M134 40 C120 14 98 14 100 28 C102 40 122 44 134 40 Z" fill="url(#bwing)" stroke="#F5EBD3" stroke-width="1.5"/>
+      <path class="wing" d="M140 40 C146 16 168 12 168 26 C168 38 152 44 140 40 Z" fill="url(#bwing)" stroke="#F5EBD3" stroke-width="1.5"/>
+      <path d="M134 40 C124 32 112 26 104 27 M140 40 C148 30 158 22 165 24" stroke="#F5EBD3" stroke-width=".8" fill="none" opacity=".8"/>
+      <ellipse cx="138" cy="50" rx="22" ry="14" fill="url(#bbody)"/>
+      <g clip-path="url(#bclip)" fill="#14213D"><rect x="131" y="34" width="5" height="32"/><rect x="141" y="34" width="5" height="32"/><rect x="151" y="34" width="5" height="32"/></g>
+      <path d="M159 50 L167 51 L159 53 Z" fill="#14213D"/>
+      <circle cx="113" cy="49" r="9.5" fill="#14213D"/>
+      <ellipse cx="110" cy="47" rx="3.2" ry="4" fill="#2C3E66"/>
+      <path d="M110 41 C106 33 101 30 96 30 M115 40 C114 32 111 27 107 25" stroke="#14213D" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+      <circle cx="96" cy="30" r="1.8" fill="#14213D"/><circle cx="107" cy="25" r="1.8" fill="#14213D"/>
+      <path d="M128 62 l-3 7 M138 64 l-1 7 M147 62 l2 7" stroke="#14213D" stroke-width="1.6" stroke-linecap="round"/>
+    </g></g>
+  </svg>
   <div class="eyebrow">The Weber County Hive · Master Index</div>
   <h1>The Hive Encyclopedia</h1>
   <p>Every person and organization in our research. Tap a name to see who they are connected to, how, and the public record that shows it.</p>
@@ -127,7 +191,7 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
   <button id="t-bills" role="tab" aria-selected="false">Bills</button>
 </div>
 <div id="tab-people">
-<div class="how" id="compare" style="border-left-color:#2f5f8a">
+<div class="how" id="compare" style="border-left-color:#1B3A6B">
   <strong>Where do they overlap?</strong> Pick two or three names. The chart shows only the people, PACs, boards and companies they share, in gold.
   <div class="cmp-row">
     <input list="enc-names" id="c1" placeholder="First name" aria-label="First name to compare">
@@ -154,7 +218,7 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
 <div id="list"></div>
 </div>
 <div id="tab-money" hidden>
-  <div class="how" style="border-left-color:#d4af37">
+  <div class="how" style="border-left-color:#D4AF37">
     <strong>Who puts money into Utah politics?</strong> Each row is a company, group or PAC. The total is what state campaign reports show it gave to candidates, PACs and parties. Tap a row to see who got the money and which lobbyists it has hired.
     <ul>
       <li>Totals come from our Ledger pages. Each row says how its total was counted and links to that page.</li>
@@ -173,7 +237,7 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
 </div>
 
 <div id="tab-pids" hidden>
-  <div class="how" style="border-left-color:#2f5f8a">
+  <div class="how" style="border-left-color:#1B3A6B">
     <strong>Public infrastructure districts (PIDs)</strong> A PID is a small government a city, county or state authority creates around a development. It has its own appointed board and can borrow money that land inside it pays back. Tap a district to see who approved it, who developed it, its debt, its board and every card it connects to.
     <ul>
       <li>The State Auditor's office put PID bonds issued statewide at $5.267 billion as of Aug. 7, 2026, across nearly 250 districts. This list is the districts our pages document, not the full state list.</li>
@@ -189,7 +253,7 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
   <div id="plist"></div>
 </div>
 <div id="tab-boards" hidden>
-  <div class="how" style="border-left-color:#2f5f8a">
+  <div class="how" style="border-left-color:#1B3A6B">
     <strong>Boards &amp; committees</strong> Legislative committees, state boards, councils and authorities, with the members our pages document. Tap a board to see its members; tap a name to open that person's card.
     <ul>
       <li>Rosters come from each board's own page or minutes, as read on our Committees Board and other repos. Each card says when.</li>
@@ -204,7 +268,7 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
   <div id="blist"></div>
 </div>
 <div id="tab-lobby" hidden>
-  <div class="how" style="border-left-color:#d4af37">
+  <div class="how" style="border-left-color:#D4AF37">
     <strong>Lobbyists</strong> Each row is a registered lobbyist with a card here. Tap a row to see their clients from the state lobbyist register, and how much money those clients reported giving in Utah politics.
     <ul>
       <li>Clients come from the state lobbyist register (lobbyist.utah.gov), our copy of <span id="lasof"></span>. "Now" means the registration was active that day.</li>
@@ -220,7 +284,7 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
   <div id="llist"></div>
 </div>
 <div id="tab-bills" hidden>
-  <div class="how" style="border-left-color:#2f5f8a">
+  <div class="how" style="border-left-color:#1B3A6B">
     <strong>Bills</strong> Every bill with a case file in our Legislative Docket. Tap a bill to see its sponsors, how it ended, the grade on our case page, and the biggest givers to each sponsor from the Money in politics tab.
     <ul>
       <li>Sponsors come from each bill's case page. "Not listed yet" means the page doesn't name them in a way we could read.</li>
@@ -249,6 +313,7 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
   <p><a href="index.html">Master Index (Hive library)</a> · <a href="https://webercountyhive-coder.github.io/-Political-Pedigrees/">Political Pedigrees</a> · <a href="tips.html">Tips we checked</a> · <a href="https://webercountyhive.substack.com/">Read on Substack</a></p>
 </div>
 
+<div class="hb-foot"><img src="hive-bee.png" alt=""><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-tag">Independent &middot; Accountability &middot; Journalism</span><p class="hb-line">The Weber County Hive and Utah Hive Politics: the people's publication. We investigate what's best for the public as a whole, not for any party or special interest group. We report public records. You decide.</p><p class="hb-tips"><a class="hb-btn" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">Send a tip</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html">Tips we checked</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">See a mistake? Tell us</a></p><p class="hb-small">We never name tipsters. When we correct a page, the fix and its date are shown on the page.</p><p class="hb-small"><a href="index.html">Master Index (Hive library)</a> · <a href="https://webercountyhive.substack.com/">Read on Substack</a></p></div>
 <script src="encyclopedia-data.js?v=31"></script>
 <script src="money-data.js?v=8"></script>
 <script>
@@ -328,7 +393,7 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
       }
     }
     if(e.pages&&e.pages.length){h+='<h3>On Hive pages ('+e.pages.length+')</h3><div class="pages">'+e.pages.map(function(p,i){return '<a href="'+esc(p.u)+'"'+(i>=6?' class="more" hidden':'')+'>'+esc(p.t)+' →</a>'}).join('')+'</div>'+(e.pages.length>6?'<button class="showall" id="showall">Show all '+e.pages.length+' pages</button>':'');}
-    h+='<p style="margin-top:22px;font:15px Inter,sans-serif;color:#5b5850">Link to this entry: <a href="#'+e.id+'">encyclopedia.html#'+e.id+'</a></p></div>';
+    h+='<p style="margin-top:22px;font:15px Inter,sans-serif;color:#3E4C66">Link to this entry: <a href="#'+e.id+'">encyclopedia.html#'+e.id+'</a></p></div>';
     var c=document.getElementById('card'); c.innerHTML=h; c.classList.add('open'); c.scrollTop=0;
     document.getElementById('veil').classList.add('open'); document.body.style.overflow='hidden';
     document.getElementById('cclose').onclick=function(){ history.pushState(null,'',location.pathname+location.search); close(); };
@@ -351,7 +416,7 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
 
   /* ===== charts (mermaid) ===== */
   var mm=null;
-  function loadMermaid(){ if(mm) return mm; mm=import('https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs').then(function(m){ m.default.initialize({startOnLoad:false,securityLevel:'loose',theme:'base',flowchart:{useMaxWidth:true,htmlLabels:true,nodeSpacing:30,rankSpacing:40},themeVariables:{fontSize:'20px',fontFamily:'Inter, sans-serif',primaryColor:'#faf7ef',primaryBorderColor:'#2f5f8a',lineColor:'#5b5850',primaryTextColor:'#1c1c1a'}}); return m.default; }); return mm; }
+  function loadMermaid(){ if(mm) return mm; mm=import('https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs').then(function(m){ m.default.initialize({startOnLoad:false,securityLevel:'loose',theme:'base',flowchart:{useMaxWidth:true,htmlLabels:true,nodeSpacing:30,rankSpacing:40},themeVariables:{fontSize:'20px',fontFamily:'Inter, sans-serif',primaryColor:'#FFFFFF',primaryBorderColor:'#1B3A6B',lineColor:'#3E4C66',primaryTextColor:'#14213D'}}); return m.default; }); return mm; }
   function yr(l){ var m=String(l.date||'').match(/(19|20)\d\d/); if(!m) m=String(l.rel||'').match(/\b(19[89]\d|20[0-2]\d)\b/); return m?+m[0]:null; }
   function yearsOf(e){ var y={}; e.links.forEach(function(l){var v=yr(l); if(v) y[v]=1;}); return Object.keys(y).map(Number).sort(); }
   function lab(s,n){ s=String(s||''); if(s.length>n) s=s.slice(0,n-1)+'…'; return s.replace(/"/g,'#quot;').replace(/[<>]/g,''); }
@@ -364,18 +429,18 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
     rng.min=0; rng.max=ys.length-1; rng.value=i;
     function render(){
       document.getElementById('gyear').textContent='Through '+ys[i];
-      var code='flowchart TB\n  ME["'+lab(e.name,40)+'"]\n  style ME fill:#17130c,color:#d4af37,stroke:#d4af37,stroke-width:3px\n';
+      var code='flowchart TB\n  ME["'+lab(e.name,40)+'"]\n  style ME fill:#0F1F3D,color:#D4AF37,stroke:#D4AF37,stroke-width:3px\n';
       var prev='ME';
       ys.slice(0,i+1).forEach(function(y){
         var items=e.links.filter(function(l){return yr(l)===y;});
-        code+='  Y'+y+'(["'+y+'"])\n  style Y'+y+' fill:#2f5f8a,color:#fff,stroke:#2f5f8a\n  '+prev+' --> Y'+y+'\n'; prev='Y'+y;
+        code+='  Y'+y+'(["'+y+'"])\n  style Y'+y+' fill:#1B3A6B,color:#fff,stroke:#1B3A6B\n  '+prev+' --> Y'+y+'\n'; prev='Y'+y;
         items.forEach(function(l,k){
           var t=l.to&&byId[l.to], nid='N'+y+'_'+k;
           code+='  '+nid+'["<b>'+lab(t?t.name:(l.name||''),32)+'</b><br/>'+lab(l.rel,60)+'"]\n';
           code+='  '+prev+(k===0?' --- ':' ~~~ ')+nid+'\n'; prev=nid;
           if(t) code+='  click '+nid+' call encOpen("'+t.id+'")\n';
           if(l.check) code+='  style '+nid+' fill:#fbf1d2,stroke:#8a6d1d,stroke-dasharray:5 4\n';
-          else if(y===ys[i]) code+='  style '+nid+' fill:#e3edf6,stroke:#2f5f8a,stroke-width:2px\n';
+          else if(y===ys[i]) code+='  style '+nid+' fill:#FFF3D6,stroke:#1B3A6B,stroke-width:2px\n';
         });
       });
       draw(el,code);
@@ -397,11 +462,11 @@ main{max-width:980px;margin:0 auto;padding:26px 18px 50px}
     var shared={}; Object.keys(T[0]).forEach(function(k){}); 
     var all={}; T.forEach(function(t){Object.keys(t).forEach(function(k){all[k]=(all[k]||0)+1;});});
     var code='flowchart LR\n', listHtml='';
-    sel.forEach(function(e,n){ code+='  S'+n+'["'+lab(e.name,36)+'"]\n  style S'+n+' fill:#17130c,color:#d4af37,stroke:#d4af37,stroke-width:3px\n  click S'+n+' call encOpen("'+e.id+'")\n'; });
+    sel.forEach(function(e,n){ code+='  S'+n+'["'+lab(e.name,36)+'"]\n  style S'+n+' fill:#0F1F3D,color:#D4AF37,stroke:#D4AF37,stroke-width:3px\n  click S'+n+' call encOpen("'+e.id+'")\n'; });
     sel.forEach(function(a,n){ sel.forEach(function(b,m){ if(m>n && T[n][b.id]) code+='  S'+n+' ---|"direct tie"| S'+m+'\n'; }); });
     var keys=Object.keys(all).filter(function(k){return all[k]>=2 && ids.indexOf(k)<0 && byId[k];});
     keys.forEach(function(k,j){
-      code+='  O'+j+'["<b>'+lab(byId[k].name,48)+'</b>"]\n  style O'+j+' fill:#f6e7b0,stroke:#b8901f,stroke-width:2px\n  click O'+j+' call encOpen("'+k+'")\n';
+      code+='  O'+j+'["<b>'+lab(byId[k].name,48)+'</b>"]\n  style O'+j+' fill:#F6E7B0,stroke:#1B3A6B,stroke-width:2px\n  click O'+j+' call encOpen("'+k+'")\n';
       sel.forEach(function(e,n){ if(T[n][k]) code+='  S'+n+' --- O'+j+'\n'; });
       listHtml+='<li><button class="to" data-id="'+k+'">'+esc(byId[k].name)+'</button><span class="rel">'+sel.map(function(e,n){return T[n][k]?'<b>'+esc(e.name)+':</b> '+T[n][k].map(function(l){return esc(l.rel)+(l.date?' ('+esc(l.date)+')':'');}).join('; '):'';}).filter(Boolean).join('<br>')+'</span></li>';
     });
