@@ -5,7 +5,7 @@
 // pages: Hive pages where this entry appears.
 // To add someone: copy an entry, give it a new id and the next call number.
 
-const ENC_UPDATED = "Dec. 17, 2026";
+const ENC_UPDATED = "Dec. 18, 2026";
 
 const R = {
   dex:      "https://disclosures.utah.gov/Search/AdvancedSearch",
@@ -44,6 +44,13 @@ const R = {
   warb:     "https://weber-county-hive.github.io/Unelected-Power/laura-warburton.html",
   nordicFro:"https://weber-county-hive.github.io/followthedeed/weber-hive-nordic-village-froerer.html",
   osprey:   "https://weber-county-hive.github.io/followthedeed/weber-hive-osprey-ranch.html",
+  arpa:     "https://weber-county-hive.github.io/Transparency/who-got-the-arpa-money.html",
+  sb258up:  "https://weber-county-hive.github.io/Bill-Tracker/sb258-preliminary-municipalities.html",
+  bt2027:   "https://weber-county-hive.github.io/Bill-Tracker/weber-hive-2027-bill-files.html",
+  hb37_27:  "https://le.utah.gov/Session/2027/bills/introduced/HB0037.pdf",
+  slt1204:  "https://www.sltrib.com/news/2026/12/04/utah-lg-approves-controversial/",
+  ltgInc:   "https://ltgovernor.utah.gov/incorporations/",
+  ec1020:   "https://www.utah.gov/pmn/files/1503765.pdf",
   wcCourt:  "https://webercountyhive-coder.github.io/GOVERNMENT-IN-COURT/wolf-creek-v-water-district.html",
   wwNet:    "https://weber-county-hive.github.io/followthedeed/weber-hive-west-weber-network.html",
   gibAve:   "https://weber-county-hive.github.io/Ogden-City/gibson-ave-lync.html",
@@ -188,6 +195,7 @@ const ENTRIES = [
     "Daughter of Kathleen Grose Arrington; granddaughter of former state Rep. John B. Arrington (obituaries)."
   ],
   links:[
+    {to:"osprey-ranch-llc", rel:"Seconded and voted aye on the Osprey Ranch, LLC ARPA agreement (consent)", date:"Nov. 28, 2023", rec:"Commission minutes, Nov. 28, 2023", url:R.arpa},
     {to:"rf-roy-prop-10", rel:"Mother of council member Alexis Jackson; the county commission did not vote on Roy's budget", rec:"Our Referendum Docket page", url:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"},
     {to:"alexis-jackson", rel:"Mother of Roy council member Alexis Jackson, per her own public posts", rec:"Public posts, as cited on our page", url:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"},
     {to:"ricky-hatch", rel:"Disclosure filing location approved by the Clerk", date:"Mar. 30, 2026", rec:"Text exchange, Mar. 30, 2026, as cited on our page", url:"https://weber-county-hive.github.io/politics-for-begginers/weber-hive-beginners-coi.html"},
@@ -439,6 +447,7 @@ const ENTRIES = [
 { id:"gage-froerer", call:"EN 100.19", type:"person", name:"Gage Froerer",
   who:["Weber County commissioner (chair in 2026); MIDA board member; Weber Housing Authority trustee.", "Listed manager of the two entities that managed Nordic Valley Land Associates. Filed no written disclosure for it from 2018 until Nov. 20, 2022, after a citizen complaint to the State Auditor; filed none before the Nov. 20, 2024 Nordic Village PID vote (Nordic Village case file).", "Debt votes (Dec. 7, 2026 page): as county commissioner, voted yes on PID limits totaling $690 million (Mount Ogden $300M, Nordic Village up to $240M, Promontory $150M); $39.38 million borrowed so far (Nordic Village 2025). On the MIDA board, voted yes on bond and pledge resolutions tied to $528.1 million in bonds issued (2021\u20132025) and to create two districts that later borrowed $210.1 million; excused from the vote tied to the $300 million 2024 bonds."],
   links:[
+    {to:"osprey-ranch-llc", rel:"As chair, voted aye (consent) on the Osprey Ranch, LLC ARPA agreement", date:"Nov. 28, 2023", rec:"Commission minutes, Nov. 28, 2023", url:R.arpa},
     {to:"mida", rel:"MIDA board member; debt votes 2021\u20132026", rec:"MIDA minutes and signed resolutions, 2021\u20132026; MIDA audited financial statements FY2026 (our Froerer debt-votes page)", url:"https://weber-county-hive.github.io/Transparency/gage-froerer-debt-votes.html"},
     {to:"rf-roy-prop-10", rel:"MIDA board member; Falcon Hill tax growth is partly inside Roy", rec:"Our Referendum Docket page", url:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"},
     {to:"gloria-froerer", rel:"Spouse, also a Housing Authority trustee", rec:"Our Housing Authority case file", url:"https://weber-county-hive.github.io/Transparency/weber-housing-authority.html"},
@@ -468,6 +477,7 @@ const ENTRIES = [
 { id:"jim-harvey", call:"EN 100.20", type:"person", name:"Jim Harvey",
   who:["Weber County commissioner.","Voted no on the Winston Park agreement Aug. 20, 2024, and yes when it was reconsidered Nov. 5, 2024."],
   links:[
+    {to:"osprey-ranch-llc", rel:"Moved the Osprey Ranch, LLC ARPA agreement (consent)", date:"Nov. 28, 2023", rec:"Commission minutes, Nov. 28, 2023", url:R.arpa},
     {to:"ryan-arbon", rel:"Moved the commission's approval of his 287(g) agreement (June 24, 2025)", date:"June 24, 2025", rec:"County Commission minutes", url:"https://weber-county-hive.github.io/Transparency/how-immigration-works.html"},
     {to:"wfrc", rel:"Commissioner, Weber County, Wasatch Front Regional Council (WFRC)", date:"2026", rec:"WFRC roster, as listed on our page", url:"https://weber-county-hive.github.io/committees/weber-hive-committee-wfrc-wfedd.html"},
     {to:"northern-wasatch-hba-pac", rel:"Got $1,000 from it, per its state reports", rec:"The Ledger: Real Estate Money", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/realestate.html"},
@@ -1986,7 +1996,7 @@ const ENTRIES = [
     {to:"utah-forward", rel:"Funder of Utah Forward PAC (our research database)", rec:"Our research database", url:""},
     {to:"wampler-family-wcrh", rel:"Registered agent; the LLC and its Governing Person, Atlee Wampler, use his 3718 N. Wolf Creek Dr. address", date:"2018–2026", rec:"Utah Division of Corporations, entity 10772609-0160 (read on the rendered page Dec. 7, 2026)", url:"https://businessregistration.utah.gov/EntitySearch/OnlineEntitySearch"},
     {to:"janet-wampler", rel:"Registered agent of her father's LLC; she has told the public her father and Lewis worked together in the past", rec:"Utah Division of Corporations, entity 10772609-0160 (read on the rendered page Dec. 7, 2026)", url:"https://businessregistration.utah.gov/EntitySearch/OnlineEntitySearch"}],
-  pages:[{t:"Unelected Power: Laura Warburton", u:R.warb}, {t:"Follow the Deed: Nordic Village and Froerer", u:R.nordicFro}, {t:"Follow the Deed: Osprey Ranch (The Lots That Wait)", u:R.osprey}, {t:"Government in Court: Wolf Creek v. Water District", u:R.wcCourt}, {t:"Follow the Deed: The Trustee Signed His Own Deal", u:"https://weber-county-hive.github.io/followthedeed/weber-hive-nordic-village-froerer.html"},{t:"Follow the Deed: The Lots That Wait", u:"https://weber-county-hive.github.io/followthedeed/weber-hive-osprey-ranch.html"},{t:"Unelected Power: Laura Warburton", u:"https://weber-county-hive.github.io/Unelected-Power/laura-warburton.html"},{t:"Politics For Begginers: The Box Was Empty. Here's How We Still Know.", u:"https://weber-county-hive.github.io/politics-for-begginers/weber-hive-beginners-coi.html"},{t:"Bothsidesofthetable: The Last Straw: How Ogden Valley City Became a City", u:"https://weber-county-hive.github.io/bothsidesofthetable/weber-hive-ogden-valley-last-straw.html"},{t:"Political Pedigrees: The Gibson Family — Political Pedigrees in Utah", u:"https://webercountyhive-coder.github.io/-Political-Pedigrees/gibson-family.html"},{t:"Transparency: Paying for the Next Station, Part 3: PIDs and developers", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-growth-part-3.html"}, {t:"Substack: ", u:"https://webercountyhive.substack.com/p/the-undisclosed-conflict-laura-warburton-0bc"},{t:"Substack: ", u:"https://webercountyhive.substack.com/p/what-katrina-gibson-didnt-disclose"},{t:"Substack: ", u:"https://webercountyhive.substack.com/p/article-in-the-ogden-valley-news"}] },
+  pages:[{t:"Transparency: Who Got Weber County's Pandemic Relief Money (ARPA)", u:R.arpa}, {t:"Unelected Power: Laura Warburton", u:R.warb}, {t:"Follow the Deed: Nordic Village and Froerer", u:R.nordicFro}, {t:"Follow the Deed: Osprey Ranch (The Lots That Wait)", u:R.osprey}, {t:"Government in Court: Wolf Creek v. Water District", u:R.wcCourt}, {t:"Follow the Deed: The Trustee Signed His Own Deal", u:"https://weber-county-hive.github.io/followthedeed/weber-hive-nordic-village-froerer.html"},{t:"Follow the Deed: The Lots That Wait", u:"https://weber-county-hive.github.io/followthedeed/weber-hive-osprey-ranch.html"},{t:"Unelected Power: Laura Warburton", u:"https://weber-county-hive.github.io/Unelected-Power/laura-warburton.html"},{t:"Politics For Begginers: The Box Was Empty. Here's How We Still Know.", u:"https://weber-county-hive.github.io/politics-for-begginers/weber-hive-beginners-coi.html"},{t:"Bothsidesofthetable: The Last Straw: How Ogden Valley City Became a City", u:"https://weber-county-hive.github.io/bothsidesofthetable/weber-hive-ogden-valley-last-straw.html"},{t:"Political Pedigrees: The Gibson Family — Political Pedigrees in Utah", u:"https://webercountyhive-coder.github.io/-Political-Pedigrees/gibson-family.html"},{t:"Transparency: Paying for the Next Station, Part 3: PIDs and developers", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-growth-part-3.html"}, {t:"Substack: ", u:"https://webercountyhive.substack.com/p/the-undisclosed-conflict-laura-warburton-0bc"},{t:"Substack: ", u:"https://webercountyhive.substack.com/p/what-katrina-gibson-didnt-disclose"},{t:"Substack: ", u:"https://webercountyhive.substack.com/p/article-in-the-ogden-valley-news"}] },
 { id:"james-ebert", call:"EN 100.88", type:"person", name:"James Ebert",
   who:["Named on Hive pages as Commissioner James Ebert.", "Appears on 4 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
@@ -2134,7 +2144,7 @@ const ENTRIES = [
     {to:"liberty-village-llc", rel:"Edenview, Co. was a member", rec:"Utah Division of Corporations", url:R.nordicFro},
     {to:"kerry-gibson", rel:"Kerry Gibson is the registered lobbyist for Wolf Creek Management, Lewis's entity, in the Lewis/Dunleavy network", rec:"State lobbyist register; Nordic Village case file", url:R.nordicFro},
     {to:"laura-warburton", rel:"Utah Forward PAC, which she managed, took his money in 2022; she later said she \"had no idea who Shane Dunleavy was\" before incorporation", date:"2022; Sept. 2026", rec:"PAC reports; her public post (Laura Warburton case file)", url:R.warb}],
-  pages:[{t:"Unelected Power: Laura Warburton", u:R.warb}, {t:"Follow the Deed: Nordic Village and Froerer", u:R.nordicFro}, {t:"Follow the Deed: Osprey Ranch (The Lots That Wait)", u:R.osprey}, {t:"Government in Court: Wolf Creek v. Water District", u:R.wcCourt}] },
+  pages:[{t:"Transparency: Who Got Weber County's Pandemic Relief Money (ARPA)", u:R.arpa}, {t:"Unelected Power: Laura Warburton", u:R.warb}, {t:"Follow the Deed: Nordic Village and Froerer", u:R.nordicFro}, {t:"Follow the Deed: Osprey Ranch (The Lots That Wait)", u:R.osprey}, {t:"Government in Court: Wolf Creek v. Water District", u:R.wcCourt}] },
 
 { id:"laurent-jouffray", call:"EN 100.103", type:"person", name:"Laurent Jouffray",
   who:["Nordic Village PID trustee; Sorep's U.S. representative.", "His own disclosure lists a 50% stake through Skyline Mountain Base in the developer entity; no recusal is on record (Nordic Village case file)."],
@@ -2203,7 +2213,7 @@ const ENTRIES = [
     {to:"northern-utah-economic-alliance", rel:"Worked there before joining the county", rec:"Chris Roybal case page", url:P.roybal.u},
     {to:"chris-roybal", rel:"Appeared with Roybal and Froerer promoting the West Weber development", rec:"Chris Roybal case page", url:P.roybal.u},
     {to:"utah-inland-port-authority", rel:"Named contact on UIPA's West Weber annual report", rec:"West Weber PAC chain case file", url:R.wwPac}],
-  pages:[{t:"UIPA: Little Mountain Service Area", u:R.lmsa}, {t:"The Ledger: The West Weber PAC Chain", u:R.wwPac}, {t:"Follow the Deed: The West Weber Network", u:R.wwNet}, {t:"Ogden City: 1781 Gibson Ave. and Lync", u:R.gibAve}] },
+  pages:[{t:"Transparency: Who Got Weber County's Pandemic Relief Money (ARPA)", u:R.arpa}, {t:"UIPA: Little Mountain Service Area", u:R.lmsa}, {t:"The Ledger: The West Weber PAC Chain", u:R.wwPac}, {t:"Follow the Deed: The West Weber Network", u:R.wwNet}, {t:"Ogden City: 1781 Gibson Ave. and Lync", u:R.gibAve}] },
 { id:"steve-farrell", call:"EN 100.656", type:"person", name:"Steve Farrell",
   who:["Former Wasatch County Council member and former MIDA board member; honored by MIDA at its Jan. 7, 2025 meeting on his retirement.", "MIDA: voted yes on Res. 2021-09 ($260M), 2021-13, 2024-17 ($45M) and 2024-24 (pledge for the $300M 2024 Mountain Village bonds), tied to $704.8 million in bonds issued; voted yes to create the Golf and Equestrian Center PID (later $71.0M). Chaired the Mountain Village PID board in 2023."],
   links:[
@@ -3339,6 +3349,7 @@ const ENTRIES = [
 { id:"rex-shipp", call:"EN 100.211", type:"person", name:"Rex P. Shipp",
   who:["Republican, Utah House District 71 (Iron).", "Re-elected; in the Legislature since Jan. 1, 2019, about 8 years.", "Won with 8,935 of 13,022 votes (68.6%); margin 4,848 over Thomas Loveheart, Nov. 3, 2026.", "Legislature profile lists occupation: Financial Adviser; education: B.S., Industrial Technology, Southern Utah University; CLU, ChFC, American College; district counties: Iron; serving since: January 1, 2019; professional affiliations: Rotary Club Member; Cedar City Chamber of Commerce Member; National Association of Insurance and Financial Advisors (NAIFA); National Association of Health Underwriters (NAHU) (le.utah.gov, read Dec. 6, 2026)."],
   links:[
+    {to:"kanab-600-llc", rel:"Primary sponsor of H.B. 37 (2027), which would dissolve preliminary municipalities such as Willow", date:"2027", rec:"H.B. 37 introduced text", url:R.hb37_27},
     {to:"utah-hospac", rel:"Utah HOSPAC gave $850 (2 payments, 2022–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-intput", rel:"Member, Public Utilities, Energy, and Technology Interim Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=INTPUT"},
     {to:"house-nrae", rel:"Vice Chair, House Natural Resources, Agriculture, and Environment Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTNAE"},
@@ -3349,7 +3360,7 @@ const ENTRIES = [
     {to:"leg-hstput", rel:"Member, House Public Utilities and Energy Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTPUT"},
     {to:"colorado-river-dispute", rel:"Said H.B. 157's $5 million was mainly for Colorado River litigation", date:"2026", rec:"Salt Lake Tribune, Feb. 19, 2026", url:"https://weber-county-hive.github.io/bait-and-switch/weber-hive-bait-and-switch.html"},
     {to:"utah-house", rel:"Member, House District 71", date:"2027", rec:"Utah House Directory", url:"https://weber-county-hive.github.io/Utah-House/index.html"}],
-  pages:[{t:"Utah Legislature profile", u:"https://house.utleg.gov/rep/SHIPPRP/"}, {t:"Campaign finance reports (Lt. Governor)", u:"https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1414994"}, {t:"Bait And Switch: Bills That Did the Opposite", u:"https://weber-county-hive.github.io/bait-and-switch/weber-hive-bait-and-switch.html"}, {t:"Transparency: Who Sits at the Utah Taxpayers Association's Table", u:"https://weber-county-hive.github.io/Transparency/utah-taxpayers-association.html"}, {t:"Bill Tracker: Water, Land, Property Rights & Local Power", u:"https://weber-county-hive.github.io/Bill-Tracker/water-land-property-rights-local-power-bills.html"}, {t:"Bait And Switch: Bills That Did the Opposite, Part 2", u:"https://weber-county-hive.github.io/bait-and-switch/weber-hive-bait-and-switch-part-2.html"}, {t:"Transparency: Bills That Did the Opposite", u:"https://weber-county-hive.github.io/Transparency/weber-hive-bait-and-switch.html"}, {t:"Bait And Switch: Bills That Did the Opposite, Part 4", u:"https://weber-county-hive.github.io/bait-and-switch/bait-and-switch-part-4.html"}, {t:"Bill Tracker: CASE 2026-125-BSW — H.B. 157 & H.B. 125, Six Hours, Two Bills, $5 Million", u:"https://weber-county-hive.github.io/Bill-Tracker/weber-hive-hb125.html"}, {t:"Candidates2026: HD-39: Ivory vs. Howells", u:"https://weber-county-hive.github.io/candidates2026/hd39-ivory-howells.html"}, {t:"Pac: Education First Utah & Utah Behavior Services", u:"https://weber-county-hive.github.io/pac/education-first-utah.html"}, {t:"Transparency: Bills That Did the Opposite, Part 2", u:"https://weber-county-hive.github.io/Transparency/weber-hive-bait-and-switch-part-2.html"}, {t:"Data Centers: S.B. 114 (2020)", u:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-sb114.html"}] },
+  pages:[{t:"Bill Tracker: 2027 bill files (H.B. 37)", u:R.bt2027}, {t:"Utah Legislature profile", u:"https://house.utleg.gov/rep/SHIPPRP/"}, {t:"Campaign finance reports (Lt. Governor)", u:"https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1414994"}, {t:"Bait And Switch: Bills That Did the Opposite", u:"https://weber-county-hive.github.io/bait-and-switch/weber-hive-bait-and-switch.html"}, {t:"Transparency: Who Sits at the Utah Taxpayers Association's Table", u:"https://weber-county-hive.github.io/Transparency/utah-taxpayers-association.html"}, {t:"Bill Tracker: Water, Land, Property Rights & Local Power", u:"https://weber-county-hive.github.io/Bill-Tracker/water-land-property-rights-local-power-bills.html"}, {t:"Bait And Switch: Bills That Did the Opposite, Part 2", u:"https://weber-county-hive.github.io/bait-and-switch/weber-hive-bait-and-switch-part-2.html"}, {t:"Transparency: Bills That Did the Opposite", u:"https://weber-county-hive.github.io/Transparency/weber-hive-bait-and-switch.html"}, {t:"Bait And Switch: Bills That Did the Opposite, Part 4", u:"https://weber-county-hive.github.io/bait-and-switch/bait-and-switch-part-4.html"}, {t:"Bill Tracker: CASE 2026-125-BSW — H.B. 157 & H.B. 125, Six Hours, Two Bills, $5 Million", u:"https://weber-county-hive.github.io/Bill-Tracker/weber-hive-hb125.html"}, {t:"Candidates2026: HD-39: Ivory vs. Howells", u:"https://weber-county-hive.github.io/candidates2026/hd39-ivory-howells.html"}, {t:"Pac: Education First Utah & Utah Behavior Services", u:"https://weber-county-hive.github.io/pac/education-first-utah.html"}, {t:"Transparency: Bills That Did the Opposite, Part 2", u:"https://weber-county-hive.github.io/Transparency/weber-hive-bait-and-switch-part-2.html"}, {t:"Data Centers: S.B. 114 (2020)", u:"https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-sb114.html"}] },
 { id:"joseph-elison", call:"EN 100.212", type:"person", name:"Joseph Elison",
   who:["Republican, Utah House District 72 (Washington).", "Re-elected; in the Legislature since Jan. 1, 2023, about 4 years.", "Won with 12,678 of 18,470 votes (68.6%); margin 7,906 over Eva M Weldon, Nov. 3, 2026.", "Legislature profile lists occupation: Investment Advisory Rep.; district counties: Washington; serving since: January 1, 2023 (le.utah.gov, read Dec. 6, 2026)."],
   links:[
@@ -7281,10 +7292,60 @@ const ENTRIES = [
 { id:"osprey-ranch-llc", call:"EN 200.42", type:"org", name:"Osprey Ranch, LLC",
   who:["Developer of the Osprey Ranch subdivision near Pineview Reservoir (formed Feb. 25, 2021). Manager Lewis Group Holdings; member Edenview, Co.", "Weber County listed 15 Phase 1 lots owing $550,079 in back property taxes with interest as of Oct. 28, 2026 (14 held by the LLC, one by Lewis Group Holdings)."],
   links:[
+    {to:"weber-commission", rel:"County ARPA subrecipient for the Brown and Osprey lift stations and lines; paid $4,173,354 in five pay requests, Dec. 2023–June 2024", date:"2023–2024", rec:"Weber County warrant reports; commission minutes, Nov. 28, 2023", url:R.arpa},
+    {to:"wolf-creek-water-sewer", rel:"The Osprey sewer lift station \"will be owned, operated, and maintained by\" the district (CUP2023-12)", date:"Sept. 26, 2023", rec:"Ogden Valley Planning Commission minutes", url:R.arpa},
+    {to:"clyde-companies", rel:"Pay request PR3 names Geneva Rock, a Clyde Companies subsidiary ($572,107.50)", date:"2024", rec:"Weber County warrant report, April 5, 2024", url:R.arpa},
     {to:"lewis-group-holdings", rel:"Manager", rec:"Utah Division of Corporations", url:R.osprey},
     {to:"edenview-co", rel:"Member", rec:"Utah Division of Corporations", url:R.osprey},
     {to:"john-lewis", rel:"Spoke for the applicant on Phase 2 (preliminary approval Apr. 25, 2023, 6–0)", rec:"Ogden Valley Planning Commission minutes", url:R.osprey}],
   pages:[{t:"Follow the Deed: Osprey Ranch (The Lots That Wait)", u:R.osprey}] },
+
+{ id:"kanab-600-llc", call:"EN 200.518", type:"org", name:"Kanab 600 LLC",
+  who:["Developer of Willow, a preliminary municipality on about 595 acres east of Kanab in Kane County. The Salt Lake Tribune reported the state certified Willow in late November 2026.", "Kane County's April 10, 2024 planning minutes say Greg Whitehead can sign as a manager of Philo Ventures, which is the manager of Kanab 600 LLC."],
+  links:[
+    {to:"greg-whitehead", rel:"Manager (per the Salt Lake Tribune); designated sponsor of the Willow request", rec:"Salt Lake Tribune, Dec. 4, 2026; Lt. Governor incorporation records", url:R.slt1204},
+    {to:"philo-development", rel:"The Willow site plan is credited to Philo Development / Kanab 600 LLC", rec:"Salt Lake Tribune, Dec. 4, 2026", url:R.slt1204},
+    {to:"rex-shipp", rel:"His H.B. 37 (2027) would dissolve preliminary municipalities, Willow among them", date:"2027", rec:"H.B. 37 introduced text", url:R.hb37_27}],
+  pages:[{t:"Bill Tracker: S.B. 258, One Vote, Four Checks (Dec. 18 update)", u:R.sb258up}] },
+
+{ id:"greg-whitehead", call:"EN 100.664", type:"person", name:"Greg Whitehead",
+  who:["Manager of Kanab 600, the developer of Willow, and board chair of the Willow preliminary municipality (Salt Lake Tribune, Dec. 4, 2026).", "Designated sponsor of Willow in the Lieutenant Governor's incorporation records."],
+  links:[
+    {to:"kanab-600-llc", rel:"Manager; designated sponsor of the Willow request", rec:"Salt Lake Tribune; Lt. Governor incorporation records", url:R.ltgInc}],
+  pages:[{t:"Bill Tracker: S.B. 258, One Vote, Four Checks (Dec. 18 update)", u:R.sb258up}] },
+
+{ id:"craig-weston", call:"EN 100.665", type:"person", name:"Craig Weston",
+  who:["Developer and designated sponsor of Echo Canyon (formerly Kane Creek), near Moab in Grand County, Utah's first preliminary municipality (certified June 9, 2025, per the Deseret News).", "Named as a defendant, with Echo Canyon and the Lieutenant Governor's office, in the 7th District Court suit challenging the 2024 law (KPCW, Feb. 2026)."],
+  links:[
+    {to:"kane-creek-preservation", rel:"Echo Canyon's developer side; the Echo Canyon Resort agreement is with Kane Creek Preservation and Development", rec:"Lt. Governor incorporation records; Echo Canyon planning agenda, Oct. 20, 2026", url:R.ec1020}],
+  pages:[{t:"Bill Tracker: S.B. 258, One Vote, Four Checks (Dec. 18 update)", u:R.sb258up}] },
+
+{ id:"kane-creek-preservation", call:"EN 200.519", type:"org", name:"Kane Creek Preservation and Development",
+  who:["Party to the proposed Echo Canyon Resort master development agreement with the Echo Canyon preliminary municipality, covering about 144 acres (Echo Canyon planning commission agenda, Oct. 20, 2026)."],
+  links:[
+    {to:"craig-weston", rel:"Echo Canyon's designated sponsor", rec:"Lt. Governor incorporation records", url:R.ltgInc},
+    {to:"gh-miller-family-holdings", rel:"Both named in Echo Canyon's Oct. 2026 development agreements", date:"Oct. 2026", rec:"Echo Canyon planning commission agenda, Oct. 20, 2026", url:R.ec1020}],
+  pages:[{t:"Bill Tracker: S.B. 258, One Vote, Four Checks (Dec. 18 update)", u:R.sb258up}] },
+
+{ id:"gh-miller-family-holdings", call:"EN 200.520", type:"org", name:"G&H Miller Family Holdings, LLC",
+  who:["Party to the proposed Moonflower Development Agreement with the Echo Canyon preliminary municipality, covering about 18 acres (Echo Canyon planning commission agenda, Oct. 20, 2026)."],
+  links:[
+    {to:"kane-creek-preservation", rel:"Both named in Echo Canyon's Oct. 2026 development agreements", date:"Oct. 2026", rec:"Echo Canyon planning commission agenda, Oct. 20, 2026", url:R.ec1020}],
+  pages:[{t:"Bill Tracker: S.B. 258, One Vote, Four Checks (Dec. 18 update)", u:R.sb258up}] },
+
+{ id:"meadowbrook-apartments-lllp", call:"EN 200.521", type:"org", name:"Meadowbrook Apartments, LLLP",
+  who:["The Housing Authority's 9th and Wall project, now Meadowbrook Apartments. Filed April 20, 2022 (state entity 12812605-0280).", "Paid $2,059,841.88 in ARPA-funded loans through the Friends of the Weber Housing Authority: $997,156.77 (July 19, 2024) and $1,062,685.11 (Oct. 4, 2024)."],
+  links:[
+    {to:"weber-housing-authority", rel:"The Housing Authority's project; money routed through the Friends of the Weber Housing Authority", date:"2023–2024", rec:"Commission minutes, Nov. 21, 2023; warrant reports", url:R.arpa},
+    {to:"gage-froerer", rel:"He moved the $1.9M state ARPA contract (April 5, 2022) and voted aye on the Nov. 21, 2023 amendment; he is listed as a Housing Authority trustee", rec:"Commission minutes", url:R.arpa}],
+  pages:[{t:"Transparency: Who Got Weber County's Pandemic Relief Money (ARPA)", u:R.arpa}] },
+
+{ id:"heritage-land-development", call:"EN 200.522", type:"org", name:"Heritage Land Development, LLC",
+  who:["Signed a 2021 \"Sewer Pioneering Agreement\" with Weber County for an oversized lift station in Taylor ($704,449.68). In that deal the county agreed to take ownership and maintenance of the lift station."],
+  links:[
+    {to:"weber-commission", rel:"Sewer Pioneering Agreement for the Taylor lift station, $704,449.68", date:"2021", rec:"Weber County agreement, as cited on our ARPA page", url:R.arpa}],
+  pages:[{t:"Transparency: Who Got Weber County's Pandemic Relief Money (ARPA)", u:R.arpa}] },
+
 { id:"liberty-village-llc", call:"EN 200.43", type:"org", name:"Liberty Village LLC",
   who:["Formed July 2022, dissolved June 2024. Members: Edenview, Co. (Dunleavy) and Lewis Group Holdings (Lewis).", "A parcel it held (220100071) passed to GWC Capital and is now titled to Nordic Village PID No. 1, valued at $2.637 million."],
   links:[
@@ -10274,6 +10335,7 @@ const ENTRIES = [
 { id:"philo-development", call:"EN 200.273", type:"org", name:"Philo Development",
   who:["Developer that sought a \"legislative development agreement\" from Wasatch County for 144 lots on 740 acres of SITLA trust land, where zoning allows one unit per 160 acres. The trust lands board packet (Sept. 19, 2024) lists the developer as \"Mountain Venture Studios / Philo Development.\""],
   links:[
+    {to:"kanab-600-llc", rel:"The Willow site plan is credited to Philo Development / Kanab 600 LLC; the Salt Lake Tribune says Philo Development Group also goes by Kanab 600", date:"2025–2026", rec:"Salt Lake Tribune, June 3, 2025 and Dec. 4, 2026", url:R.slt1204},
     {to:"sitla", rel:"Sought to develop 740 acres of SITLA land in Wasatch County", date:"2024", rec:"Trust lands board packet, Sept. 19, 2024", url:"https://weber-county-hive.github.io/Transparency/sitla-county-zoning-exemption.html"},
     {to:"mountain-venture-studios", rel:"Amendment to Mountain Venture Studios' option", date:"2024", rec:"Trust lands board packet, Sept. 19, 2024", url:"https://weber-county-hive.github.io/Transparency/sitla-county-zoning-exemption.html"},
     {to:"steve-waldrip", rel:"He cited Wasatch County's decision on Philo's proposal as a trigger for his funding threat", rec:"Our Waldrip page", url:"https://weber-county-hive.github.io/Transparency/waldrip-funding-threat.html"}],
@@ -10624,6 +10686,7 @@ const ENTRIES = [
 { id:"weber-housing-authority", call:"EN 200.305", type:"org", name:"Weber Housing Authority",
   who:["Public housing authority. Commissioner Gage Froerer and his wife Gloria both sit as trustees; when the board was expanded in 2019 his colleagues said on the record it was not a conflict. County warrant reports show it paid $154,777 to two companies bearing the Froerer name in 2023 and 2024, and none in 2025."],
   links:[
+    {to:"meadowbrook-apartments-lllp", rel:"ARPA money for the 9th and Wall project routed through the Friends of the Weber Housing Authority to Meadowbrook Apartments, LLLP", date:"2023–2024", rec:"Commission minutes, Nov. 21, 2023; warrant reports", url:R.arpa},
     {to:"gage-froerer", rel:"Trustee", date:"2019", rec:"Housing Authority and County Commission records", url:"https://weber-county-hive.github.io/Transparency/weber-housing-authority.html"},
     {to:"gloria-froerer", rel:"Trustee", rec:"Housing Authority records", url:"https://weber-county-hive.github.io/Transparency/weber-housing-authority.html"}],
   pages:[{t:"Transparency: A County Commissioner, His Wife, and the Housing Authority", u:"https://weber-county-hive.github.io/Transparency/weber-housing-authority.html"}] },
