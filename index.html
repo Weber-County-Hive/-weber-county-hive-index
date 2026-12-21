@@ -372,7 +372,7 @@
     </h1>
     <p class="hive-sub">Every investigation, docket, and interactive built by The Weber County Hive — one place to find any of it.</p>
     <p class="hive-sub" style="font-weight:700;margin-top:6px">The people's publication. We investigate what's best for the public as a whole, not any party or special interest.</p>
-    <div class="hl-dates">Posted Aug. 25, 2026 · Updated Nov. 24, 2026 · Call number HL 000.00</div>
+    <div class="hl-dates">Posted Aug. 25, 2026 · Updated Dec. 20, 2026 · Call number HL 000.00</div>
   </div>
 <div class="hl-ww"><div class="hl-where"><div class="hl-where-h"><div class="hl-lbl">WHERE</div><div class="pl">Utah — statewide, with Weber County at home</div></div><div class="hl-who"><div class="hl-who-h">WHO</div><ul><li><b>The Weber County Hive</b> — Weber County government, elections, money and development</li><li><b>Utah Hive Politics</b> — the statewide work: the Legislature, state boards and other counties</li><li><b>Every Hive project</b> — shelved below by subject; each card opens that project's own index</li><li><b>Readers</b> — <a href="tips.html">tips and comments we checked</a>; tipster names are never published</li><li><b>Our standards</b> — <a href="ethics.html">our code of ethics</a>: public records first, public corrections, and no money for coverage</li></ul></div></div></div>
 
@@ -383,6 +383,19 @@
     </div>
     <p style="text-align:center;margin:-22px auto 30px;font-family:'Inter',sans-serif;font-size:1rem"><a id="google-all" href="https://www.google.com/search?q=site%3Aweber-county-hive.github.io+OR+site%3Awebercountyhive-coder.github.io" target="_blank" rel="noopener" style="color:#8a6d1f;font-weight:600">Search every Hive page on Google &rarr;</a> <span style="color:#6b6455;font-size:.9rem">(Google can take a few weeks to add new pages)</span></p>
     <p id="hl-callhit" style="display:none;max-width:620px;margin:-28px auto 32px;font-family:'Inter',sans-serif;font-size:1rem;background:#faf7ef;border:1px solid #ddd6c4;border-left:5px solid #d4af37;border-radius:6px;padding:10px 14px"></p>
+    <!-- CATALOG SEARCH — added Dec. 20, 2026: every article, video, case-file page and graphic about the person, group or place searched -->
+    <section id="cat-hits" style="display:none;max-width:900px;margin:-14px auto 24px;font-family:'Inter',sans-serif;background:#fff;border:1px solid #ddd6c4;border-left:6px solid #1a1508;border-radius:8px;padding:16px 18px">
+      <h2 style="font:700 1.35rem/1.3 'Playfair Display',Georgia,serif;margin:0 0 4px;color:#1a1508">Articles and case files about <span id="cat-q"></span> <span id="cat-n" style="font:600 1rem 'Inter',sans-serif;color:#8a6d1f"></span></h2>
+      <p style="margin:0 0 12px;font-size:1rem;color:#4a4436">Everything the Hive has published where this is a subject, newest first. Pages that only mention it are in the last list.</p>
+      <div id="cat-groups"></div>
+    </section>
+    <!-- NAME SEARCH — added Dec. 20, 2026: a search also finds people and groups in the Hive Encyclopedia -->
+    <section id="enc-hits" style="display:none;max-width:900px;margin:-14px auto 34px;font-family:'Inter',sans-serif;background:#faf7ef;border:1px solid #ddd6c4;border-left:6px solid #d4af37;border-radius:8px;padding:16px 18px">
+      <h2 style="font:700 1.35rem/1.3 'Playfair Display',Georgia,serif;margin:0 0 4px;color:#1a1508">People and groups in the Hive Encyclopedia <span id="enc-hits-n" style="font:600 1rem 'Inter',sans-serif;color:#8a6d1f"></span></h2>
+      <p style="margin:0 0 10px;font-size:1rem;color:#4a4436">Tap a name to open its card: who they are connected to, and the records.</p>
+      <ul id="enc-hits-list" style="list-style:none;margin:0;padding:0;display:grid;gap:8px"></ul>
+      <button type="button" id="enc-hits-more" style="display:none;margin-top:10px;font:600 1rem 'Inter',sans-serif;background:#1a1508;color:#f2c94c;border:0;border-radius:6px;padding:8px 14px;cursor:pointer"></button>
+    </section>
 
     <!-- HIVE TOOLS NAVIGATION — added Dec 2026; original shelves and indices preserved -->
     <section id="explore-hive-tools" aria-labelledby="explore-hive-tools-title" style="max-width:900px;margin:0 auto 36px;padding:24px 22px;background:#14213D;color:#F5F1E6;border:2px solid #A9822F;border-radius:12px;box-shadow:0 5px 18px rgba(20,33,61,.12)">
@@ -675,5 +688,111 @@ window.addEventListener('load', callHit);
 <script src="hive-shelf.js?v=2"></script>
 
 <script data-goatcounter="https://weberhive.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+
+<!-- NAME SEARCH — added Dec. 20, 2026: names from the Hive Encyclopedia. Loads only when someone searches. -->
+<script>
+(function(){
+  var input=document.getElementById('hive-search'), box=document.getElementById('enc-hits'),
+      list=document.getElementById('enc-hits-list'), nEl=document.getElementById('enc-hits-n'),
+      more=document.getElementById('enc-hits-more'), SHOW=12, showAll=false, loading=false, hay=null;
+  var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};
+  function load(cb){
+    if(typeof ENC_NAMES!=='undefined'){cb();return;}
+    if(loading)return; loading=true;
+    var s=document.createElement('script'); s.src='encyclopedia-names.js?v=2'; s.onload=function(){cb();}; document.body.appendChild(s);
+  }
+  function draw(){
+    var q=input.value.trim().toLowerCase();
+    if(q.length<3){box.style.display='none';return;}
+    if(typeof ENC_NAMES==='undefined'){load(draw);return;}
+    if(!hay) hay=ENC_NAMES.map(function(e){return (e.n+' '+e.a+' '+e.c).toLowerCase();});
+    var words=q.split(/\s+/), hits=[];
+    ENC_NAMES.forEach(function(e,i){ if(words.every(function(w){return hay[i].indexOf(w)>-1;})) hits.push(e); });
+    if(!hits.length){box.style.display='none';return;}
+    hits.sort(function(a,b){var at=a.t==='person'?0:1, bt=b.t==='person'?0:1; var an=a.n.toLowerCase().indexOf(q)>-1?0:1, bn=b.n.toLowerCase().indexOf(q)>-1?0:1; return at-bt || an-bn || (b.p.length-a.p.length) || a.n.localeCompare(b.n);});
+    var shown=showAll?hits:hits.slice(0,SHOW);
+    list.innerHTML=shown.map(function(e){
+      var pages='';
+      return '<li style="background:#fff;border:1px solid #ddd6c4;border-radius:6px;padding:10px 12px">'
+        +'<a href="encyclopedia.html#'+encodeURIComponent(e.i)+'" style="text-decoration:none;color:#1a1508"><span style="font:700 1.15rem/1.3 \'Inter\',sans-serif">'+esc(e.n)+'</span></a>'
+        +(e.a?' <span style="color:#6b6455;font-size:.95rem">(also '+esc(e.a)+')</span>':'')
+        +' <span style="font:500 .85rem \'IBM Plex Mono\',monospace;color:#8a6d1f">'+esc(e.c)+'</span>'
+        +(e.w?'<br><span style="font-size:1rem;color:#4a4436">'+esc(e.w)+'</span>':'')
+        +'<br><a href="encyclopedia.html#'+encodeURIComponent(e.i)+'" style="font:600 .95rem \'Inter\',sans-serif;color:#8a6d1f;text-decoration:none">Open the card &rarr;</a>'
+        +pages+'</li>';
+    }).join('');
+    nEl.textContent='('+hits.length+')';
+    more.style.display=(!showAll && hits.length>SHOW)?'inline-block':'none';
+    more.textContent='Show all '+hits.length;
+    box.style.display='block';
+    var nr=document.getElementById('no-results'); if(nr) nr.style.display='none';
+  }
+  more.addEventListener('click',function(){showAll=true;draw();});
+  input.addEventListener('input',function(){showAll=false;draw();});
+  draw();
+})();
+</script>
+<!-- CATALOG SEARCH — added Dec. 20, 2026. Loads catalog-data.js only when someone searches. -->
+<script>
+(function(){
+  var input=document.getElementById('hive-search'), box=document.getElementById('cat-hits'),
+      groups=document.getElementById('cat-groups'), nEl=document.getElementById('cat-n'), qEl=document.getElementById('cat-q'),
+      loading=false, hayMain=null, hayAlso=null, open={};
+  var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};
+  var url=function(u){return u.replace(/^~\//,'https://weber-county-hive.github.io/').replace(/^\^\//,'https://webercountyhive-coder.github.io/').replace(/^\$\//,'https://webercountyhive.substack.com/p/');};
+  var MON=['Jan.','Feb.','March','April','May','June','July','Aug.','Sept.','Oct.','Nov.','Dec.'];
+  var day=function(d){if(!d)return '';var p=d.split('-');return MON[+p[1]-1]+' '+(+p[2])+', '+p[0];};
+  function load(cb){
+    if(typeof CAT!=='undefined'){cb();return;}
+    if(loading)return; loading=true;
+    var s=document.createElement('script'); s.src='catalog-data.js?v=1'; s.onload=function(){cb();}; document.body.appendChild(s);
+  }
+  function group(k){ if(k==='Article'||k==='Podcast')return 0; if(k==='Video')return 1; if(k==='Graphic')return 3; return 2; }
+  var NAMES=['Articles','Videos','Case files and research pages','Graphics','Also mentioned on'];
+  function row(r){
+    var k=CAT_KINDS[r[3]], tags=r[5].slice(0,6).map(function(i){return CAT_TAGS[i];});
+    if(k==='Graphic'){
+      return '<li style="background:#faf7ef;border:1px solid #ddd6c4;border-radius:6px;overflow:hidden;list-style:none"><a href="'+esc(url(r[1]))+'" target="_blank" rel="noopener"><img loading="lazy" src="'+esc(url(r[1]))+'" alt="'+esc(r[0])+'" style="width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#eee"></a>'
+        +'<div style="padding:8px 10px;font-size:.95rem;line-height:1.35"><b>'+esc(r[0])+'</b>'+(r[4]?'<br><a href="'+esc(url(r[4]))+'" style="color:#8a6d1f;font-weight:600;text-decoration:none">Read the story &rarr;</a>':'')+'</div></li>';
+    }
+    return '<li style="padding:8px 0;border-top:1px solid #eee5cf;list-style:none"><a href="'+esc(url(r[1]))+'" style="font:600 1.05rem/1.35 \'Inter\',sans-serif;color:#1d4e89">'+esc(r[0])+'</a>'
+      +'<br><span style="font-size:.9rem;color:#6b6455">'+esc(k==='Article'?'Substack article':k==='Podcast'?'Podcast':k==='Video'?'Video':k)+(r[2]?' &middot; '+day(r[2]):'')+'</span></li>';
+  }
+  function draw(){
+    var q=input.value.trim().toLowerCase();
+    if(q.length<3){box.style.display='none';return;}
+    if(typeof CAT==='undefined'){load(draw);return;}
+    if(!hayMain){
+      hayMain=CAT.map(function(r){return (r[0]+' | '+r[5].map(function(i){return CAT_TAGS[i];}).join(' | ')).toLowerCase();});
+      hayAlso=CAT.map(function(r){return r[6].map(function(i){return CAT_TAGS[i];}).join(' | ').toLowerCase();});
+    }
+    var words=q.split(/\s+/), G=[[],[],[],[],[]], seen={};
+    CAT.forEach(function(r,i){
+      var key=r[1]; if(seen[key])return;
+      if(words.every(function(w){return hayMain[i].indexOf(w)>-1;})){seen[key]=1;G[group(CAT_KINDS[r[3]])].push(r);}
+      else if(words.every(function(w){return hayAlso[i].indexOf(w)>-1;})){seen[key]=1;G[4].push(r);}
+    });
+    var main=G[0].length+G[1].length+G[2].length+G[3].length;
+    if(!main){box.style.display='none';return;}
+    qEl.textContent='\u201C'+input.value.trim()+'\u201D';
+    nEl.textContent='('+main+')';
+    groups.innerHTML=G.map(function(list,gi){
+      if(!list.length)return '';
+      var isAlso=gi===4, lim=open[gi]?list.length:(gi===3?6:8), shown=list.slice(0,lim);
+      var inner=gi===3?'<ul style="display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px;margin:8px 0 0;padding:0">'+shown.map(row).join('')+'</ul>'
+                      :'<ul style="margin:4px 0 0;padding:0">'+shown.map(row).join('')+'</ul>';
+      var moreBtn=list.length>lim?'<button type="button" data-g="'+gi+'" style="margin-top:8px;font:600 1rem \'Inter\',sans-serif;background:#1a1508;color:#f2c94c;border:0;border-radius:6px;padding:8px 14px;cursor:pointer">Show all '+list.length+'</button>':'';
+      var head='<h3 style="font:700 1.1rem \'Inter\',sans-serif;margin:16px 0 2px;color:#1a1508">'+NAMES[gi]+' <span style="color:#8a6d1f;font-weight:600">('+list.length+')</span></h3>';
+      if(isAlso) return '<details style="margin-top:16px"><summary style="cursor:pointer;font:700 1.1rem \'Inter\',sans-serif;color:#1a1508">Also mentioned on <span style="color:#8a6d1f;font-weight:600">('+list.length+')</span> &mdash; tap to open</summary>'+inner+moreBtn+'</details>';
+      return head+inner+moreBtn;
+    }).join('');
+    box.style.display='block';
+    var nr=document.getElementById('no-results'); if(nr) nr.style.display='none';
+  }
+  groups.addEventListener('click',function(ev){var b=ev.target.closest('button[data-g]'); if(!b)return; open[b.getAttribute('data-g')]=1; var d=b.closest('details'); draw(); if(d){var ds=groups.querySelectorAll('details'); ds.forEach(function(x){x.open=true;});}});
+  input.addEventListener('input',function(){open={};draw();});
+  draw();
+})();
+</script>
 </body>
 </html>
