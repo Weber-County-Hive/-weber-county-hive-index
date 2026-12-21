@@ -745,18 +745,27 @@ window.addEventListener('load', callHit);
   function load(cb){
     if(typeof CAT!=='undefined'){cb();return;}
     if(loading)return; loading=true;
-    var s=document.createElement('script'); s.src='catalog-data.js?v=1'; s.onload=function(){cb();}; document.body.appendChild(s);
+    var n=0, done=function(){if(++n===3)cb();}; ['catalog-data.js?v=2','story-media.js?v=1','story-media-box.js?v=1'].forEach(function(f){var s=document.createElement('script'); s.src=f; s.onload=done; document.body.appendChild(s);});
   }
   function group(k){ if(k==='Article'||k==='Podcast')return 0; if(k==='Video')return 1; if(k==='Graphic')return 3; return 2; }
   var NAMES=['Articles','Videos','Case files and research pages','Graphics','Also mentioned on'];
   function row(r){
     var k=CAT_KINDS[r[3]], tags=r[5].slice(0,6).map(function(i){return CAT_TAGS[i];});
     if(k==='Graphic'){
-      return '<li style="background:#faf7ef;border:1px solid #ddd6c4;border-radius:6px;overflow:hidden;list-style:none"><a href="'+esc(url(r[1]))+'" target="_blank" rel="noopener"><img loading="lazy" src="'+esc(url(r[1]))+'" alt="'+esc(r[0])+'" style="width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#eee"></a>'
+      return '<li style="background:#faf7ef;border:1px solid #ddd6c4;border-radius:6px;overflow:hidden;list-style:none"><a href="'+esc(url(r[1]))+'" target="_blank" rel="noopener"><img loading="lazy" src="'+esc(url(r[1]))+'" alt="'+esc(r[0])+'" style="width:100%;aspect-ratio:4/5;object-fit:contain;display:block;background:#eee"></a>'
         +'<div style="padding:8px 10px;font-size:.95rem;line-height:1.35"><b>'+esc(r[0])+'</b>'+(r[4]?'<br><a href="'+esc(url(r[4]))+'" style="color:#8a6d1f;font-weight:600;text-decoration:none">Read the story &rarr;</a>':'')+'</div></li>';
     }
-    return '<li style="padding:8px 0;border-top:1px solid #eee5cf;list-style:none"><a href="'+esc(url(r[1]))+'" style="font:600 1.05rem/1.35 \'Inter\',sans-serif;color:#1d4e89">'+esc(r[0])+'</a>'
-      +'<br><span style="font-size:.9rem;color:#6b6455">'+esc(k==='Article'?'Substack article':k==='Podcast'?'Podcast':k==='Video'?'Video':k)+(r[2]?' &middot; '+day(r[2]):'')+'</span></li>';
+    var media='', u=url(r[1]);
+    if(window.HiveMedia){
+      if(k==='Video'){
+        var slug=u.split('/p/')[1]||'', part=(window.STORY_MEDIA||[]).filter(function(st){return st.v.some(function(x){return x[1]===slug;});})[0];
+        if(part) media='<br><a href="'+esc(part.p[0])+'" style="font:600 .95rem \'Inter\',sans-serif;color:#8a6d1f;text-decoration:none">Part of: '+esc(part.t)+' &rarr;</a>';
+      } else {
+        media=window.HiveMedia.find(u).map(function(st){return '<details style="margin-top:6px"><summary style="cursor:pointer;font:600 1rem \'Inter\',sans-serif;color:#8a6d1f">&#9654; Watch and see: '+window.HiveMedia.label(st)+'</summary>'+window.HiveMedia.tiles(st)+'</details>';}).join('');
+      }
+    }
+    return '<li style="padding:8px 0;border-top:1px solid #eee5cf;list-style:none"><a href="'+esc(u)+'" style="font:600 1.05rem/1.35 \'Inter\',sans-serif;color:#1d4e89">'+esc(r[0])+'</a>'
+      +'<br><span style="font-size:.9rem;color:#6b6455">'+esc(k==='Article'?'Substack article':k==='Podcast'?'Podcast':k==='Video'?'Video':k)+(r[2]?' &middot; '+day(r[2]):'')+'</span>'+media+'</li>';
   }
   function draw(){
     var q=input.value.trim().toLowerCase();
