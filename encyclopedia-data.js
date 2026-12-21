@@ -2213,7 +2213,10 @@ const ENTRIES = [
     {to:"stephanie-russell", rel:"She is LMSA's manager and registered lobbyist; he sits on its board", rec:"West Weber PAC chain case file", url:R.wwPac}],
   pages:[{t:"Follow the Deed: The West Weber Network", u:R.wwNet}, {t:"Ogden City: 1781 Gibson Ave. and Lync", u:R.gibAve}, {t:"The Ledger: The West Weber PAC Chain", u:R.wwPac}, {t:"UIPA: Little Mountain Service Area", u:R.lmsa}] },
 { id:"stephanie-russell", call:"EN 100.108", type:"person", name:"Stephanie Sage Russell",
-  who:["Weber County Economic Development (& Government Affairs) Director; 2025 county pay $184,955.53 (UIPA case file).", "Also Little Mountain Service Area manager, and its registered lobbyist through her own DBA, Sage Development Group (registered Sept. 18, 2024; LMSA is her only client). Previously worked at the Northern Utah Economic Alliance."],
+  who:["Weber County Economic Development (& Government Affairs) Director; 2025 county pay $184,955.53 (UIPA case file).", "Also Little Mountain Service Area manager, and its registered lobbyist through her own DBA, Sage Development Group (registered Sept. 18, 2024; LMSA is her only client). Previously worked at the Northern Utah Economic Alliance.",
+    "Weber County pay (Transparent Utah, employee pay search, read Dec. 21, 2026): 2025: $184,955.53 total ($137,732.90 wages). 2024: $179,603.35. 2023: $168,460.22. 2022: $139,040.58. 2021: $26,027.23 (part year).",
+    "Little Mountain Service Area paid Sage Development Group $32,793.75 from 2023 to 2026 (Transparent Utah, vendor payments, read Dec. 21, 2026): 2023: $3,806.25. 2024: $4,893.75. 2025: $12,806.25. 2026: $11,287.50. The district files these payments as \"Other.\" Payments are listed from 2023; her lobbyist registration for LMSA is dated Sept. 18, 2024.",
+    "Transparent Utah does not say what these payments were for. Anyone can check: 1) search the name at transparent.utah.gov (Employee Pay Search and Vendor Payments Search); 2) search Little Mountain Service Area's meeting minutes on the Utah Public Notice Website (utah.gov/pmn); 3) ask the district for the contract and invoices with a GRAMA records request."],
   links:[
     {to:"wfedd", rel:"Member · Weber County Economic Development, Wasatch Front Economic Development District (WFEDD) Strategy Committee", date:"2026", rec:"WFEDD roster, as listed on our page", url:"https://weber-county-hive.github.io/committees/weber-hive-committee-wfrc-wfedd.html"},
     {to:"lmsa", rel:"Its only lobbying client (active)", rec:"State lobbyist register (our Oct. 27, 2026 copy)", url:R.lobby},
@@ -7448,7 +7451,7 @@ const ENTRIES = [
     {to:"utah-inland-port-authority", rel:"District under the West Weber Inland Port project area", rec:"UIPA case file", url:R.lmsa}],
   pages:[{t:"UIPA: Little Mountain Service Area", u:R.lmsa}, {t:"The Ledger: The West Weber PAC Chain", u:R.wwPac}] },
 { id:"sage-development-group", call:"EN 200.51", type:"org", name:"Sage Development Group",
-  who:["Assumed name (DBA) solely owned by Stephanie Sage Russell (Utah #12669662-0151); the business on her lobbyist registration for LMSA."],
+  who:["Assumed name (DBA) solely owned by Stephanie Sage Russell (Utah #12669662-0151); the business on her lobbyist registration for LMSA.", "Utah Division of Corporations: formed Jan. 24, 2022; status Active.", "Little Mountain Service Area paid it $32,793.75 from 2023 to 2026 (Transparent Utah, vendor payments, read Dec. 21, 2026; filed as \"Other\")."],
   links:[
     {to:"stephanie-russell", rel:"Sole owner", rec:"Utah Division of Corporations", url:R.wwPac},
     {to:"lmsa", rel:"Lobbying client", rec:"Utah lobbyist registration", url:R.lmsa}],
