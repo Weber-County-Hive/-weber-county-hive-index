@@ -5,7 +5,7 @@
 // pages: Hive pages where this entry appears.
 // To add someone: copy an entry, give it a new id and the next call number.
 
-const ENC_UPDATED = "Dec. 20, 2026";
+const ENC_UPDATED = "Dec. 21, 2026";
 
 const R = {
   dex:      "https://disclosures.utah.gov/Search/AdvancedSearch",
@@ -4561,7 +4561,11 @@ const ENTRIES = [
     {to:"christopher-crockett", rel:"Deputy: Christopher Crockett", rec:"Utah State Bar directory", url:"https://weber-county-hive.github.io/Unelected-Power/laura-warburton.html"}],
   pages:[{t:"Transparency: The At-Risk Checkbox", u:"https://weber-county-hive.github.io/Transparency/weber-hive-at-risk-checkbox.html"}, {t:"Candidates 2026: Weber County voter guide", u:"https://weber-county-hive.github.io/candidates2026/weber-2026-voter-guide.html"}] },
 { id:"christopher-crockett", call:"EN 100.368", type:"person", name:"Christopher Crockett",
-  who:["Weber County deputy attorney (Utah State Bar #13679). Said in 2022 the Mount Ogden PIDs could bond for up to $300 million over 40 years. Listed as a director of the Utah Counties Indemnity Pool."],
+  who:["Weber County deputy attorney (Utah State Bar #13679). Said in 2022 the Mount Ogden PIDs could bond for up to $300 million over 40 years. Listed as a director of the Utah Counties Indemnity Pool.",
+    "Weber County pay (Transparent Utah, employee pay search, read Dec. 21, 2026): Chief Civil Attorney since 2018. 2025: $183,411 wages + $77,390 benefits = $260,801. 2024: $251,509 total. 2019: $139,064 total. 2015 (County Attorney II): $71,019 total.",
+    "Also paid as a vendor by other public bodies (Transparent Utah, vendor payments, read Dec. 21, 2026): Bona Vista Water Improvement District paid \"Crockett, Christopher K.\" $116,455.59 from 2019 to 2026 ($31,080.59 in 2024; $23,656.25 in 2026). Bona Vista minutes list \"Chris Crockett, legal counsel.\" Roy City paid \"Crockett, Christopher K\" $1,512.50 (2024, 2026); Farr West City $1,437.50 (2024, 2025); Marriott-Slaterville City $2,937.50 (2023 to 2026). The Utah Counties Indemnity Pool, where he is listed as a director, shows small yearly payments to \"Christopher Crockett.\"",
+    "Rich County paid a \"Christopher Crockett\" (no middle initial) $1,000 a month from April 2025 ($9,000 in 2025, $3,000 in 2026, filed as \"Sundry\"), and Elwood Town paid a \"Christopher Crockett\" $3,750 on June 3, 2026 for \"Professional Services.\" The records do not show whether this is the same person.",
+    "Transparent Utah does not say what these payments were for (Bona Vista files each one only as \"Accounts payable\"). Anyone can check: 1) search the name at transparent.utah.gov (Employee Pay Search and Vendor Payments Search); 2) search each payer's meeting minutes for his name on the Utah Public Notice Website (utah.gov/pmn); 3) ask the payer for the contract and invoices with a GRAMA records request."],
   links:[
     {to:"mount-ogden-pids", rel:"Described their $300 million bonding authority at creation", date:"Nov. 2022", rec:"County Commission record, Nov. 2022", url:"https://weber-county-hive.github.io/PIDS-Utah/ogden-valley-boundary-exclusion.html"},
     {to:"chris-allred", rel:"Deputy in the County Attorney's Office", rec:"Utah State Bar directory", url:"https://weber-county-hive.github.io/Unelected-Power/laura-warburton.html"}],
