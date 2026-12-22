@@ -1,4 +1,5 @@
-/* Hive footer line: one slim line just above the Hive footer on every Hive page, on both GitHub accounts.
+/* Hive footer line: one slim line at the top of the Hive footer on every Hive page, on both GitHub accounts.
+   Also adds the mission line and the Send a tip / Tips we checked / See a mistake buttons to any page footer that doesn't have them yet.
    "Page last updated" (from the nightly site index) + "Search every Hive page" + "Browse every page, by shelf".
    Lives in the Hive library repo; each site loads it with one line, so a change here updates every page. */
 (function () {
@@ -16,7 +17,14 @@
     if (document.getElementById('hive-footer')) return;
     var st = document.createElement('style');
     st.textContent = '#hive-footer{background:#14213d;color:#f5f1e6;padding:16px 18px;font:600 1.05rem/1.6 Inter,Arial,sans-serif;text-align:center;border-top:1px solid #2c3e5c}' +
-      '#hive-footer a{color:#f2c94c;font-weight:700}#hive-footer .hf-sep{color:#8fa0b8;margin:0 8px}';
+      '#hive-footer a{color:#f2c94c;font-weight:700}#hive-footer .hf-sep{color:#8fa0b8;margin:0 8px}' +
+      '#hive-footer.hf-in{background:transparent;border-top:0;border-bottom:1px solid rgba(217,180,90,.35);margin:-26px -20px 22px}' +
+      '#hive-tips{text-align:center;padding:6px 18px 4px;font-family:Georgia,serif}' +
+      '#hive-tips .ht-line{color:#f5f1e6;font-size:17px;line-height:1.55;max-width:760px;margin:16px auto 0}' +
+      '#hive-tips .ht-btns{margin:16px 0 6px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}' +
+      '#hive-tips .ht-btn{display:inline-block;border:2px solid #D9B45A;background:#D9B45A;color:#14213D;font:700 17px Georgia,serif;padding:11px 20px;border-radius:6px;text-decoration:none}' +
+      '#hive-tips .ht-btn2{background:transparent;color:#D9B45A}' +
+      '#hive-tips .ht-small{font-size:14px;color:#c9b98f;margin:8px 0 0}';
     document.head.appendChild(st);
     var f = document.createElement('div');
     f.id = 'hive-footer';
@@ -29,9 +37,22 @@
       var q = box && box.value && box.value.trim();
       if (q) { e.preventDefault(); location.href = LIB + 'index.html?q=' + encodeURIComponent(q); }
     });
-    // sits just above the Hive footer when the page has one, so the bottom of every page stays in one piece
-    var foot = document.querySelector('.hb-foot') || document.querySelector('footer');
-    if (foot && foot.parentNode) foot.parentNode.insertBefore(f, foot); else document.body.appendChild(f);
+    // one footer: the line sits inside the top of the Hive footer when the page has one
+    var hb = document.querySelector('.hb-foot');
+    var foot = hb || document.querySelector('footer');
+    if (hb) { f.className = 'hf-in'; hb.insertBefore(f, hb.firstChild); }
+    else if (foot && foot.parentNode) foot.parentNode.insertBefore(f, foot);
+    else document.body.appendChild(f);
+    // same tip buttons on every page: add them only where the page doesn't already have them
+    if (!document.querySelector('.hb-tips')) {
+      var T = LIB + 'tips.html';
+      var box = document.createElement('div');
+      box.id = 'hive-tips';
+      box.innerHTML = (document.querySelector('.hb-line') ? '' : '<p class="ht-line">The Weber County Hive and Utah Hive Politics: the people\'s publication. We investigate what\'s best for the public as a whole, not for any party or special interest group. We report public records. You decide.</p>') +
+        '<p class="ht-btns"><a class="ht-btn" href="' + T + '#send">Send a tip</a><a class="ht-btn ht-btn2" href="' + T + '">Tips we checked</a><a class="ht-btn ht-btn2" href="' + T + '#send">See a mistake? Tell us</a></p>' +
+        '<p class="ht-small">We never name tipsters. When we correct a page, the fix and its date are shown on the page.</p>';
+      if (hb) hb.appendChild(box); else f.parentNode.insertBefore(box, f.nextSibling);
+    }
   }
   function start() {
     fetch(LIB + 'data/updated.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
