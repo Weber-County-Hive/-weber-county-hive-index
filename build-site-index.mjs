@@ -2,6 +2,7 @@
 //   data/site-index.json  one search across every Hive page (title, summary, words)
 //   data/whats-new.json   pages added or changed in the last 7 days
 //   data/updated.json     "Last updated" date for every page
+//   data/broken-links.json links between Hive pages that lead nowhere
 // Node 20, no packages. Runs in the -weber-county-hive-index repo's GitHub job.
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -60,6 +61,8 @@ const pages = [];
 const updated = {};
 const problems = [];
 const sitemapGaps = []; // pages a site's sitemap.xml leaves out, and sitemap entries with no page behind them
+const siteFiles = {};   // 'host/repo' -> every file in that repo, for the link check
+const pageLinks = [];   // links and pictures on every page, checked after all repos are read
 for (const entry of repos) {
   const [owner, name] = whose(entry);
   let dir;
@@ -81,6 +84,7 @@ for (const entry of repos) {
   const base = `${siteOf(owner)}/${name}/`.toLowerCase();
   const listed = new Set();
   const allFiles = new Set(git(dir, ['ls-tree', '-r', '--name-only', 'HEAD']).split('\n'));
+  siteFiles[`${owner.toLowerCase()}.github.io/${name.toLowerCase()}`] = allFiles;
   for (const m of sm.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)) {
     let u = m[1].split('#')[0].split('?')[0];
     if (!u.toLowerCase().startsWith(base)) continue;
@@ -96,6 +100,14 @@ for (const entry of repos) {
     if (sm && !forwarding && !listed.has(f)) sitemapGaps.push({ repo: entry, problem: 'page missing from sitemap', page: f });
     if (sm && forwarding && listed.has(f)) sitemapGaps.push({ repo: entry, problem: 'forwarding page listed in sitemap', page: f });
     if (forwarding) continue; // "this page has moved" forwarding pages stay up but aren't listed
+    const pageUrl = `${siteOf(owner)}/${name}/${f}`;
+    const seen = new Set();
+    for (const m of html.replace(/<!--[\s\S]*?-->/g, ' ').matchAll(/\s(href|src)\s*=\s*["']([^"']+)["']/gi)) {
+      const link = decode(m[2].trim());
+      if (!link || seen.has(link) || /^(#|mailto:|tel:|javascript:|data:|sms:|blob:|\{|\$)/i.test(link) || /\$\{|\{\{/.test(link)) continue;
+      seen.add(link);
+      pageLinks.push({ repo: entry, page: f, url: pageUrl, link });
+    }
     const p = readPage(html);
     const url = `${siteOf(owner)}/${name}/${f === 'index.html' ? '' : f}`;
     const up = last[f] || added[f] || null;
@@ -103,6 +115,25 @@ for (const entry of repos) {
     if (up) updated[key] = up.slice(0, 10);
     pages.push({ repo: owner === ORG ? name : `${owner}/${name}`, path: f, url, title: p.title || f, desc: p.desc, text: p.text, updated: up, added: added[f] || null });
   }
+}
+
+// link check: links and pictures that point at a Hive site (either GitHub account) but find no file there
+const HOSTS = new Set([`${ORG.toLowerCase()}.github.io`, 'webercountyhive-coder.github.io']);
+const brokenLinks = [];
+for (const { repo, page, url, link } of pageLinks) {
+  let u;
+  try { u = new URL(link, url); } catch { continue; }
+  const host = u.hostname.toLowerCase();
+  if (!/^https?:$/.test(u.protocol) || !HOSTS.has(host)) continue;
+  let parts;
+  try { parts = decodeURIComponent(u.pathname).split('/').filter(Boolean); } catch { continue; }
+  if (!parts.length) continue; // the main address forwards to the library
+  const files = siteFiles[`${host}/${parts[0].toLowerCase()}`];
+  if (!files) continue; // a repo outside the Hive list (or the main-address repo): not checked
+  let pth = parts.slice(1).join('/');
+  const tries = !pth ? ['index.html'] : u.pathname.endsWith('/') ? [pth + '/index.html'] : [pth, pth + '.html', pth + '/index.html'];
+  if (tries.some(t => files.has(t))) continue;
+  brokenLinks.push({ repo, page, url, link, problem: 'no file at ' + `${host}/${parts.join('/')}` });
 }
 
 pages.sort((a, b) => (b.updated || '').localeCompare(a.updated || ''));
@@ -118,5 +149,6 @@ writeFileSync('data/site-index.json', JSON.stringify({ built: stamp, count: page
 writeFileSync('data/whats-new.json', JSON.stringify({ built: stamp, since: WEEK_AGO.toISOString().slice(0, 10), items: whatsNew }, null, 1) + '\n');
 writeFileSync('data/sitemap-gaps.json', JSON.stringify({ built: stamp, count: sitemapGaps.length, gaps: sitemapGaps }, null, 1) + '\n');
 writeFileSync('data/updated.json', JSON.stringify({ built: stamp, pages: updated }) + '\n');
-console.log(`${repos.length} repos, ${pages.length} pages, ${whatsNew.length} new or changed this week, ${sitemapGaps.length} sitemap gaps`);
+writeFileSync('data/broken-links.json', JSON.stringify({ built: stamp, count: brokenLinks.length, checked: pageLinks.length, links: brokenLinks }, null, 1) + '\n');
+console.log(`${repos.length} repos, ${pages.length} pages, ${whatsNew.length} new or changed this week, ${sitemapGaps.length} sitemap gaps, ${brokenLinks.length} broken links of ${pageLinks.length} checked`);
 if (problems.length) console.log('Problems:\n' + problems.join('\n'));
