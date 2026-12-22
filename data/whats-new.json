@@ -1,7 +1,23 @@
 {
- "built": "2026-12-22T00:55:01.733Z",
+ "built": "2026-12-22T01:40:47.529Z",
  "since": "2026-12-15",
  "items": [
+  {
+   "repo": "-weber-county-hive-index",
+   "url": "https://weber-county-hive.github.io/-weber-county-hive-index/all-pages.html",
+   "title": "Every Hive Page, by Shelf | The Weber County Hive",
+   "desc": "Every page on every Hive site, sorted onto the same shelves as the Hive library: money and elections, people, the Legislature, land and water, oversight, history and the Hive",
+   "kind": "New",
+   "date": "2026-12-21T20:27:36-05:00"
+  },
+  {
+   "repo": "-weber-county-hive-index",
+   "url": "https://weber-county-hive.github.io/-weber-county-hive-index/",
+   "title": "The Weber County Hive — Master Index",
+   "desc": "",
+   "kind": "Updated",
+   "date": "2026-12-21T20:27:36-05:00"
+  },
   {
    "repo": "Transparency",
    "url": "https://weber-county-hive.github.io/Transparency/history-repeating-free-land-affordable-housing.html",
@@ -497,14 +513,6 @@
    "desc": "",
    "kind": "New",
    "date": "2026-12-21T11:26:25-05:00"
-  },
-  {
-   "repo": "-weber-county-hive-index",
-   "url": "https://weber-county-hive.github.io/-weber-county-hive-index/",
-   "title": "The Weber County Hive — Master Index",
-   "desc": "",
-   "kind": "Updated",
-   "date": "2026-12-21T11:10:38-05:00"
   },
   {
    "repo": "webercountyhive-coder/GOVERNMENT-IN-COURT",
