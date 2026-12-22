@@ -104,7 +104,7 @@ for (const entry of repos) {
     const seen = new Set();
     for (const m of html.replace(/<!--[\s\S]*?-->/g, ' ').matchAll(/\s(href|src)\s*=\s*["']([^"']+)["']/gi)) {
       const link = decode(m[2].trim());
-      if (!link || seen.has(link) || /^(#|mailto:|tel:|javascript:|data:|sms:|blob:|\{|\$)/i.test(link) || /\$\{|\{\{/.test(link)) continue;
+      if (!link || seen.has(link) || /^(#|mailto:|tel:|javascript:|data:|sms:|blob:|\{|\$)/i.test(link) || /\$\{|\{\{/.test(link) || /[{};]/.test(link)) continue;  // skip bits of script code that look like links
       seen.add(link);
       pageLinks.push({ repo: entry, page: f, url: pageUrl, link });
     }
