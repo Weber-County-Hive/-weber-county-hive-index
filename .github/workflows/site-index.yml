@@ -1,0 +1,26 @@
+name: Hive site index (nightly)
+# Reads every Hive site on both GitHub accounts and rebuilds:
+#   data/site-index.json (one search), data/whats-new.json (New this week), data/updated.json (Last updated)
+on:
+  schedule:
+    - cron: "17 9 * * *"   # about 2:17 AM Utah time
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Build the site index
+        run: node build-site-index.mjs
+      - name: Save the changes
+        run: |
+          git config user.name "hive-bot"
+          git config user.email "hive-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Nightly site index: search, New this week, Last updated"
+          git push
