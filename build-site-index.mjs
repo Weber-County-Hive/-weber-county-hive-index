@@ -59,6 +59,7 @@ function readPage(html) {
 const pages = [];
 const updated = {};
 const problems = [];
+const sitemapGaps = []; // pages a site's sitemap.xml leaves out, and sitemap entries with no page behind them
 for (const entry of repos) {
   const [owner, name] = whose(entry);
   let dir;
@@ -74,10 +75,27 @@ for (const entry of repos) {
     if (human && !last[m[2]]) last[m[2]] = when;
     if (m[1] === 'A') added[m[2]] = when;
   }
+  // sitemap check: what Google is told about vs what the site has
+  let sm = '';
+  try { sm = git(dir, ['show', 'HEAD:sitemap.xml']); } catch { sitemapGaps.push({ repo: entry, problem: 'no sitemap.xml' }); }
+  const base = `${siteOf(owner)}/${name}/`.toLowerCase();
+  const listed = new Set();
+  const allFiles = new Set(git(dir, ['ls-tree', '-r', '--name-only', 'HEAD']).split('\n'));
+  for (const m of sm.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)) {
+    let u = m[1].split('#')[0].split('?')[0];
+    if (!u.toLowerCase().startsWith(base)) continue;
+    let pth = decodeURIComponent(u.slice(base.length)) || 'index.html';
+    if (pth.endsWith('/')) pth += 'index.html';
+    listed.add(pth);
+    if (!allFiles.has(pth)) sitemapGaps.push({ repo: entry, problem: 'listed but no page', url: m[1] });
+  }
   for (const f of files) {
     let html = '';
     try { html = git(dir, ['show', `HEAD:${f}`]); } catch { problems.push(`${name}/${f}: could not read`); continue; }
-    if (/http-equiv=["']?refresh/i.test(html)) continue; // "this page has moved" forwarding pages stay up but aren't listed
+    const forwarding = /http-equiv=["']?refresh/i.test(html) || /<meta[^>]+name=["']robots["'][^>]+noindex/i.test(html);
+    if (sm && !forwarding && !listed.has(f)) sitemapGaps.push({ repo: entry, problem: 'page missing from sitemap', page: f });
+    if (sm && forwarding && listed.has(f)) sitemapGaps.push({ repo: entry, problem: 'forwarding page listed in sitemap', page: f });
+    if (forwarding) continue; // "this page has moved" forwarding pages stay up but aren't listed
     const p = readPage(html);
     const url = `${siteOf(owner)}/${name}/${f === 'index.html' ? '' : f}`;
     const up = last[f] || added[f] || null;
@@ -98,6 +116,7 @@ const stamp = NOW.toISOString();
 writeFileSync('data/site-index.json', JSON.stringify({ built: stamp, count: pages.length,
   pages: [...pages].sort((a, b) => a.url.localeCompare(b.url)).map(({ repo, url, title, desc, text, updated }) => ({ r: repo, u: url, t: title, d: desc, x: text, up: (updated || '').slice(0, 10) })) }));
 writeFileSync('data/whats-new.json', JSON.stringify({ built: stamp, since: WEEK_AGO.toISOString().slice(0, 10), items: whatsNew }, null, 1) + '\n');
+writeFileSync('data/sitemap-gaps.json', JSON.stringify({ built: stamp, count: sitemapGaps.length, gaps: sitemapGaps }, null, 1) + '\n');
 writeFileSync('data/updated.json', JSON.stringify({ built: stamp, pages: updated }) + '\n');
-console.log(`${repos.length} repos, ${pages.length} pages, ${whatsNew.length} new or changed this week`);
+console.log(`${repos.length} repos, ${pages.length} pages, ${whatsNew.length} new or changed this week, ${sitemapGaps.length} sitemap gaps`);
 if (problems.length) console.log('Problems:\n' + problems.join('\n'));
