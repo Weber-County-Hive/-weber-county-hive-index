@@ -396,7 +396,37 @@
       <ul id="enc-hits-list" style="list-style:none;margin:0;padding:0;display:grid;gap:8px"></ul>
       <button type="button" id="enc-hits-more" style="display:none;margin-top:10px;font:600 1rem 'Inter',sans-serif;background:#1a1508;color:#f2c94c;border:0;border-radius:6px;padding:8px 14px;cursor:pointer"></button>
     </section>
+    <!-- EVERY-PAGE SEARCH — added Dec. 21, 2026: the same search box also finds every page on every Hive site, grouped by shelf -->
+    <section id="page-hits" style="display:none;max-width:900px;margin:-14px auto 34px;font-family:'Inter',sans-serif;background:#fff;border:1px solid #ddd6c4;border-left:6px solid #1f4d6b;border-radius:8px;padding:16px 18px">
+      <h2 style="font:700 1.35rem/1.3 'Playfair Display',Georgia,serif;margin:0 0 4px;color:#1a1508">Every Hive page that mentions <span id="page-q"></span> <span id="page-n" style="font:600 1rem 'Inter',sans-serif;color:#8a6d1f"></span></h2>
+      <p style="margin:0 0 10px;color:#5b5850;font-size:1rem">Searches the words on every page of every Hive site. Updated every night.</p>
+      <div id="page-groups"></div>
+    </section>
 
+    <section id="start-here" style="max-width:900px;margin:0 auto 40px;background:#fff;border:2px solid #1a1508;border-top:6px solid #d4af37;border-radius:10px;padding:22px 24px">
+<div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:2px;color:#8a6d1f;text-transform:uppercase">New here? Start here</div>
+<h2 style="font-family:'Playfair Display',serif;font-size:1.7rem;margin:4px 0 6px">What do you want to know?</h2>
+<p style="font-size:1.05rem;margin:0 0 16px">Pick a door. Each one takes you to the right shelf, so you don't need to know any project names.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px">
+<a href="#shelf-people" style="display:block;text-decoration:none;color:#1a1508;background:#faf7ef;border:1px solid #ddd6c4;border-left:6px solid #3a4a2a;border-radius:8px;padding:14px 16px"><b style="font-size:1.15rem">Look up a person</b><br><span style="font-size:.95rem">Lawmakers, county officials, and the families and firms connected to them</span></a>
+<a href="#shelf-money" style="display:block;text-decoration:none;color:#1a1508;background:#faf7ef;border:1px solid #ddd6c4;border-left:6px solid #5c2e5c;border-radius:8px;padding:14px 16px"><b style="font-size:1.15rem">Follow the money</b><br><span style="font-size:.95rem">Who paid which candidate or PAC, and where the money went</span></a>
+<a href="#shelf-land" style="display:block;text-decoration:none;color:#1a1508;background:#faf7ef;border:1px solid #ddd6c4;border-left:6px solid #1f4d6b;border-radius:8px;padding:14px 16px"><b style="font-size:1.15rem">What's being built near me</b><br><span style="font-size:.95rem">Developments, PIDs, water and land deals</span></a>
+<a href="#shelf-legislature" style="display:block;text-decoration:none;color:#1a1508;background:#faf7ef;border:1px solid #ddd6c4;border-left:6px solid #1f4d2f;border-radius:8px;padding:14px 16px"><b style="font-size:1.15rem">What the Legislature did</b><br><span style="font-size:.95rem">Bills, votes, committees and taxes</span></a>
+<a href="#shelf-history" style="display:block;text-decoration:none;color:#1a1508;background:#faf7ef;border:1px solid #ddd6c4;border-left:6px solid #115e59;border-radius:8px;padding:14px 16px"><b style="font-size:1.15rem">How we got here</b><br><span style="font-size:.95rem">The history behind today's decisions, and how we traced each case</span></a>
+</div></section>
+
+
+<section class="latest" id="latest">
+      <div class="shelf-head"><h2>New this week</h2><span class="shelf-note" id="wn-note">PAGES ADDED IN THE LAST 7 DAYS</span></div>
+      <div id="wn-box"><p style="font-family:'Inter',sans-serif;font-size:1.05rem;color:var(--ink-dim)">Loading this week's pages&hellip;</p></div>
+      <details class="latest-all" id="wn-updated" style="display:none"><summary>Also updated this week (<span id="wn-updated-n"></span> pages)</summary>
+        <div id="wn-updated-list"></div>
+      </details>
+      <details class="latest-all" id="latest-all"><summary>All featured case files, newest first (<span id="latest-more-n"></span>)</summary>
+        <div class="latest-grid" id="latest-grid"></div>
+        <div class="latest-grid" id="latest-grid-more" style="margin-top:12px"></div>
+      </details>
+    </section>
     <!-- HIVE TOOLS NAVIGATION — added Dec 2026; original shelves and indices preserved -->
     <section id="explore-hive-tools" aria-labelledby="explore-hive-tools-title" style="max-width:900px;margin:0 auto 36px;padding:24px 22px;background:#14213D;color:#F5F1E6;border:2px solid #A9822F;border-radius:12px;box-shadow:0 5px 18px rgba(20,33,61,.12)">
       <div style="font:600 11px 'IBM Plex Mono',monospace;letter-spacing:.13em;text-transform:uppercase;color:#D9C9A3;margin-bottom:8px">Utah Hive Politics · Quick access</div>
@@ -406,7 +436,8 @@
         <a href="https://weber-county-hive.github.io/utah-maps/" style="display:flex;gap:12px;align-items:flex-start;min-height:80px;padding:15px 13px;background:#F5F1E6;color:#14213D;border-radius:8px;text-decoration:none;border:1px solid #D9C9A3" aria-label="Open Interactive Utah Maps"><span aria-hidden="true" style="font:26px/1 'Source Serif 4',serif;color:#A9822F;min-width:26px;text-align:center">⌖</span><span style="display:block"><strong style="display:block;font:700 15px/1.25 'Inter',Arial,sans-serif;color:#14213D">Interactive Utah Maps ↗</strong><span style="display:block;margin-top:5px;font:14px/1.35 'Source Serif 4',Georgia,serif;color:#38465C">Browse the existing statewide map directory.</span></span></a>
         <a href="https://weber-county-hive.github.io/graphics/" style="display:flex;gap:12px;align-items:flex-start;min-height:80px;padding:15px 13px;background:#F5F1E6;color:#14213D;border-radius:8px;text-decoration:none;border:1px solid #D9C9A3" aria-label="Open Hive Graphics Library"><span aria-hidden="true" style="font:26px/1 'Source Serif 4',serif;color:#A9822F;min-width:26px;text-align:center">▧</span><span style="display:block"><strong style="display:block;font:700 15px/1.25 'Inter',Arial,sans-serif;color:#14213D">Hive Graphics Library ↗</strong><span style="display:block;margin-top:5px;font:14px/1.35 'Source Serif 4',Georgia,serif;color:#38465C">Find the visual explainers and reporting graphics.</span></span></a>
         <a href="https://webercountyhive-coder.github.io/Utah-Data-Center-Watch/hive-research-library.html" style="display:flex;gap:12px;align-items:flex-start;min-height:80px;padding:15px 13px;background:#F5F1E6;color:#14213D;border-radius:8px;text-decoration:none;border:1px solid #D9C9A3" aria-label="Open Research Library"><span aria-hidden="true" style="font:26px/1 'Source Serif 4',serif;color:#A9822F;min-width:26px;text-align:center">▤</span><span style="display:block"><strong style="display:block;font:700 15px/1.25 'Inter',Arial,sans-serif;color:#14213D">Research Library ↗</strong><span style="display:block;margin-top:5px;font:14px/1.35 'Source Serif 4',Georgia,serif;color:#38465C">Search articles, case files, people, companies and projects.</span></span></a>
-        <a href="https://webercountyhive-coder.github.io/utah-public-meetings/" style="display:flex;gap:12px;align-items:flex-start;min-height:80px;padding:15px 13px;background:#F5F1E6;color:#14213D;border-radius:8px;text-decoration:none;border:1px solid #D9C9A3" aria-label="Open Public Meetings"><span aria-hidden="true" style="font:26px/1 'Source Serif 4',serif;color:#A9822F;min-width:26px;text-align:center">▦</span><span style="display:block"><strong style="display:block;font:700 15px/1.25 'Inter',Arial,sans-serif;color:#14213D">Public Meetings ↗</strong><span style="display:block;margin-top:5px;font:14px/1.35 'Source Serif 4',Georgia,serif;color:#38465C">Find meeting notices, agendas and related research.</span></span></a>
+        <a href="https://weber-county-hive.github.io/community-calendar/meetings.html" style="display:flex;gap:12px;align-items:flex-start;min-height:80px;padding:15px 13px;background:#F5F1E6;color:#14213D;border-radius:8px;text-decoration:none;border:1px solid #D9C9A3" aria-label="Open Public Meetings"><span aria-hidden="true" style="font:26px/1 'Source Serif 4',serif;color:#A9822F;min-width:26px;text-align:center">▦</span><span style="display:block"><strong style="display:block;font:700 15px/1.25 'Inter',Arial,sans-serif;color:#14213D">Public Meetings ↗</strong><span style="display:block;margin-top:5px;font:14px/1.35 'Source Serif 4',Georgia,serif;color:#38465C">Every Weber County and state meeting: search by town, add one to your calendar, or subscribe.</span></span></a>
+        <a href="https://weber-county-hive.github.io/Bill-Tracker/bill-watch.html" style="display:flex;gap:12px;align-items:flex-start;min-height:80px;padding:15px 13px;background:#F5F1E6;color:#14213D;border-radius:8px;text-decoration:none;border:1px solid #D9C9A3" aria-label="Open 2027 Bill Watch"><span aria-hidden="true" style="font:26px/1 'Source Serif 4',serif;color:#A9822F;min-width:26px;text-align:center">§</span><span style="display:block"><strong style="display:block;font:700 15px/1.25 'Inter',Arial,sans-serif;color:#14213D">2027 Bill Watch ↗</strong><span style="display:block;margin-top:5px;font:14px/1.35 'Source Serif 4',Georgia,serif;color:#38465C">The bills we watch: numbers, hearings and votes, checked every hour.</span></span></a>
         <a href="https://webercountyhive-coder.github.io/Utah-Data-Center-Watch/related.html" style="display:flex;gap:12px;align-items:flex-start;min-height:80px;padding:15px 13px;background:#F5F1E6;color:#14213D;border-radius:8px;text-decoration:none;border:1px solid #D9C9A3" aria-label="Open Connected Investigations"><span aria-hidden="true" style="font:26px/1 'Source Serif 4',serif;color:#A9822F;min-width:26px;text-align:center">⟷</span><span style="display:block"><strong style="display:block;font:700 15px/1.25 'Inter',Arial,sans-serif;color:#14213D">Connected Investigations ↗</strong><span style="display:block;margin-top:5px;font:14px/1.35 'Source Serif 4',Georgia,serif;color:#38465C">Follow relationships between reports and source records.</span></span></a>
         <a href="https://webercountyhive-coder.github.io/Utah-Data-Center-Watch/requests.html" style="display:flex;gap:12px;align-items:flex-start;min-height:80px;padding:15px 13px;background:#F5F1E6;color:#14213D;border-radius:8px;text-decoration:none;border:1px solid #D9C9A3" aria-label="Open Records & Requests"><span aria-hidden="true" style="font:26px/1 'Source Serif 4',serif;color:#A9822F;min-width:26px;text-align:center">☷</span><span style="display:block"><strong style="display:block;font:700 15px/1.25 'Inter',Arial,sans-serif;color:#14213D">Records & Requests ↗</strong><span style="display:block;margin-top:5px;font:14px/1.35 'Source Serif 4',Georgia,serif;color:#38465C">Explore source records and public-record request resources.</span></span></a>
         <a href="https://weber-county-hive.github.io/developments/" style="display:flex;gap:12px;align-items:flex-start;min-height:80px;padding:15px 13px;background:#F5F1E6;color:#14213D;border-radius:8px;text-decoration:none;border:1px solid #D9C9A3" aria-label="Open Weber Developments Map"><span aria-hidden="true" style="font:26px/1 'Source Serif 4',serif;color:#A9822F;min-width:26px;text-align:center">◇</span><span style="display:block"><strong style="display:block;font:700 15px/1.25 'Inter',Arial,sans-serif;color:#14213D">Weber Developments Map ↗</strong><span style="display:block;margin-top:5px;font:14px/1.35 'Source Serif 4',Georgia,serif;color:#38465C">Explore land developments and financing-district research.</span></span></a>
@@ -422,34 +453,6 @@
       <p style="font:13px/1.45 'Source Serif 4',Georgia,serif;color:#D9C9A3;margin:16px 0 0">All existing project sections remain accessible below. These tools are additional entry points, not replacements.</p>
     </section>
 
-    <section id="start-here" style="max-width:900px;margin:0 auto 40px;background:#fff;border:2px solid #1a1508;border-top:6px solid #d4af37;border-radius:10px;padding:22px 24px">
-<div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:2px;color:#8a6d1f;text-transform:uppercase">New here? Start here</div>
-<h2 style="font-family:'Playfair Display',serif;font-size:1.7rem;margin:4px 0 6px">What do you want to know?</h2>
-<p style="font-size:1.05rem;margin:0 0 16px">Pick a door. Each one takes you to the right shelf, so you don't need to know any project names.</p>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px">
-<a href="#shelf-people" style="display:block;text-decoration:none;color:#1a1508;background:#faf7ef;border:1px solid #ddd6c4;border-left:6px solid #3a4a2a;border-radius:8px;padding:14px 16px"><b style="font-size:1.15rem">Look up a person</b><br><span style="font-size:.95rem">Lawmakers, county officials, and the families and firms connected to them</span></a>
-<a href="#shelf-money" style="display:block;text-decoration:none;color:#1a1508;background:#faf7ef;border:1px solid #ddd6c4;border-left:6px solid #5c2e5c;border-radius:8px;padding:14px 16px"><b style="font-size:1.15rem">Follow the money</b><br><span style="font-size:.95rem">Who paid which candidate or PAC, and where the money went</span></a>
-<a href="#shelf-land" style="display:block;text-decoration:none;color:#1a1508;background:#faf7ef;border:1px solid #ddd6c4;border-left:6px solid #1f4d6b;border-radius:8px;padding:14px 16px"><b style="font-size:1.15rem">What's being built near me</b><br><span style="font-size:.95rem">Developments, PIDs, water and land deals</span></a>
-<a href="#shelf-legislature" style="display:block;text-decoration:none;color:#1a1508;background:#faf7ef;border:1px solid #ddd6c4;border-left:6px solid #1f4d2f;border-radius:8px;padding:14px 16px"><b style="font-size:1.15rem">What the Legislature did</b><br><span style="font-size:.95rem">Bills, votes, committees and taxes</span></a>
-<a href="#shelf-history" style="display:block;text-decoration:none;color:#1a1508;background:#faf7ef;border:1px solid #ddd6c4;border-left:6px solid #115e59;border-radius:8px;padding:14px 16px"><b style="font-size:1.15rem">How we got here</b><br><span style="font-size:.95rem">The history behind today's decisions, and how we traced each case</span></a>
-</div></section>
-
-<section class="latest" id="latest">
-      <div class="shelf-head"><h2>Latest case files</h2><span class="shelf-note">NEWEST FIRST</span></div>
-      <div class="latest-grid" id="latest-grid"></div>
-      <details class="latest-all" id="latest-all"><summary>See all case files, newest first (<span id="latest-more-n"></span> more)</summary>
-        <div class="latest-grid" id="latest-grid-more"></div>
-      </details>
-    </section>
-
-    <!-- HIVE RESEARCH LIBRARY: additional page; existing Master Index retained -->
-    <section aria-label="Open the Hive Research Library" style="max-width:900px;margin:0 auto 36px;padding:24px;background:#14213D;border:2px solid #A9822F;border-radius:10px;color:#F5F1E6;box-shadow:0 5px 16px rgba(20,33,61,.14)">
-      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#D9C9A3;margin-bottom:8px">UTAH HIVE POLITICS &middot; RESEARCH DIRECTORY</div>
-      <h2 style="font-family:'Playfair Display',Georgia,serif;font-size:clamp(22px,4vw,30px);line-height:1.2;margin:0 0 10px;color:#fff">Explore the Hive Research Library</h2>
-      <p style="font-family:'Source Serif 4',Georgia,serif;font-size:17px;line-height:1.5;margin:0 0 17px;color:#EDE7D8">Explore eight collections and find published articles, case files, companies, officials, and public-records research across the Hive. Mobile-friendly browsing and search.</p>
-      <a href="https://webercountyhive-coder.github.io/Utah-Data-Center-Watch/hive-research-library.html" style="display:inline-block;background:#D9C9A3;color:#14213D;padding:13px 20px;border-radius:6px;font:700 14px 'Inter',sans-serif;text-decoration:none;min-height:46px">Open the Research Library &#8599;</a>
-      <p style="margin:14px 0 0;color:#D9C9A3;font-family:'Source Serif 4',Georgia,serif;font-size:14px">The original Master Index and all existing project links remain available below.</p>
-    </section>
 
     <div class="intro">
       <h2>Browse by project</h2>
@@ -527,9 +530,8 @@ const latestCards = (typeof LATEST !== 'undefined' ? LATEST : []).map((e, i) => 
   (i < LATEST_SHOW ? latestGrid : latestMore).appendChild(a);
   return a;
 });
-document.getElementById('latest-more-n').textContent = Math.max(0, latestCards.length - LATEST_SHOW);
-if (latestCards.length <= LATEST_SHOW) document.getElementById('latest-all').style.display = 'none';
-if (!latestCards.length) document.getElementById('latest').style.display = 'none';
+document.getElementById('latest-more-n').textContent = latestCards.length;
+
 
 // Shelves
 const shelvesEl = document.getElementById('shelves');
@@ -605,8 +607,8 @@ function runSearch(){
     s.style.display = [...s.querySelectorAll('.card')].some(c => c.style.display !== 'none') ? '' : 'none';
   });
   const latestVisible = latestCards.some(c => c.style.display !== 'none');
-  document.getElementById('latest').style.display = latestVisible ? '' : 'none';
-  if (q && latestCards.slice(LATEST_SHOW).some(c => c.style.display !== 'none')) document.getElementById('latest-all').open = true;
+  document.getElementById('latest').style.display = (latestVisible || !q) ? '' : 'none';
+  document.getElementById('latest-all').open = !!(q && latestVisible);
   document.getElementById('no-results').style.display = shown ? 'none' : 'block';
   countEl.textContent = q ? shown + ' match' + (shown === 1 ? '' : 'es') : (REPOS.length + ' projects');
 }
@@ -803,5 +805,146 @@ window.addEventListener('load', callHit);
   draw();
 })();
 </script>
+<style>
+  /* Explore Hive Tools fold-out: arrow inside the box instead of a stray "0." hanging off the edge */
+  #explore-hive-tools details>summary{list-style:none!important;padding:13px 14px!important;font-size:17px!important}
+  #explore-hive-tools details>summary::-webkit-details-marker{display:none}
+  #explore-hive-tools details>summary::before{content:"\25B8";display:inline-block;width:1.2em;color:#D9C9A3}
+  #explore-hive-tools details[open]>summary::before{content:"\25BE"}
+  /* New this week + every-page search (added Dec. 21, 2026) — big, plain text for older readers */
+  .wn-group{margin:0 0 22px}
+  .wn-group h3{font:700 1.25rem/1.3 'Playfair Display',Georgia,serif;color:#1a1508;margin:0 0 8px;padding-left:10px;border-left:6px solid var(--gold)}
+  .wn-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+  .wn-list a{display:block;text-decoration:none;color:#1a1508;background:#faf7ef;border:1px solid #ddd6c4;border-radius:8px;padding:12px 14px}
+  .wn-list a:hover{border-color:var(--gold)}
+  .wn-t{display:block;font:700 1.12rem/1.35 'Source Serif 4',Georgia,serif}
+  .wn-m{display:block;margin-top:4px;font:500 .95rem/1.3 'Inter',sans-serif;color:#6b5a2a}
+  .wn-tag{display:inline-block;font:700 .8rem 'Inter',sans-serif;letter-spacing:.5px;text-transform:uppercase;background:#1a1508;color:#f2c94c;border-radius:4px;padding:2px 7px;margin-right:6px}
+  #wn-updated-list .wn-group h3{font-size:1.1rem}
+  .ph-group{border-top:1px solid #ece5d3;padding:12px 0 6px}
+  .ph-group:first-child{border-top:0}
+  .ph-group h3{font:700 1.15rem/1.3 'Inter',sans-serif;color:#1a1508;margin:0 0 6px}
+  .ph-group h3 small{font-weight:500;color:#8a6d1f;font-size:.95rem}
+  .ph-item{display:block;text-decoration:none;color:#1a1508;padding:8px 0}
+  .ph-item b{display:block;font:700 1.08rem/1.35 'Source Serif 4',Georgia,serif;color:#1f4d6b}
+  .ph-item span{display:block;font:1rem/1.45 'Source Serif 4',Georgia,serif;color:#3d3a33}
+  .ph-item mark{background:#f6e2a4;color:inherit;padding:0 1px}
+  .ph-more{margin:4px 0 6px;font:600 1rem 'Inter',sans-serif;background:#1a1508;color:#f2c94c;border:0;border-radius:6px;padding:8px 14px;cursor:pointer}
+</style>
+<script>
+/* NEW THIS WEEK + EVERY-PAGE SEARCH — added Dec. 21, 2026.
+   Reads data/whats-new.json and data/site-index.json, which a GitHub job rebuilds every night
+   from every Hive site (both GitHub accounts). Pages are grouped by the same shelves as below. */
+(function(){
+  var esc = function(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); };
+  var PRE = window.HIVE_PREVIEW_DATA || null;           // used only by the preview file
+  var get = function(name){ return PRE ? Promise.resolve(PRE[name]) : fetch('data/' + name + '.json', {cache:'no-cache'}).then(function(r){ if(!r.ok) throw r.status; return r.json(); }); };
+
+  // which shelf and project name a page belongs to, from the same list the shelves use
+  var PROJ = {};
+  var keyOf = function(url){ try { var u = new URL(url); return u.hostname.toLowerCase() + '/' + u.pathname.split('/').filter(Boolean)[0]; } catch(e){ return ''; } };
+  try { (typeof REPOS !== 'undefined' ? REPOS : []).forEach(function(r){ PROJ[keyOf(r.url)] = { title: r.title, group: r.group || 'oversight' }; }); } catch(e){}
+  [['weber-county-hive.github.io/-weber-county-hive-index','The Hive Library','hive'],
+   ['webercountyhive-coder.github.io/Utah-Data-Center-Watch','Utah Data Center Watch','land'],
+   ['webercountyhive-coder.github.io/utah-public-meetings','Public Meetings (older site)','hive']
+  ].forEach(function(x){ if(!PROJ[x[0]]) PROJ[x[0]] = { title: x[1], group: x[2] }; });
+  var SH = (typeof SHELVES !== 'undefined' ? SHELVES : []);
+  var shelfTitle = function(k){ for (var i=0;i<SH.length;i++) if (SH[i].key===k) return SH[i].title; return 'More from the Hive'; };
+  var shelfOrder = function(k){ for (var i=0;i<SH.length;i++) if (SH[i].key===k) return i; return 99; };
+  var projOf = function(url, repo){ return PROJ[keyOf(url)] || { title: String(repo||'').replace(/^.*\//,'').replace(/^-/,'').replace(/[-_]+/g,' '), group: 'hive' }; };
+
+  // page titles carry the site name at the end ("... | The Weber County Hive"); readers don't need it twice
+  var BRAND = /(weber county hive|utah hive politics|the ledger|legislative docket|community calendar|unelected power|ogden city|hive library|the hive)\s*$/i;
+  var cleanTitle = function(t){ t = String(t||''); for (var k=0;k<3;k++){ var m = t.match(/^(.*\S)\s+[|—–-]\s+([^|—–]+)$/); if (m && (BRAND.test(m[2]) || m[2].length < 28)) t = m[1]; else break; } return t; };
+  var MON = ['Jan.','Feb.','March','April','May','June','July','Aug.','Sept.','Oct.','Nov.','Dec.'];
+  var day = function(iso){ if(!iso) return ''; var d = new Date(iso); return isNaN(d) ? '' : MON[d.getMonth()] + ' ' + d.getDate(); };
+
+  var groupBy = function(items){
+    var g = {};
+    items.forEach(function(it){ var p = projOf(it.url, it.repo); (g[p.group] = g[p.group] || []).push({ it: it, p: p }); });
+    return Object.keys(g).sort(function(a,b){ return shelfOrder(a)-shelfOrder(b); }).map(function(k){ return { key:k, title: shelfTitle(k), rows: g[k] }; });
+  };
+  var listHtml = function(groups, tag){
+    return groups.map(function(gr){
+      return '<div class="wn-group"><h3>' + esc(gr.title) + '</h3><ul class="wn-list">' + gr.rows.map(function(r){
+        return '<li><a href="' + esc(r.it.url) + '"><span class="wn-t">' + (tag ? '<span class="wn-tag">' + tag + '</span>' : '') + esc(cleanTitle(r.it.title)) + '</span><span class="wn-m">' + esc(r.p.title) + ' &middot; ' + day(r.it.date) + '</span></a></li>';
+      }).join('') + '</ul></div>';
+    }).join('');
+  };
+
+  // ---- New this week ----
+  var box = document.getElementById('wn-box');
+  get('whats-new').then(function(d){
+    var items = (d && d.items) || [];
+    var fresh = items.filter(function(i){ return i.kind === 'New'; });
+    var upd = items.filter(function(i){ return i.kind !== 'New'; });
+    // newest 6 show; the rest of this week's new pages wait in a closed fold, grouped by shelf
+    var SHOW_NEW = 6, top = fresh.slice(0, SHOW_NEW), rest = fresh.slice(SHOW_NEW);
+    box.innerHTML = !fresh.length
+      ? '<p style="font-family:\'Inter\',sans-serif;font-size:1.05rem">No new pages in the last 7 days. Updated pages are listed below.</p>'
+      : '<ul class="wn-list">' + top.map(function(it){ var p = projOf(it.url, it.repo);
+          return '<li><a href="' + esc(it.url) + '"><span class="wn-t"><span class="wn-tag">New</span>' + esc(cleanTitle(it.title)) + '</span><span class="wn-m">' + esc(p.title) + ' &middot; ' + esc(shelfTitle(p.group)) + ' &middot; ' + day(it.date) + '</span></a></li>'; }).join('') + '</ul>'
+        + (rest.length ? '<details class="latest-all" style="margin-top:14px"><summary>See ' + rest.length + ' more new page' + (rest.length===1?'':'s') + ' from this week</summary>' + listHtml(groupBy(rest), 'New') + '</details>' : '');
+    var note = document.getElementById('wn-note');
+    if (note) note.textContent = fresh.length + ' NEW PAGE' + (fresh.length===1?'':'S') + ' IN THE LAST 7 DAYS · CHECKED EVERY NIGHT';
+    if (upd.length){
+      document.getElementById('wn-updated-n').textContent = upd.length;
+      document.getElementById('wn-updated-list').innerHTML = listHtml(groupBy(upd), '');
+      document.getElementById('wn-updated').style.display = '';
+    }
+  }).catch(function(){ box.innerHTML = ''; });
+
+  // ---- Every-page search (same search box) ----
+  var input = document.getElementById('hive-search'); if (!input) return;
+  var sec = document.getElementById('page-hits'), groupsEl = document.getElementById('page-groups');
+  var idx = null, loading = null, timer = null, SHOW_PAGES = 3, SHOW_GROUPS = 8;
+  var load = function(){ if (!loading) loading = get('site-index').then(function(d){ idx = (d && d.pages || []).map(function(p){ p.h = (p.t + ' ' + p.d + ' ' + p.x).toLowerCase(); p.tl = String(p.t).toLowerCase(); return p; }); }).catch(function(){ idx = []; }); return loading; };
+  var snippet = function(p, words){
+    var x = p.d && p.d.length > 60 && words.some(function(w){ return p.d.toLowerCase().indexOf(w) > -1; }) ? p.d : p.x || p.d || '';
+    var lx = x.toLowerCase(), at = -1;
+    words.forEach(function(w){ var i = lx.indexOf(w); if (i > -1 && (at < 0 || i < at)) at = i; });
+    var s = Math.max(0, at - 70), part = x.slice(s, s + 220);
+    var h = esc((s ? '…' : '') + part + (s + 220 < x.length ? '…' : ''));
+    words.forEach(function(w){ if (w.length > 1) h = h.replace(new RegExp('(' + w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&') + ')', 'gi'), '<mark>$1</mark>'); });
+    return h;
+  };
+  var draw = function(){
+    var q = input.value.trim(), lq = q.toLowerCase();
+    var wbox = document.getElementById('wn-box'), wup = document.getElementById('wn-updated');
+    if (wbox) wbox.style.display = q ? 'none' : '';
+    if (wup && wup.querySelector('#wn-updated-list').innerHTML) wup.style.display = q ? 'none' : '';
+    if (lq.length < 3){ sec.style.display = 'none'; return; }
+    load().then(function(){
+      if (input.value.trim().toLowerCase() !== lq) return;
+      var words = lq.split(/\s+/).filter(Boolean);
+      var hits = idx.filter(function(p){ return words.every(function(w){ return p.h.indexOf(w) > -1; }); });
+      hits.forEach(function(p){ p.s = (p.tl.indexOf(lq) > -1 ? 50 : 0) + words.reduce(function(a,w){ return a + (p.tl.indexOf(w) > -1 ? 10 : 0) + (String(p.d).toLowerCase().indexOf(w) > -1 ? 3 : 0); }, 0) + (p.up || '').localeCompare('2000') * 0; });
+      hits.sort(function(a,b){ return b.s - a.s || String(b.up).localeCompare(String(a.up)); });
+      var byProj = {}, order = [];
+      hits.forEach(function(p){ var pr = projOf(p.u, p.r); if (!byProj[pr.title]){ byProj[pr.title] = { p: pr, rows: [] }; order.push(pr.title); } byProj[pr.title].rows.push(p); });
+      document.getElementById('page-q').textContent = '“' + q + '”';
+      document.getElementById('page-n').textContent = hits.length ? '(' + hits.length + ' page' + (hits.length===1?'':'s') + ' on ' + order.length + ' site' + (order.length===1?'':'s') + ')' : '';
+      if (!hits.length){ groupsEl.innerHTML = '<p style="font-size:1.05rem">No page uses those words. Try one word, or a last name.</p>'; sec.style.display = ''; return; }
+      groupsEl.innerHTML = order.map(function(t, gi){
+        var g = byProj[t];
+        return '<div class="ph-group"' + (gi >= SHOW_GROUPS ? ' data-extra hidden' : '') + '><h3>' + esc(t) + ' <small>' + esc(shelfTitle(g.p.group)) + ' &middot; ' + g.rows.length + ' page' + (g.rows.length===1?'':'s') + '</small></h3>' +
+          g.rows.map(function(p, i){ return '<a class="ph-item"' + (i >= SHOW_PAGES ? ' data-more hidden' : '') + ' href="' + esc(p.u) + '"><b>' + esc(cleanTitle(p.t)) + '</b><span>' + snippet(p, words) + '</span></a>'; }).join('') +
+          (g.rows.length > SHOW_PAGES ? '<button type="button" class="ph-more" data-act="pages">Show ' + (g.rows.length - SHOW_PAGES) + ' more from ' + esc(t) + '</button>' : '') + '</div>';
+      }).join('') + (order.length > SHOW_GROUPS ? '<button type="button" class="ph-more" data-act="groups">Show ' + (order.length - SHOW_GROUPS) + ' more sites</button>' : '');
+      sec.style.display = '';
+    });
+  };
+  groupsEl.addEventListener('click', function(e){
+    var b = e.target.closest && e.target.closest('button[data-act]'); if (!b) return;
+    if (b.dataset.act === 'pages') b.parentNode.querySelectorAll('[data-more]').forEach(function(a){ a.hidden = false; });
+    else groupsEl.querySelectorAll('[data-extra]').forEach(function(g){ g.hidden = false; });
+    b.remove();
+  });
+  input.addEventListener('focus', load, { once: true });
+  input.addEventListener('input', function(){ clearTimeout(timer); timer = setTimeout(draw, 250); });
+  if (input.value.trim()) draw();
+})();
+</script>
+
 </body>
 </html>
