@@ -5,7 +5,7 @@
   var GFX='https://weber-county-hive.github.io/graphics/';
   var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};
   function tiles(st){
-    var v=st.v.map(function(x){return '<a href="https://webercountyhive.substack.com/p/'+esc(x[1])+'" style="display:block;text-decoration:none;color:#1a1508;background:#fff;border:1px solid #ddd6c4;border-radius:8px;overflow:hidden"><span style="display:block;position:relative;aspect-ratio:9/16;max-height:320px;background:#111"><img loading="lazy" src="'+esc(x[2])+'" alt="" style="width:100%;height:100%;object-fit:cover;display:block"><span style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:rgba(0,0,0,.6);color:#fff;font:700 26px/58px sans-serif;text-align:center">&#9654;</span></span><span style="display:block;padding:8px 10px;font:600 1rem/1.35 Inter,sans-serif">'+esc(x[0])+'</span></a>';}).join('');
+    var v=st.v.map(function(x){return '<a href="'+(/^https?:/.test(x[1])?esc(x[1])+'" target="_blank" rel="noopener':'https://webercountyhive.substack.com/p/'+esc(x[1]))+'" style="display:block;text-decoration:none;color:#1a1508;background:#fff;border:1px solid #ddd6c4;border-radius:8px;overflow:hidden"><span style="display:block;position:relative;width:100%;aspect-ratio:9/16;max-height:320px;background:#111"><img loading="lazy" src="'+esc(x[2])+'" alt="" style="width:100%;height:100%;object-fit:cover;display:block"><span style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:rgba(0,0,0,.6);color:#fff;font:700 26px/58px sans-serif;text-align:center">&#9654;</span></span><span style="display:block;padding:8px 10px;font:600 1rem/1.35 Inter,sans-serif">'+esc(x[0])+'</span></a>';}).join('');
     var g=st.g.map(function(f){var t=(window.STORY_GTITLE||{})[f]||'';return '<a href="'+GFX+esc(f)+'" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:#1a1508;background:#fff;border:1px solid #ddd6c4;border-radius:8px;overflow:hidden"><img loading="lazy" src="'+GFX+esc(f)+'" alt="'+esc(t)+'" style="width:100%;aspect-ratio:4/5;object-fit:contain;display:block;background:#eee"><span style="display:block;padding:8px 10px;font:600 .95rem/1.35 Inter,sans-serif">'+esc(t.replace(/\s*\((carousel|card)[^)]*\)/i,''))+'</span></a>';}).join('');
     return '<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin-top:12px">'+v+g+'</div>';
   }
@@ -18,6 +18,6 @@
   }
   if(document.getElementById('hive-media')){
     if(window.STORY_MEDIA){box();}
-    else{var s=document.createElement('script');s.src=BASE+'story-media.js?v=1';s.onload=box;document.body.appendChild(s);}
+    else{var s=document.createElement('script');s.src=BASE+'story-media.js?v=2';s.onload=box;document.body.appendChild(s);}
   }
 })();
