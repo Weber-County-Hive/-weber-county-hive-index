@@ -1,5 +1,31 @@
 {
- "built": "2026-12-22T01:40:47.529Z",
- "count": 0,
- "gaps": []
+ "built": "2026-12-22T16:43:23.450Z",
+ "count": 5,
+ "gaps": [
+  {
+   "repo": "Bill-Tracker",
+   "problem": "page missing from sitemap",
+   "page": "weber-hive-sb188-lease-revenue-bonds.html"
+  },
+  {
+   "repo": "candidates2026",
+   "problem": "forwarding page listed in sitemap",
+   "page": "doers-network.html"
+  },
+  {
+   "repo": "candidates2026",
+   "problem": "forwarding page listed in sitemap",
+   "page": "weber-hive-doers-network (1).html"
+  },
+  {
+   "repo": "candidates2026",
+   "problem": "forwarding page listed in sitemap",
+   "page": "weber-hive-doers-network.html"
+  },
+  {
+   "repo": "Transparency",
+   "problem": "page missing from sitemap",
+   "page": "nrc-doe-reactor-rule.html"
+  }
+ ]
 }
