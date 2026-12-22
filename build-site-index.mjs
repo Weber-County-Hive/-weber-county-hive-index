@@ -1,0 +1,103 @@
+// Nightly Hive site index — reads every Hive repo and writes:
+//   data/site-index.json  one search across every Hive page (title, summary, words)
+//   data/whats-new.json   pages added or changed in the last 7 days
+//   data/updated.json     "Last updated" date for every page
+// Node 20, no packages. Runs in the -weber-county-hive-index repo's GitHub job.
+import { execFileSync } from 'node:child_process';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+
+const ORG = 'Weber-County-Hive';
+const WORK = process.env.HIVE_WORK || '/tmp/hive-repos';
+const repos = JSON.parse(readFileSync('hive-repos.json', 'utf8'));
+const NOW = new Date();
+const WEEK_AGO = new Date(NOW - 7 * 864e5);
+const TEXT_MAX = 10000; // characters of page words kept for search
+const SKIP = /^(google[0-9a-f]+\.html|404\.html)$|(^|\/)(PREVIEW|preview-|test-|draft-)/i;
+const BOT = /(bot|github-actions)/i; // automatic data refreshes don't count as page updates
+// layout-only changes (menus, fold boxes, footers) don't count either; add [layout] to a commit message to skip it
+const LAYOUT = /\[layout\]|jump box|fold(ing)? (section|link)|section-link tags|footer|\bmenu\b|nav (bar|links)|last updated|dead links marked|stylesheet|typo/i;
+
+const git = (dir, args, opts = {}) => execFileSync('git', ['-C', dir, ...args], { encoding: 'utf8', maxBuffer: 256 << 20, ...opts });
+
+// a list entry is a repo name (Weber-County-Hive) or owner/name (second account)
+const whose = entry => entry.includes('/') ? entry.split('/') : [ORG, entry];
+const siteOf = owner => `https://${owner.toLowerCase()}.github.io`;
+
+function fetchRepo(entry) {
+  const [owner, name] = whose(entry);
+  const dir = join(WORK, owner === ORG ? name : `${owner}__${name}`);
+  if (existsSync(join(dir, '.git'))) {
+    git(dir, ['fetch', '-q', '--filter=blob:limit=2m', 'origin']);
+    git(dir, ['reset', '-q', '--soft', 'FETCH_HEAD']);
+  } else {
+    mkdirSync(WORK, { recursive: true });
+    execFileSync('git', ['clone', '-q', '--filter=blob:limit=2m', '--no-checkout', '--', `https://github.com/${owner}/${name}.git`, dir]);
+  }
+  return dir;
+}
+
+const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', mdash: '—', ndash: '–', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', hellip: '…', middot: '·', rarr: '→', larr: '←' };
+const decode = s => s.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, e) => {
+  if (e[0] === '#') { const n = e[1] === 'x' || e[1] === 'X' ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10); return Number.isFinite(n) ? String.fromCodePoint(n) : m; }
+  return ENT[e.toLowerCase()] ?? m;
+});
+const clean = s => decode(s.replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
+
+function readPage(html) {
+  const title = clean((html.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || '');
+  const h1 = clean((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || [])[1] || '');
+  const desc = clean((html.match(/<meta[^>]+name=["']?description["']?[^>]*content=["']([^"']*)["']/i)
+    || html.match(/<meta[^>]+content=["']([^"']*)["'][^>]*name=["']?description["']?/i) || [])[1] || '');
+  const body = html
+    .replace(/<(script|style|svg|noscript|template|head)\b[\s\S]*?<\/\1>/gi, ' ')
+    .replace(/<(nav|footer|aside)\b[\s\S]*?<\/\1>/gi, ' ') // menus and footers repeat on every page
+    .replace(/<!--[\s\S]*?-->/g, ' ');
+  return { title: title || h1, h1, desc, text: clean(body).slice(0, TEXT_MAX) };
+}
+
+const pages = [];
+const updated = {};
+const problems = [];
+for (const entry of repos) {
+  const [owner, name] = whose(entry);
+  let dir;
+  try { dir = fetchRepo(entry); } catch (e) { problems.push(`${name}: could not read (${String(e.message).split('\n')[0]})`); continue; }
+  const files = new Set(git(dir, ['ls-tree', '-r', '--name-only', 'HEAD']).split('\n').filter(f => f.endsWith('.html') && !SKIP.test(f)));
+  // newest first: first human change seen = last updated; last "A" seen = added
+  const last = {}, added = {};
+  let when = null, human = true;
+  for (const line of git(dir, ['log', '--no-renames', '--name-status', '--format=@%cI|%an|%s', 'HEAD']).split('\n')) {
+    if (line.startsWith('@')) { const [d, who, ...subj] = line.slice(1).split('|'); when = d; human = !BOT.test(who || '') && !LAYOUT.test(subj.join('|')); continue; }
+    const m = line.match(/^([AMD])\t(.+)$/);
+    if (!m || !files.has(m[2])) continue;
+    if (human && !last[m[2]]) last[m[2]] = when;
+    if (m[1] === 'A') added[m[2]] = when;
+  }
+  for (const f of files) {
+    let html = '';
+    try { html = git(dir, ['show', `HEAD:${f}`]); } catch { problems.push(`${name}/${f}: could not read`); continue; }
+    if (/http-equiv=["']?refresh/i.test(html)) continue; // "this page has moved" forwarding pages stay up but aren't listed
+    const p = readPage(html);
+    const url = `${siteOf(owner)}/${name}/${f === 'index.html' ? '' : f}`;
+    const up = last[f] || added[f] || null;
+    const key = owner === ORG ? `${name}/${f}` : `${owner}/${name}/${f}`; // the page's own address path
+    if (up) updated[key] = up.slice(0, 10);
+    pages.push({ repo: owner === ORG ? name : `${owner}/${name}`, path: f, url, title: p.title || f, desc: p.desc, text: p.text, updated: up, added: added[f] || null });
+  }
+}
+
+pages.sort((a, b) => (b.updated || '').localeCompare(a.updated || ''));
+const whatsNew = pages
+  .filter(p => p.updated && new Date(p.updated) >= WEEK_AGO)
+  .map(p => ({ repo: p.repo, url: p.url, title: p.title, desc: p.desc,
+    kind: p.added && new Date(p.added) >= WEEK_AGO ? 'New' : 'Updated', date: p.updated }));
+
+mkdirSync('data', { recursive: true });
+const stamp = NOW.toISOString();
+writeFileSync('data/site-index.json', JSON.stringify({ built: stamp, count: pages.length,
+  pages: [...pages].sort((a, b) => a.url.localeCompare(b.url)).map(({ repo, url, title, desc, text, updated }) => ({ r: repo, u: url, t: title, d: desc, x: text, up: (updated || '').slice(0, 10) })) }));
+writeFileSync('data/whats-new.json', JSON.stringify({ built: stamp, since: WEEK_AGO.toISOString().slice(0, 10), items: whatsNew }, null, 1) + '\n');
+writeFileSync('data/updated.json', JSON.stringify({ built: stamp, pages: updated }) + '\n');
+console.log(`${repos.length} repos, ${pages.length} pages, ${whatsNew.length} new or changed this week`);
+if (problems.length) console.log('Problems:\n' + problems.join('\n'));
