@@ -1,5 +1,5 @@
 // ===== HIVE ENCYCLOPEDIA — NAME LIST FOR THE MASTER INDEX SEARCH =====
-// Made from encyclopedia-data.js (updated Dec. 18, 2026). Remake this file whenever the Encyclopedia is updated.
+// Made from encyclopedia-data.js (updated Dec. 22, 2026). Remake this file whenever the Encyclopedia is updated.
 // ENC_PAGES: every Hive page an Encyclopedia entry appears on. ENC_NAMES: one line per person or organization; p = the pages it appears on.
 var ENC_PAGES = [["PIDS-Utah: The Boundary That Left Them Out","https://weber-county-hive.github.io/PIDS-Utah/ogden-valley-boundary-exclusion.html"],
 ["Transparency: Powder Mountain since 2013, what was said, what changed, what the public gave","https://weber-county-hive.github.io/Transparency/powder-mountain-said-vs-done.html"],
@@ -781,7 +781,11 @@ var ENC_PAGES = [["PIDS-Utah: The Boundary That Left Them Out","https://weber-co
 ["Surveillance: The questions residents keep asking","https://weber-county-hive.github.io/Surveillance/weber-hive-questions-residents-ask.html"],
 ["GSL Fact vs. Fiction","https://weber-county-hive.github.io/Great-Salt-Lake/weber-gsl-fact-vs-fiction.html"],
 ["IRS determination letter, Oct. 20, 2026","https://apps.irs.gov/pub/epostcard/dl/FinalLetter_42-4280366_NILSONFOUNDATIONINC_07212026_v1.0.pdf"],
-["Ogden-Weber Chamber: Love Your Neighbor with Utah Neighborhood Connection","https://www.ogdenweberchamber.com/love-your-neighbor-with-utah-neighborhood-connection"]];
+["Ogden-Weber Chamber: Love Your Neighbor with Utah Neighborhood Connection","https://www.ogdenweberchamber.com/love-your-neighbor-with-utah-neighborhood-connection"],
+["Transparency: One Reactor, Two Regulators","https://weber-county-hive.github.io/Transparency/nrc-doe-reactor-rule.html"],
+["Nuclear Energy: Carbon County, the Wellington Lease","https://webercountyhive-coder.github.io/Nuclear-Energy/carbon-county-lease.html"],
+["Nuclear Energy: The Federal Permits","https://webercountyhive-coder.github.io/Nuclear-Energy/federal-permits.html"],
+["Bill Tracker: The Fix That Was Left to Die","https://weber-county-hive.github.io/Bill-Tracker/weber-hive-sb188-lease-revenue-bonds.html"]];
 var ENC_NAMES = [{"i":"brandi-hammon","n":"Brandi Hammon","a":"Brandi Hammond","t":"person","c":"EN 100.651","w":"One of six Ogden Valley incorporation sponsors (with Mark Ferrin, primary sponsor; Richard Webb; Jeannie…","p":[0,1,2]},
 {"i":"shanna-francis","n":"Shanna Francis","a":"","t":"person","c":"EN 100.652","w":"One of six Ogden Valley incorporation sponsors.","p":[0,2]},
 {"i":"jeannie-wendell","n":"Jeannie Wendell","a":"Jeanie Wendell","t":"person","c":"EN 100.653","w":"One of six Ogden Valley incorporation sponsors.","p":[0,2]},
@@ -853,10 +857,10 @@ var ENC_NAMES = [{"i":"brandi-hammon","n":"Brandi Hammon","a":"Brandi Hammond","
 {"i":"tina-cannon","n":"Tina Cannon","a":"","t":"person","c":"EN 100.65","w":"Appears on 15 Hive pages, listed below. Connections are added to this card as we document them.","p":[201,33,196,296,42,332,278,147,69,75,264,266,265,333,334,335,336,337,338]},
 {"i":"trevor-lee","n":"Trevor Lee","a":"","t":"person","c":"EN 100.66","w":"Named on Hive pages as Rep. Trevor Lee.","p":[247,78,211,175,89,208,339,340,13,269,159,10,214,18,70]},
 {"i":"karianne-lisonbee","n":"Karianne Lisonbee","a":"","t":"person","c":"EN 100.67","w":"Named on Hive pages as Rep. Karianne Lisonbee.","p":[341,342,343,60,165,44,257,47,103,344,316,230,345,101,304,50]},
-{"i":"stephanie-gricius","n":"Stephanie Gricius","a":"","t":"person","c":"EN 100.68","w":"Named on Hive pages as Rep. Stephanie Gricius.","p":[346,347,124,125,126,52,345,55,348,103,165,255,349,53,261,37]},
+{"i":"stephanie-gricius","n":"Stephanie Gricius","a":"","t":"person","c":"EN 100.68","w":"Named on Hive pages as Rep. Stephanie Gricius.","p":[346,347,124,125,126,52,345,55,348,103,165,255,349,53,261,37,784]},
 {"i":"chris-wilson","n":"Chris Wilson","a":"","t":"person","c":"EN 100.69","w":"Named on Hive pages as Sen. Chris Wilson.","p":[350,351,114,101,88,225,172,54]},
 {"i":"gary-herbert","n":"Gary Herbert","a":"","t":"person","c":"EN 100.70","w":"Named on Hive pages as Gov. Gary Herbert.","p":[139,352,353,354,355,356,189,213]},
-{"i":"tiara-auxier","n":"Tiara Auxier","a":"","t":"person","c":"EN 100.71","w":"Named on Hive pages as Rep. Tiara Auxier.","p":[357,358,38,359,309,222,37,223,88,278,42,233,50,246,227]},
+{"i":"tiara-auxier","n":"Tiara Auxier","a":"","t":"person","c":"EN 100.71","w":"Named on Hive pages as Rep. Tiara Auxier.","p":[357,358,38,359,309,222,37,223,88,278,42,233,50,246,227,784]},
 {"i":"lincoln-shurtz","n":"Lincoln Shurtz","a":"","t":"person","c":"EN 100.72","w":"Registered lobbyist since 2002 (Legislative Insight Consulting); former Utah League of Cities and Towns…","p":[193,159,185,139,186,188,105,301,187,190,183,58]},
 {"i":"casey-hill","n":"Casey Hill","a":"","t":"person","c":"EN 100.73","w":"Registered lobbyist since Jan. 18, 2013; former EnergySolutions senior vice president.","p":[193,159,185,186,169,10,105,188,164,360,180,45,187,70]},
 {"i":"jake-sawyer","n":"Jake Sawyer","a":"","t":"person","c":"EN 100.74","w":"Named on Hive pages as Rep. Jake Sawyer.","p":[361,362,11,36,64,4,7,363,182,88,230]},
@@ -1016,7 +1020,7 @@ var ENC_NAMES = [{"i":"brandi-hammon","n":"Brandi Hammon","a":"Brandi Hammond","
 {"i":"shana-anderson","n":"Shana Anderson","a":"","t":"person","c":"EN 100.228","w":"Democrat, Utah Senate District 19 (Salt Lake, Utah).","p":[219,163]},
 {"i":"ronald-winterton","n":"Ronald M. Winterton","a":"","t":"person","c":"EN 100.229","w":"Republican, Utah Senate District 20 (Daggett, Duchesne, Summit, Uintah, Wasatch).","p":[539,540,143,37,10,517,117,512,45,388,513,95,382,131,50,51,88,446,129,260,73,280,541]},
 {"i":"heidi-balderree","n":"Heidi Balderree","a":"","t":"person","c":"EN 100.230","w":"Registered state lobbyist for Americans for Prosperity Utah, Jan. 2022 to Oct. 25, 2023 (license…","p":[542,543,269,114,50,36,51,88,170]},
-{"i":"keith-grover","n":"Keith Grover","a":"","t":"person","c":"EN 100.231","w":"Republican, Utah Senate District 23 (Utah).","p":[544,545,301,37,221,181,162,132,148,45,114,219,36,246,317,316,255]},
+{"i":"keith-grover","n":"Keith Grover","a":"","t":"person","c":"EN 100.231","w":"Republican, Utah Senate District 23 (Utah).","p":[544,545,301,37,221,181,162,132,148,45,114,219,36,246,317,316,255,784]},
 {"i":"david-hinkins","n":"David P. Hinkins","a":"","t":"person","c":"EN 100.233","w":"Republican, Utah Senate District 26 (Carbon, Emery, Garfield, Grand, Kane, San Juan, Utah, Wasatch, Wayne).","p":[546,547,301,548,116,253,186,381,384,103,131,36,258,115,190]},
 {"i":"derrin-owens","n":"Derrin R. Owens","a":"","t":"person","c":"EN 100.234","w":"Republican, Utah Senate District 27 (Garfield, Juab, Kane, Millard, Piute, Sanpete, Sevier, Utah,…","p":[549,550,551,301,552,37,553,109,116,554,117,381,131,349,343,36,51,344,115,190]},
 {"i":"don-ipson","n":"Don L. Ipson","a":"","t":"person","c":"EN 100.235","w":"Republican, Utah Senate District 29 (Washington).","p":[555,556,37,521,63,162,114,48,252,49,50,192,36,51,557]},
@@ -1127,7 +1131,7 @@ var ENC_NAMES = [{"i":"brandi-hammon","n":"Brandi Hammon","a":"Brandi Hammond","
 {"i":"dave-calder","n":"Dave Calder","a":"","t":"person","c":"EN 100.340","w":"2026 Democratic candidate in House District 11 against Rep. Katy Hall.","p":[166]},
 {"i":"wayne-woodfield","n":"Wayne Woodfield","a":"","t":"person","c":"EN 100.341","w":"Forward Party of Utah candidate in Senate District 21 (2026) against Sen. Brady Brammer.","p":[247]},
 {"i":"mike-kennedy","n":"Mike Kennedy","a":"","t":"person","c":"EN 100.342","w":"Former Utah state senator for Senate District 21; Brady Brammer was chosen by convention delegates to fill…","p":[204]},
-{"i":"matt-macpherson","n":"Matt MacPherson","a":"","t":"person","c":"EN 100.343","w":"Utah state representative (R), House District 26. Primary sponsor of H.B. 392 (2025), which our pages call…","p":[584,585,132,254]},
+{"i":"matt-macpherson","n":"Matt MacPherson","a":"","t":"person","c":"EN 100.343","w":"Utah state representative (R), House District 26. Primary sponsor of H.B. 392 (2025), which our pages call…","p":[584,585,132,254,784]},
 {"i":"becky-edwards","n":"Becky Edwards","a":"","t":"person","c":"EN 100.344","w":"Former Utah state representative. Listed with Owen Fuller, Jonathan Freedman and Dan Hemmert as founders…","p":[213]},
 {"i":"rich-mckeown","n":"Rich McKeown","a":"","t":"person","c":"EN 100.345","w":"Director of CMV PAC (\"Count My Vote\") on its state filing, and its chair per our Stevenson file.…","p":[213]},
 {"i":"brad-shafer","n":"Brad Shafer","a":"","t":"person","c":"EN 100.346","w":"Chairman of the Utah Petroleum Association PAC (Marathon Petroleum).","p":[143]},
@@ -1944,7 +1948,7 @@ var ENC_NAMES = [{"i":"brandi-hammon","n":"Brandi Hammon","a":"Brandi Hammond","
 {"i":"washington-terrace","n":"Washington Terrace","a":"","t":"org","c":"EN 200.490","w":"Weber County city where the mayor cited the governor's concerns in a Flock camera debate, per our…","p":[777]},
 {"i":"meta-platforms","n":"Meta Platforms (Facebook)","a":"","t":"org","c":"EN 200.491","w":"Runs the Eagle Mountain data center campus, approved in 2018 under the name Stadion, LLC. The campus used…","p":[621]},
 {"i":"stadion-llc","n":"Stadion, LLC","a":"","t":"org","c":"EN 200.492","w":"Delaware company created to negotiate the 2018 Eagle Mountain data center tax breaks; it was Facebook.","p":[621]},
-{"i":"alpine-school-district","n":"Alpine School District (board)","a":"","t":"org","c":"EN 200.493","w":"Its board approved the Eagle Mountain data center tax deal 6-1 on May 23, 2018, before the company was…","p":[621]},
+{"i":"alpine-school-district","n":"Alpine School District (board)","a":"","t":"org","c":"EN 200.493","w":"Its board approved the Eagle Mountain data center tax deal 6-1 on May 23, 2018, before the company was…","p":[621,784]},
 {"i":"altura-north-ogden","n":"Altura (North Ogden development)","a":"","t":"org","c":"EN 200.494","w":"Proposed development on North Ogden's bench: up to 1,637 homes (vs. 960 single-family approved in 2000 as…","p":[623]},
 {"i":"north-ogden-city","n":"North Ogden City","a":"","t":"org","c":"EN 200.495","w":"City in Weber County reviewing the Altura annexation and development agreement; its council accepted the…","p":[623]},
 {"i":"marriott-companies","n":"Marriott Companies (Ogden)","a":"","t":"org","c":"EN 200.496","w":"Developer of Altura, per KSL; the Marriott family owns the land (Building Salt Lake).","p":[623]},
@@ -1963,4 +1967,6 @@ var ENC_NAMES = [{"i":"brandi-hammon","n":"Brandi Hammon","a":"Brandi Hammond","
 {"i":"utah-hospitals-association","n":"Utah Hospitals & Health Systems Association","a":"","t":"org","c":"EN 200.509","w":"Trade association for Utah hospitals and health systems. Utah HOSPAC's statement of organization names it…","p":[]},
 {"i":"ulct","n":"Utah League of Cities and Towns (ULCT)","a":"","t":"org","c":"EN 200.510","w":"Association of Utah cities and towns. A lobbying principal on the state register since at least 2013, with…","p":[]},
 {"i":"better-boundaries","n":"Better Boundaries","a":"","t":"org","c":"EN 200.511","w":"Group behind Utah's 2018 independent redistricting initiative (Proposition 4). A lobbying principal on the…","p":[]},
-{"i":"utah-neighborhood-connection","n":"Utah Neighborhood Connection (UNC)","a":"","t":"org","c":"EN 200.512","w":"Ogden nonprofit offering after-school and summer programs and free grocery events, per the Ogden-Weber…","p":[780]}];
+{"i":"utah-neighborhood-connection","n":"Utah Neighborhood Connection (UNC)","a":"","t":"org","c":"EN 200.512","w":"Ogden nonprofit offering after-school and summer programs and free grocery events, per the Ogden-Weber…","p":[780]},
+{"i":"valar-atomics","n":"Valar Atomics","a":"","t":"org","c":"EN 200.523","w":"Nuclear company. Runs the Ward 250 test reactor at the state-owned San Rafael Energy Lab in Emery County…","p":[781,683,782,783,115]},
+{"i":"harry-hansen","n":"Harry Hansen","a":"","t":"person","c":"EN 100.667","w":"Registered state lobbyist for Valar Atomics since June 17, 2026…","p":[782]}];
