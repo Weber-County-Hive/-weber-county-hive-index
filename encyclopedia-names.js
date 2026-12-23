@@ -2111,4 +2111,7 @@ var ENC_NAMES = [{"i":"atlee-wampler","n":"Atlee Wampler","a":"","t":"person","c
 {"i":"dave-parke","n":"Dave Parke","a":"","t":"person","c":"EN 100.682","w":"Campaign in the state's finance reports. It paid Gathering, Inc. $14,000 in 2026.","p":[77,139]},
 {"i":"jon-stephenson","n":"Jon Stephenson","a":"","t":"person","c":"EN 100.683","w":"Campaign in the state's finance reports. It paid Gathering, Inc. $6,000 in 2026.","p":[77]},
 {"i":"mckay-jensen","n":"McKay Jensen","a":"","t":"person","c":"EN 100.684","w":"2026 campaign that received signature help from CMV PAC.","p":[77]},
-{"i":"battleground-usa","n":"Battleground USA LLC","a":"","t":"org","c":"EN 200.532","w":"Signature company in the 2023 U.S. House special election. Its owner was one of 13 people charged in…","p":[77]}];
+{"i":"battleground-usa","n":"Battleground USA LLC","a":"","t":"org","c":"EN 200.532","w":"Signature company in the 2023 U.S. House special election. Its owner was one of 13 people charged in…","p":[77]},
+{"i":"randall-larsen","n":"Randall Larsen","a":"","t":"person","c":"EN 100.687","w":"Bond lawyer at Gilmore & Bell; D.A. Davidson's registered state lobbyist, 2019 to 2024.","p":[1,375]},
+{"i":"gilmore-bell","n":"Gilmore & Bell","a":"","t":"org","c":"EN 200.534","w":"Law firm. Listed as bond lawyer for Nordic Village and for Wolf Creek.","p":[1,375]},
+{"i":"geneva-rock","n":"Geneva Rock Products","a":"","t":"org","c":"EN 200.535","w":"Construction and materials company owned by Clyde Companies. Paid $5,410,513 from Nordic Village's bond money.","p":[1]}];

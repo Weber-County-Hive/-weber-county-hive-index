@@ -3936,6 +3936,7 @@ const ENTRIES = [
 { id:"daniel-mccay", call:"EN 100.255", type:"person", name:"Daniel McCay",
   who:["Utah state senator (R). Attorney and real estate portfolio manager; said Nov. 10, 2026 he has served since 2012 and is retiring Dec. 31, 2026. Member of the Senate Judicial Confirmation Committee.", "Legislature profile lists occupation: Attorney/Real Estate Portfolio Manager; education: Bachelors in Secondary Education, Utah State University; Masters in Instructional Design, Utah State University; J. D., Willamette University; district counties: Salt Lake, Utah; serving since: Appointed to House on January 20, 2012; Elected to Senate January 1, 2019 (le.utah.gov, read Dec. 6, 2026)."],
   links:[
+    {to:"randall-larsen", rel:"Said Larsen took part in drafting S.B. 228", date:"Mar. 4, 2019", rec:"Senate committee recording, 59:07", url:"https://le.utah.gov/av/committeeArchive.jsp?timelineID=137283"},
     {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $1,100 (4 payments, 2022–2025)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
     {to:"utah-hospac", rel:"Utah HOSPAC gave $3,000 (3 payments, 2024–2025)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"leg-sperzc", rel:"Chair, Revitalization Zone Committee", date:"2026", rec:"Utah Legislature committee roster (le.utah.gov), read Dec. 6, 2026", url:"https://le.utah.gov/committee/committee.jsp?year=2026&com=SPERZC"},
@@ -7203,6 +7204,7 @@ const ENTRIES = [
 { id:"clyde-companies", call:"EN 200.28", type:"org", name:"Clyde Companies",
   who:["Appears on 14 Hive pages, listed below. Connections are added to this card as we document them."],
   links:[
+    {to:"geneva-rock", rel:"Owns it", rec:"2026 draft bond papers", url:"https://www.utah.gov/pmn/files/1419777.docx"},
     {to:"matt-gwynn", rel:"Gave $500 (; filed as \"Matthew Gwynn\")", rec:"The Ledger: Clyde Companies Political Giving", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/clyde-companies-giving.html"},
     {to:"joel-briscoe", rel:"Gave $500 (; filed as \"Joel Briscoe\")", rec:"The Ledger: Clyde Companies Political Giving", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/clyde-companies-giving.html"},
     {to:"jefferson-burton", rel:"Gave $500 (; filed as \"Jefferson Burton\")", rec:"The Ledger: Clyde Companies Political Giving", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/clyde-companies-giving.html"},
@@ -7479,8 +7481,10 @@ const ENTRIES = [
     {to:"john-lewis", rel:"Funder, personally and through Wolf Creek Resort", date:"2024", rec:"Committee filings", url:R.warb}],
   pages:[{t:"Unelected Power: Laura Warburton", u:R.warb}, {t:"Unelected Power: Chris Roybal", u:"https://weber-county-hive.github.io/Unelected-Power/chris-roybal.html"}, {t:"Unelected Power: Laura Warburton, in Plain Words", u:"https://weber-county-hive.github.io/Unelected-Power/laura-warburton-plain.html"}, {t:"Unelected Power: Chris Roybal, in plain words", u:"https://weber-county-hive.github.io/Unelected-Power/chris-roybal-plain.html"}] },
 { id:"nordic-village-pid", call:"EN 200.45", type:"org", name:"Nordic Village PID No. 1",
-  who:["Public infrastructure district for Nordic Village (Ogden Valley). Weber County authorized up to $80 million in bonds; the Series 2025 bonds closed June 5, 2025. Our June research lists $39.38 million across the Series 2025 bonds; the published case file counts $24,355,615 in PID debt and calls Zions Bank trustee for a $25 million issue. Which bonds make up each figure is being checked.", "Created by Resolutions 52-2024 and 53-2024 (moved by Froerer, seconded by Bolos, unanimous). Trustees: Brandon Henrie, Laurent Jouffray, Brook Cole. Roughly a third of the $120,870,032 project falls on the public: $24,355,615 in PID debt plus diverted tax increment (Nordic Village case file)."],
+  who:["Public infrastructure district for Nordic Village (Ogden Valley). Weber County authorized up to $80 million in bonds. It has borrowed $54,468,133: $39,380,000 in 2025 and about $15.1 million in 2026 (Sept. 30, 2026 financial statements). An earlier version of this card said the total was being checked.", "Created by Resolutions 52-2024 and 53-2024 (moved by Froerer, seconded by Bolos, unanimous). Trustees: Brandon Henrie, Laurent Jouffray, Brook Cole. Roughly a third of the $120,870,032 project falls on the public: $24,355,615 in PID debt plus diverted tax increment (Nordic Village case file)."],
   links:[
+    {to:"geneva-rock", rel:"Paid it $5,410,513 from bond money", date:"Dec. 2025\u2013June 2026", rec:"District payment lists", url:"https://www.utah.gov/pmn/files/1472231.pdf"},
+    {to:"gilmore-bell", rel:"Its bond lawyer", date:"2025", rec:"Limited offering memorandum, May 29, 2025", url:R.nvLom},
     {to:"gc-nordic-pid-resident-challenge", rel:"Residents challenged its creation in 2024 (case record not yet confirmed)", date:"2024", rec:"Publisher's knowledge; GRAMA 26-1377 pending", url:"https://weber-county-hive.github.io/PIDS-Utah/nordic-village-case-file.html", check:true},
     {to:"weber-school-district", rel:"School district shares 50% of its growth with the project area", date:"2024", rec:"Nordic Village plan", url:"https://weber-county-hive.github.io/PIDS-Utah/weber-pid-school-funds.html"},
     {to:"weber-basin-water", rel:"Water district shares its growth with the project area", date:"2024", rec:"Nordic Village plan", url:"https://weber-county-hive.github.io/Transparency/weber-fire-district-growth.html"},
@@ -7513,6 +7517,7 @@ const ENTRIES = [
 { id:"skyline-mountain-base", call:"EN 200.47", type:"org", name:"Skyline Mountain Base LLC",
   who:["Utah company that holds the Nordic Valley ski resort; owned and controlled by Liberty Ski Ventures LLC, whose majority owner is the French Sorep group (Standard-Examiner, Feb. 2022). Laurent Jouffray manages it; Renaud Muselier lists himself as its unpaid manager since Jan. 2020.", "Held the 346.78-acre parcel at the heart of Nordic Village. Weber County tax plats (Book 22, Page 029) show the land passing Wolf Creek Properties → Wolf Mountain Ski Resort LLC → Skyline Mountain Base LLC (first appears 2014) → Nordic Village Venture LLC (2023 tax year).", "Owns 50% of Nordic Village Venture LLC, the developer (May 29, 2025 bond offering, p. 81), and per Jouffray's own disclosure, a 50% stake he holds through it."],
   links:[
+    {to:"governors-leadership-pac", rel:"Gave $1,500", date:"Oct. 31, 2015", rec:"State campaign reports (Accountability Project copy)", url:"https://publicaccountability.org/dataset-search/#dataset=397"},
     {to:"joshua-richards", rel:"Formed the company and was its first registered agent", date:"Jan. 2, 2014", rec:"Utah Division of Corporations, entity 8901583-0160", url:R.utBiz},
     {to:"", name:"Wolf Mountain Ski Resort LLC", rel:"Earlier owners on the tax plats: Wolf Creek Properties, then Wolf Mountain Ski Resort LLC (Austrian ski team trained at Wolf Mountain for the 2002 Games, per our research; being checked)", date:"2008\u20132014", rec:"Weber County tax plats, Book 22, Page 029", url:R.nordicFro, check:true},
     {to:"nordic-village-pid", rel:"Its land is inside the PID; its manager Jouffray is a PID trustee", rec:"PID records", url:R.nordicFro},
@@ -7995,9 +8000,30 @@ const ENTRIES = [
     {to:"veracity-enterprises", rel:"Got money from Veracity Enterprises; same address and suite", date:"2024\u20132025", rec:"Disclosures and registry, as read on our page", url:"https://weber-county-hive.github.io/Bill-Tracker/water-land-property-rights-local-power-bills.html"},
     {to:"tactical-campaigns", rel:"Paid $4,904.99; $50,000 to Right Hook Strategies, owned by a Tactical owner", date:"2026", rec:"PAC reports", url:R.tactical}],
   pages:[{t:"Bill Tracker: Water, Land, Property Rights & Local Power", u:"https://weber-county-hive.github.io/Bill-Tracker/water-land-property-rights-local-power-bills.html"}] },
+{ id:"randall-larsen", call:"EN 100.687", type:"person", name:"Randall Larsen",
+  who:["Bond lawyer at Gilmore & Bell; now chairs the firm. At the March 4, 2019 Senate hearing on S.B. 228, the sponsor said Larsen took part in drafting the bill, and Larsen said he was representing D.A. Davidson.", "Registered as D.A. Davidson's state lobbyist from March 3, 2019 to Jan. 10, 2024."],
+  links:[
+    {to:"da-davidson", rel:"Its registered lobbyist", date:"Mar. 3, 2019\u2013Jan. 10, 2024", rec:"State lobbyist register", url:"https://lobbyist.utah.gov/Search/PublicSearch/FolderDetails/1413043"},
+    {to:"gilmore-bell", rel:"Lawyer there; chairs the firm", rec:"Firm biography", url:"https://www.gilmorebell.com/project/randall-m-larsen/"},
+    {to:"daniel-mccay", rel:"McCay said Larsen helped draft S.B. 228", date:"Mar. 4, 2019", rec:"Senate committee recording, 59:07", url:"https://le.utah.gov/av/committeeArchive.jsp?timelineID=137283"}],
+  pages:[{t:"Follow the Deed: Nordic Village and Froerer", u:"https://weber-county-hive.github.io/followthedeed/weber-hive-nordic-village-froerer.html"}, {t:"Bill Tracker: CASE 2019-228 \u2014 S.B. 228, Public Infrastructure District Act", u:"https://weber-county-hive.github.io/Bill-Tracker/weber-hive-sb228.html"}] },
+{ id:"gilmore-bell", call:"EN 200.534", type:"org", name:"Gilmore & Bell",
+  who:["Law firm. Listed as bond lawyer for Nordic Village and for Wolf Creek. Wrote in 2020 that its lawyers took part in drafting Utah's public infrastructure district law."],
+  links:[
+    {to:"randall-larsen", rel:"Chairs the firm", rec:"Firm biography", url:"https://www.gilmorebell.com/project/randall-m-larsen/"},
+    {to:"nordic-village-pid", rel:"Bond lawyer", date:"2025", rec:"Limited offering memorandum, May 29, 2025", url:R.nvLom},
+    {to:"wolf-creek", rel:"Bond lawyer for the Wolf Creek financing district", date:"2025", rec:"Wolf Creek bond papers, 2025", url:"https://emma.msrb.org/P11849256.pdf"}],
+  pages:[{t:"Follow the Deed: Nordic Village and Froerer", u:"https://weber-county-hive.github.io/followthedeed/weber-hive-nordic-village-froerer.html"}, {t:"Bill Tracker: CASE 2019-228 \u2014 S.B. 228, Public Infrastructure District Act", u:"https://weber-county-hive.github.io/Bill-Tracker/weber-hive-sb228.html"}] },
+{ id:"geneva-rock", call:"EN 200.535", type:"org", name:"Geneva Rock Products",
+  who:["Construction and materials company owned by Clyde Companies. Paid $5,410,513 from Nordic Village's bond money in seven payments, Dec. 19, 2025 to June 11, 2026."],
+  links:[
+    {to:"clyde-companies", rel:"Owned by Clyde Companies", rec:"2026 draft bond papers", url:"https://www.utah.gov/pmn/files/1419777.docx"},
+    {to:"nordic-village-pid", rel:"Paid $5,410,513 from its bond money", date:"Dec. 2025\u2013June 2026", rec:"District payment lists", url:"https://www.utah.gov/pmn/files/1472231.pdf"}],
+  pages:[{t:"Follow the Deed: Nordic Village and Froerer", u:"https://weber-county-hive.github.io/followthedeed/weber-hive-nordic-village-froerer.html"}] },
 { id:"nordic-village-venture", call:"EN 200.93", type:"org", name:"Nordic Village Venture LLC",
   who:["The developer company for Nordic Village (512 acres at Nordic Valley). Owners listed in the May 29, 2025 bond offering (p. 81): Skyline Mountain Base LLC 50%, Clyde Capital Group 45%, John Lewis 5%. The next paragraph of that document calls Clyde a 50% stakeholder.", "Got Nordic Valley Land Associates' land for zero consideration on Jan. 27, 2023 (special warranty deed, Entry #3271443). Took over the Skyline Mountain Base land in the 2023 tax year (Book 22, Page 029 tax plats).", "As the only surface owner, it supplied the 100% owner consent that let the PIDs form and bond with no voter election. Project cost $120,870,032; about a third falls on the public: $24,355,615 in PID debt plus $11,525,738 and $5,045,908 in diverted tax increment."],
   links:[
+    {to:"geneva-rock", rel:"Sister company of its 45% owner; paid from the district\u2019s bond money", rec:"District payment lists; 2025 bond offering", url:"https://www.utah.gov/pmn/files/1472231.pdf"},
     {to:"nordic-valley-sewer", rel:"Its 442 acres were annexed into the district, 3–0, on Lewis's motion", date:"Dec. 8, 2025", rec:"District minutes, Dec. 8, 2025", url:R.nvsdDec},
     {to:"clyde-capital-group", rel:"Owns 45% (manager: Clyde Capital Group Management LLC)", rec:"Limited offering memorandum, Nordic Village PID No. 1, May 29, 2025, p. 81", url:R.nvLom},
     {to:"john-lewis", rel:"Owns 5%", rec:"Limited offering memorandum, Nordic Village PID No. 1, May 29, 2025, p. 81", url:R.nvLom},
@@ -9849,6 +9875,7 @@ const ENTRIES = [
 { id:"da-davidson", call:"EN 200.212", type:"org", name:"D.A. Davidson",
   who:["Investment firm that sold the bonds for every one of the four PIDs checked on our Zions page: underwriter for Nordic Village, Black Desert and Verk Industrial Regional, and placement agent for BZI Innovation Park. Our pages say it and Piper Sandler lead Utah's municipal bond rankings."],
   links:[
+    {to:"randall-larsen", rel:"Its registered Utah lobbyist", date:"Mar. 3, 2019\u2013Jan. 10, 2024", rec:"State lobbyist register", url:"https://lobbyist.utah.gov/Search/PublicSearch/FolderDetails/1413043"},
     {to:"nordic-village-pid", rel:"Underwriter", rec:"Bond documents, as listed on our Zions page", url:"https://weber-county-hive.github.io/PIDS-Utah/weber-pid-zions.html"},
     {to:"piper-sandler", rel:"Both named as leading Utah's municipal bond rankings", rec:"The Bond Buyer, as cited on our page", url:"https://weber-county-hive.github.io/PIDS-Utah/weber-pid-zions.html"},
     {to:"verk-pid", rel:"Underwriter, Verk Industrial Regional PID", rec:"Indenture of Trust", url:"https://weber-county-hive.github.io/PIDS-Utah/weber-pid-zions.html"},
