@@ -1545,7 +1545,7 @@ var ENC_NAMES = [{"i":"brandi-hammon","n":"Brandi Hammon","a":"Brandi Hammond","
 {"i":"senate-rev-tax","n":"Senate Revenue and Taxation Committee","a":"","t":"org","c":"EN 200.90","w":"Seven members at its Feb. 11, 2026 meeting: Sen. Dan McCay (chair), Brady Brammer, Luz Escamilla, Lincoln…","p":[]},
 {"i":"cams-heber","n":"CAMS (Community Alliance for Main Street)","a":"","t":"org","c":"EN 200.91","w":"Heber City nonprofit that runs downtown events. Heber City agreed to pay it $39,900 a year for three years…","p":[]},
 {"i":"prosperous-utah-pac","n":"Prosperous Utah Communities PAC","a":"","t":"org","c":"EN 200.92","w":"Took $70,000 in 2026; paid $50,000 to Right Hook Strategies (owned by a Tactical Campaigns owner),…","p":[]},
-{"i":"nordic-village-venture","n":"Nordic Village Venture LLC","a":"","t":"org","c":"EN 200.93","w":"The developer company for Nordic Village (512 acres at Nordic Valley). Owners on the Master Development…","p":[61,329]},
+{"i":"nordic-village-venture","n":"Nordic Village Venture LLC","a":"","t":"org","c":"EN 200.93","w":"The developer company for Nordic Village (512 acres at Nordic Valley). Owners listed in the May 29, 2025 bond…","p":[61,329]},
 {"i":"liberty-ski-ventures","n":"Liberty Ski Ventures LLC","a":"","t":"org","c":"EN 200.94","w":"Utah entity #8900221-0160; owns and controls Skyline Mountain Base LLC, which holds the Nordic Valley…","p":[61,329,157]},
 {"i":"jg-investment","n":"J&G Investment Partnership LLC","a":"","t":"org","c":"EN 200.95","w":"Lists Gage Froerer as manager; co-managed Nordic Valley Land Associates with Kier Development.","p":[61,329]},
 {"i":"gwc-capital","n":"GWC Capital LLC","a":"","t":"org","c":"EN 200.96","w":"Development division of Clyde Companies; its president is Brandon Henrie, a Nordic Village PID trustee.","p":[61,329]},
@@ -1998,4 +1998,7 @@ var ENC_NAMES = [{"i":"brandi-hammon","n":"Brandi Hammon","a":"Brandi Hammond","
 {"i":"dave-parke","n":"Dave Parke","a":"","t":"person","c":"EN 100.682","w":"Campaign in the state's finance reports. It paid Gathering, Inc. $14,000 in 2026.","p":[68]},
 {"i":"jon-stephenson","n":"Jon Stephenson","a":"","t":"person","c":"EN 100.683","w":"Campaign in the state's finance reports. It paid Gathering, Inc. $6,000 in 2026.","p":[68]},
 {"i":"mckay-jensen","n":"McKay Jensen","a":"","t":"person","c":"EN 100.684","w":"2026 campaign that received signature help from CMV PAC.","p":[68]},
-{"i":"battleground-usa","n":"Battleground USA LLC","a":"","t":"org","c":"EN 200.532","w":"Signature company in the 2023 U.S. House special election. Its owner was one of 13 people charged in…","p":[68]}];
+{"i":"battleground-usa","n":"Battleground USA LLC","a":"","t":"org","c":"EN 200.532","w":"Signature company in the 2023 U.S. House special election. Its owner was one of 13 people charged in…","p":[68]},
+{"i":"atlee-wampler","n":"Atlee Wampler","a":"","t":"person","c":"EN 100.685","w":"Father of Ogden Valley City Mayor Janet Wampler; Governing Person of Wampler Family WCRH, LLC.","p":[8]},
+{"i":"joshua-richards","n":"Joshua M. Richards","a":"Josh Richards","t":"person","c":"EN 100.686","w":"Formed Skyline Mountain Base, LLC on Jan. 2, 2014; its first registered agent.","p":[61]},
+{"i":"nordic-valley-sewer","n":"Nordic Valley Water and Sewer District","a":"Nordic Valley Sewer Improvement District","t":"org","c":"EN 200.533","w":"Water and sewer district for the Nordic Valley area; three county-appointed trustees.","p":[61]}];
