@@ -1981,7 +1981,7 @@ var ENC_NAMES = [{"i":"brandi-hammon","n":"Brandi Hammon","a":"Brandi Hammond","
 {"i":"taylor-morgan","n":"Taylor Morgan","a":"","t":"person","c":"EN 100.673","w":"Executive director of Count My Vote. Partner in Morgan May Public Affairs, officer of CMV PAC and a…","p":[68]},
 {"i":"rob-axson","n":"Rob Axson","a":"","t":"person","c":"EN 100.674","w":"Utah Republican Party chair. Led the committee that worked to repeal Proposition 4.","p":[68]},
 {"i":"elijah-day","n":"Elijah Day","a":"","t":"person","c":"EN 100.675","w":"Listed as president of Patriot Grassroots, per the Salt Lake Tribune (Dec. 8, 2025).","p":[68]},
-{"i":"bruce-hough","n":"Bruce Hough","a":"","t":"person","c":"EN 100.676","w":"Republican candidate in the 2023 U.S. House special election. Thirteen signature gatherers were charged…","p":[68]},
+{"i":"bruce-hough","n":"Bruce Hough","a":"","t":"person","c":"EN 100.676","w":"Republican candidate in the 2023 U.S. House special election","p":[68]},
 {"i":"empower-public-affairs","n":"Empower Public Affairs","a":"","t":"org","c":"EN 200.524","w":"Signature and campaign company formed Feb. 6, 2024. State filers paid it $50,430.63 in 2026.","p":[68]},
 {"i":"landslide-political","n":"Landslide Political","a":"","t":"org","c":"EN 200.525","w":"Canvassing company founded in 2016. State filers paid it $71,789.55 in 2026, labeled \"Campaign Expense.\"","p":[68]},
 {"i":"morgan-may-public-affairs","n":"Morgan May Public Affairs","a":"","t":"org","c":"EN 200.526","w":"Public affairs firm of Taylor Morgan and David May. CMV PAC paid it $60,211.50 in 2026.","p":[68]},
@@ -1989,4 +1989,13 @@ var ENC_NAMES = [{"i":"brandi-hammon","n":"Brandi Hammon","a":"Brandi Hammond","
 {"i":"utahns-for-representative-government","n":"Utahns for Representative Government","a":"","t":"org","c":"EN 200.528","w":"Committee that gathered signatures to repeal Proposition 4, 2025–2026.","p":[68]},
 {"i":"patriot-grassroots","n":"Patriot Grassroots","a":"","t":"org","c":"EN 200.529","w":"Signature-gathering company registered in Wyoming and based in Washington, D.C. Paid more than $4.3…","p":[68]},
 {"i":"securing-american-greatness","n":"Securing American Greatness","a":"","t":"org","c":"EN 200.530","w":"Nonprofit that gave more than $4.3 million to the Prop 4 repeal committee.","p":[68]},
-{"i":"signatures-now","n":"Signatures Now","a":"","t":"org","c":"EN 200.531","w":"Company paid $11,000 by Derek Brown's 2024 campaign for attorney general.","p":[68]}];
+{"i":"signatures-now","n":"Signatures Now","a":"","t":"org","c":"EN 200.531","w":"Company paid $11,000 by Derek Brown's 2024 campaign for attorney general.","p":[68]},
+{"i":"travis-hoban","n":"Travis Hoban","a":"","t":"person","c":"EN 100.677","w":"Campaign in the state's finance reports. It paid Gathering, Inc. $10,500 in 2024.","p":[68]},
+{"i":"kristy-pike","n":"Kristy Pike","a":"","t":"person","c":"EN 100.678","w":"Campaign in the state's finance reports. It paid Gathering, Inc. $1,000 in 2022.","p":[68]},
+{"i":"amber-shill","n":"Amber Shill","a":"","t":"person","c":"EN 100.679","w":"Campaign in the state's finance reports. It paid Gathering, Inc. $6,750 in 2024.","p":[68]},
+{"i":"dakota-wurth","n":"Dakota Wurth","a":"","t":"person","c":"EN 100.680","w":"Campaign in the state's finance reports. It paid Gathering, Inc. $6,500 in 2026.","p":[68]},
+{"i":"samuel-barlow","n":"Samuel Barlow","a":"","t":"person","c":"EN 100.681","w":"2026 candidate in House District 17. His campaign paid Gathering, Inc. $17,610 in 2026.","p":[68]},
+{"i":"dave-parke","n":"Dave Parke","a":"","t":"person","c":"EN 100.682","w":"Campaign in the state's finance reports. It paid Gathering, Inc. $14,000 in 2026.","p":[68]},
+{"i":"jon-stephenson","n":"Jon Stephenson","a":"","t":"person","c":"EN 100.683","w":"Campaign in the state's finance reports. It paid Gathering, Inc. $6,000 in 2026.","p":[68]},
+{"i":"mckay-jensen","n":"McKay Jensen","a":"","t":"person","c":"EN 100.684","w":"2026 campaign that received signature help from CMV PAC.","p":[68]},
+{"i":"battleground-usa","n":"Battleground USA LLC","a":"","t":"org","c":"EN 200.532","w":"Signature company in the 2023 U.S. House special election. Its owner was one of 13 people charged in…","p":[68]}];

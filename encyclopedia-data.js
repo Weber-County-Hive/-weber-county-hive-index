@@ -5939,6 +5939,7 @@ const ENTRIES = [
 { id:"stewart-barlow", call:"EN 100.582", type:"person", name:"Rep. Stewart E. Barlow",
   who:["Utah state representative (2026), per the Legislature's committee rosters.", "Legislature profile lists occupation: Physician and surgeon; education: University of Utah, B.S.;  Georgetown University, Medical Doctorate; district counties: Davis; serving since: Appointed September 1, 2011; professional affiliations: National Advisory Council, Weber State University; McKay-Dee Hospital Foundation; Utah Medical Association Foundation, Board Member and past President; Davis Volunteer Free Clinic Board, Trustee (le.utah.gov, read Dec. 6, 2026)."],
   links:[
+    {to:"samuel-barlow", rel:"Father of candidate Samuel (Sam) Barlow", date:"2026", rec:"HD-17 race file", url:"https://weber-county-hive.github.io/candidates2026/hd17-bitner-last.html"},
     {to:"utah-hospac", rel:"Utah HOSPAC gave $500 (1 payment, 2022)", rec:"Utah HOSPAC DEX exports, 2022–2026", url:"https://disclosures.utah.gov/"},
     {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $300 (1 payment, 2021)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
     {to:"utah-petroleum-association-pac", rel:"Utah Petroleum Association PAC gave $900 (3 payments, 2022–2024)", rec:"Utah Petroleum Association PAC ledger, 2020–2026", url:"https://disclosures.utah.gov/"},
@@ -7676,6 +7677,7 @@ const ENTRIES = [
 { id:"cmv-pac", call:"EN 200.67", type:"org", name:"CMV PAC (Count My Vote)",
   who:["Created Jan. 15, 2016 (Draper). $500,000+ traced 2020–2026; pays a standard $5,625 signature-gathering package to many candidates. Largest funders: the Utah Legacy Endowed Fund ($280,000), Gail Miller ($140,500), Scott Anderson."],
   links:[
+    {to:"mckay-jensen", rel:"Gave McKay Jensen \"Black Peak Signature Gathering\" worth $5,625", date:"2026", rec:"State 2026 year files, read Dec. 22, 2026", url:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"},
     {to:"taylor-morgan", rel:"Executive director and PAC officer: Taylor Morgan", rec:"CMV PAC case file", url:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"},
     {to:"david-may", rel:"PAC officer: David May", rec:"CMV PAC case file", url:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"},
     {to:"morgan-may-public-affairs", rel:"Paid the firm $60,211.50 (six payments)", date:"2026", rec:"State 2026 year files, read Dec. 22, 2026", url:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"},
@@ -12636,6 +12638,13 @@ const ENTRIES = [
 { id:"gathering-inc", call:"EN 200.479", type:"org", name:"Gathering, Inc.",
   who:["Signature-gathering company (also filed as \"Gather\"); 10 campaigns paid it $72,548.25 in 2026. A Spencer Stokes is listed with Casey Hill as an officer. Circulators for it and others were charged in 2025 over 2024 candidate petitions; charges are accusations, not convictions.", "Updated Dec. 22, 2026: the $72,548.25 counts only payments labeled signature gathering. Counting every label, state filers reported paying it $230,774.80 in 2026 and $869,234.45 from 2022 to 2026. Officers: Tanner Leatham, Casey Hill and Spencer Stokes."],
   links:[
+    {to:"travis-hoban", rel:"Travis Hoban paid it $10,500", date:"2024", rec:"State campaign finance search, read Dec. 22, 2026", url:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"},
+    {to:"kristy-pike", rel:"Kristy Pike paid it $1,000", date:"2022", rec:"State campaign finance search, read Dec. 22, 2026", url:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"},
+    {to:"amber-shill", rel:"Amber Shill paid it $6,750", date:"2024", rec:"State campaign finance search, read Dec. 22, 2026", url:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"},
+    {to:"dakota-wurth", rel:"Dakota Wurth paid it $6,500", date:"2026", rec:"State campaign finance search, read Dec. 22, 2026", url:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"},
+    {to:"samuel-barlow", rel:"Samuel Barlow paid it $17,610", date:"2026", rec:"State campaign finance search, read Dec. 22, 2026", url:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"},
+    {to:"dave-parke", rel:"Dave Parke paid it $14,000", date:"2026", rec:"State campaign finance search, read Dec. 22, 2026", url:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"},
+    {to:"jon-stephenson", rel:"Jon Stephenson paid it $6,000", date:"2026", rec:"State campaign finance search, read Dec. 22, 2026", url:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"},
     {to:"evan-vickers", rel:"Evan Vickers paid it $27,200", date:"2022", rec:"State campaign finance search, read Dec. 22, 2026", url:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"},
     {to:"robert-spendlove", rel:"Robert Spendlove paid it $8,500", date:"2022", rec:"State campaign finance search, read Dec. 22, 2026", url:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"},
     {to:"kay-christofferson", rel:"Kay Christofferson paid it $8,500", date:"2022", rec:"State campaign finance search, read Dec. 22, 2026", url:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"},
@@ -12992,14 +13001,16 @@ const ENTRIES = [
   pages:[{t:"Transparency: Who Gathers the Signatures", u:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"}] },
 
 { id:"bruce-hough", call:"EN 100.676", type:"person", name:"Bruce Hough",
-  who:["Republican candidate in the 2023 U.S. House special election. Thirteen signature gatherers were charged over petitions for his campaign. The charges were against the gatherers."],
+  who:["Republican candidate in the 2023 U.S. House special election. Thirteen people were charged over petition names in that race, including the owner of a signature company. The charges do not name the candidate.", "Corrected Dec. 22, 2026: this card first said only gatherers were charged."],
   links:[
+    {to:"battleground-usa", rel:"Its owner was charged over petitions in the race he ran in", date:"2023–2024", rec:"KSL, April 5, 2024", url:"https://www.ksl.com/article/50972648/13-charged-in-fraud-case-tied-to-2nd-district-election-signature-gathering"}
 ],
   pages:[{t:"Transparency: Who Gathers the Signatures", u:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"}] },
 
 { id:"empower-public-affairs", call:"EN 200.524", type:"org", name:"Empower Public Affairs",
   who:["Signature and campaign company formed Feb. 6, 2024. State filers paid it $50,430.63 in 2026."],
   links:[
+    {to:"jon-stephenson", rel:"Jon Stephenson paid it $3,500", date:"2026", rec:"State 2026 year files, read Dec. 22, 2026", url:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"},
     {to:"alejandro-puy", rel:"Principal: Alejandro Puy", rec:"Colorado business license record", url:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"},
     {to:"zachary-romsa", rel:"Principal: Zachary Romsa", rec:"Colorado business license record", url:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"},
     {to:"stephanie-hollist", rel:"Stephanie Hollist paid it $28,800", date:"2026", rec:"State 2026 year files, read Dec. 22, 2026", url:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"},
@@ -13064,6 +13075,62 @@ const ENTRIES = [
   who:["Company paid $11,000 by Derek Brown's 2024 campaign for attorney general."],
   links:[
     {to:"derek-brown", rel:"Derek Brown's 2024 campaign paid it $11,000", date:"2024", rec:"2024 campaign report", url:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"}],
+  pages:[{t:"Transparency: Who Gathers the Signatures", u:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"}] },
+
+{ id:"travis-hoban", call:"EN 100.677", type:"person", name:"Travis Hoban",
+  who:["Campaign in the state's finance reports. It paid Gathering, Inc. $10,500 in 2024."],
+  links:[
+    {to:"gathering-inc", rel:"Paid it $10,500", date:"2024", rec:"State campaign finance search, read Dec. 22, 2026", url:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"}],
+  pages:[{t:"Transparency: Who Gathers the Signatures", u:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"}] },
+
+{ id:"kristy-pike", call:"EN 100.678", type:"person", name:"Kristy Pike",
+  who:["Campaign in the state's finance reports. It paid Gathering, Inc. $1,000 in 2022."],
+  links:[
+    {to:"gathering-inc", rel:"Paid it $1,000", date:"2022", rec:"State campaign finance search, read Dec. 22, 2026", url:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"}],
+  pages:[{t:"Transparency: Who Gathers the Signatures", u:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"}] },
+
+{ id:"amber-shill", call:"EN 100.679", type:"person", name:"Amber Shill",
+  who:["Campaign in the state's finance reports. It paid Gathering, Inc. $6,750 in 2024."],
+  links:[
+    {to:"gathering-inc", rel:"Paid it $6,750", date:"2024", rec:"State campaign finance search, read Dec. 22, 2026", url:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"}],
+  pages:[{t:"Transparency: Who Gathers the Signatures", u:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"}] },
+
+{ id:"dakota-wurth", call:"EN 100.680", type:"person", name:"Dakota Wurth",
+  who:["Campaign in the state's finance reports. It paid Gathering, Inc. $6,500 in 2026."],
+  links:[
+    {to:"gathering-inc", rel:"Paid it $6,500", date:"2026", rec:"State campaign finance search, read Dec. 22, 2026", url:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"}],
+  pages:[{t:"Transparency: Who Gathers the Signatures", u:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"}] },
+
+{ id:"samuel-barlow", call:"EN 100.681", type:"person", name:"Samuel Barlow",
+  who:["2026 candidate in House District 17. His campaign paid Gathering, Inc. $17,610 in 2026."],
+  links:[
+    {to:"gathering-inc", rel:"Paid it $17,610", date:"2026", rec:"State campaign finance search, read Dec. 22, 2026", url:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"},
+    {to:"stewart-barlow", rel:"Son of Rep. Stewart Barlow", date:"2026", rec:"HD-17 race file", url:"https://weber-county-hive.github.io/candidates2026/hd17-bitner-last.html"}],
+  pages:[{t:"Transparency: Who Gathers the Signatures", u:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"}] },
+
+{ id:"dave-parke", call:"EN 100.682", type:"person", name:"Dave Parke",
+  who:["Campaign in the state's finance reports. It paid Gathering, Inc. $14,000 in 2026."],
+  links:[
+    {to:"gathering-inc", rel:"Paid it $14,000", date:"2026", rec:"State campaign finance search, read Dec. 22, 2026", url:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"}],
+  pages:[{t:"Transparency: Who Gathers the Signatures", u:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"}] },
+
+{ id:"jon-stephenson", call:"EN 100.683", type:"person", name:"Jon Stephenson",
+  who:["Campaign in the state's finance reports. It paid Gathering, Inc. $6,000 in 2026."],
+  links:[
+    {to:"gathering-inc", rel:"Paid it $6,000", date:"2026", rec:"State campaign finance search, read Dec. 22, 2026", url:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"},
+    {to:"empower-public-affairs", rel:"Paid it $3,500", date:"2026", rec:"State 2026 year files, read Dec. 22, 2026", url:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"}],
+  pages:[{t:"Transparency: Who Gathers the Signatures", u:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"}] },
+
+{ id:"mckay-jensen", call:"EN 100.684", type:"person", name:"McKay Jensen",
+  who:["2026 campaign that received signature help from CMV PAC."],
+  links:[
+    {to:"cmv-pac", rel:"Got \"Black Peak Signature Gathering\" worth $5,625", date:"2026", rec:"State 2026 year files, read Dec. 22, 2026", url:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"}],
+  pages:[{t:"Transparency: Who Gathers the Signatures", u:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"}] },
+
+{ id:"battleground-usa", call:"EN 200.532", type:"org", name:"Battleground USA LLC",
+  who:["Signature company in the 2023 U.S. House special election. Its owner was one of 13 people charged in April 2024. Charges are accusations."],
+  links:[
+    {to:"bruce-hough", rel:"Its owner was charged in the 2023 petition case. The charges do not name the candidate; Hough's campaign manager said the contractor turned names in to the campaign", date:"2023–2024", rec:"KSL, April 5, 2024", url:"https://www.ksl.com/article/50972648/13-charged-in-fraud-case-tied-to-2nd-district-election-signature-gathering"}],
   pages:[{t:"Transparency: Who Gathers the Signatures", u:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"}] }
 ];
 
