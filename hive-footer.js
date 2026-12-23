@@ -2,11 +2,102 @@
    Also adds the mission line and the Send a tip / Tips we checked / See a mistake buttons to any page footer that doesn't have them yet.
    "Page last updated" (from the nightly site index) + "Search every Hive page" + "Browse every page, by shelf".
    "Follow the Hive" links are added to any page that doesn't have them yet (Dec. 22, 2026).
+   New Hive look (Dec. 22, 2026): cream top bar, bee mark, navy footer, on any page that doesn't have hive-look.css of its own.
+   To change the look everywhere, change hive-look.css in this repo.
    Lives in the Hive library repo; each site loads it with one line, so a change here updates every page. */
 (function () {
   if (window.__hiveFooter) return; window.__hiveFooter = true;
   var LIB = 'https://weber-county-hive.github.io/-weber-county-hive-index/';
   var MON = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.'];
+  // the new Hive look: runs right away so the bar changes before the footer loads
+  function look() {
+    if (document.querySelector('link[href*="hive-look.css"]')) return;
+    var bar = document.querySelector('.hb-bar'), hf = document.querySelector('.hb-foot');
+    if (!bar && !hf) return;
+    var c = document.createElement('style');
+    c.textContent = '.hb-bar{background:#FAF6EC!important;border-bottom:3px solid #A9822F!important}.hb-bar .hb-name{color:#14213D!important}.hb-bar .hb-sub{color:#8A6A1F!important}.hb-foot{background:#14213D!important}';
+    document.head.appendChild(c);
+    var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = LIB + 'hive-look.css'; document.head.appendChild(l);
+    [bar, hf].forEach(function (b) {
+      if (!b) return;
+      var i = b.querySelector('img'), n = b.querySelector('.hb-name'), u = b.querySelector('.hb-sub');
+      if (i) { i.removeAttribute('srcset'); i.src = LIB + 'hive-bee-mark.png'; i.alt = b === bar ? 'Weber County Hive bee mark' : ''; }
+      if (n) n.textContent = 'Weber County Hive';
+      if (u) u.textContent = 'Utah Hive Politics';
+    });
+    var t = hf && hf.querySelector('.hb-tag');
+    if (t) t.textContent = 'Local roots \u00b7 Statewide reporting \u00b7 Public records \u00b7 You decide';
+  }
+  // easier reading: no words under 14px on any page. Charts, maps and diagrams are left alone.
+  var MIN = 14;
+  function px(v) { var m = /^([\d.]+)(px|rem|pt)$/.exec(v || ''); return m ? m[1] * (m[2] === 'rem' ? parseFloat(getComputedStyle(document.documentElement).fontSize) : m[2] === 'pt' ? 4 / 3 : 1) : 0; }
+  function inChart(sel) {
+    if (/svg|text\b|tspan|leaflet|mermaid|axis|tick|chart|node|edge/i.test(sel)) return true;
+    try { return [].some.call(document.querySelectorAll(sel), function (e) { return e.namespaceURI === 'http://www.w3.org/2000/svg'; }); } catch (x) { return true; }
+  }
+  function sizes() {
+    function walk(rules) {
+      [].forEach.call(rules, function (q) {
+        if (q.type === 4 && /print/.test(q.media.mediaText)) return;
+        if (q.cssRules && q.cssRules.length && q.type !== 1) return walk(q.cssRules);
+        if (!q.style) return;
+        var z = px(q.style.fontSize);
+        if (z >= 5 && z < MIN && !inChart(q.selectorText || '')) q.style.setProperty('font-size', MIN + 'px', q.style.getPropertyPriority('font-size'));
+      });
+    }
+    [].forEach.call(document.styleSheets, function (h) { if (h.__hive) return; try { walk(h.cssRules); h.__hive = true; } catch (x) {} });
+    [].forEach.call(document.querySelectorAll('[style*="font"]'), function (e) {
+      var z = px(e.style.fontSize);
+      if (z >= 5 && z < MIN && e.namespaceURI !== 'http://www.w3.org/2000/svg') e.style.fontSize = MIN + 'px';
+    });
+  }
+  // a table or box wider than the phone slides sideways inside its own box, so the page itself stays put
+  function fit() {
+    if (!document.getElementById('hive-wrap')) {
+      var c = document.createElement('style'); c.id = 'hive-wrap';
+      c.textContent = '@media(max-width:700px){body{overflow-wrap:break-word}p,li,dd,.rec,.clause-quote,.sources a{overflow-wrap:anywhere}.start-here-head,.card-bottom{flex-wrap:wrap;overflow-wrap:anywhere}.start-here-head *{min-width:0}img,video,iframe{max-width:100%}.candidate-cards,.docket-grid{grid-template-columns:minmax(0,1fr)!important}.card-bottom *{min-width:0;white-space:normal}.stack-layer,.tile,.stats,.tr{flex-wrap:wrap;min-width:0}.stack-layer *,.tile *,.stats *{min-width:0;white-space:normal}.tl-axis{overflow:hidden}}';
+      document.head.appendChild(c);
+    }
+    var W = document.documentElement.clientWidth;
+    if (W > 900) return;
+    [].forEach.call(document.querySelectorAll('table'), function (t) {
+      if (t.parentNode.className === 'hive-slide' || t.getBoundingClientRect().right <= W + 1) return;
+      for (var p = t.parentElement; p && p !== document.body; p = p.parentElement) if (/auto|scroll/.test(getComputedStyle(p).overflowX)) return;
+      var d = document.createElement('div'); d.className = 'hive-slide'; d.style.cssText = 'overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%';
+      t.parentNode.insertBefore(d, t); d.appendChild(t);
+    });
+  }
+  // bar, footer and call-number box: any words too close to their background color turn cream (links gold) or navy
+  function readable() {
+    function lum(c) { var m = (c.match(/[\d.]+/g) || [0, 0, 0]).map(Number); function f(x) { x /= 255; return x <= 0.03928 ? x / 12.92 : Math.pow((x + 0.055) / 1.055, 2.4); } return { l: 0.2126 * f(m[0]) + 0.7152 * f(m[1]) + 0.0722 * f(m[2]), a: m.length > 3 ? m[3] : 1 }; }
+    [].forEach.call(document.querySelectorAll('.hb-bar *,.hb-foot *,.hbx-slim,.hbx-slim *,.hbx-shelfwrap *,.topbar *,body>footer,body>footer *'), function (e) {
+      if (![].some.call(e.childNodes, function (n) { return n.nodeType === 3 && n.nodeValue.trim(); })) return;
+      var b = null, p = e, g, t = lum(getComputedStyle(e).color);
+      for (; p; p = p.parentElement) { g = getComputedStyle(p); if (g.backgroundImage !== 'none') return; b = lum(g.backgroundColor); if (b.a > 0.9) break; b = null; }
+      if (!b) return;
+      if ((Math.max(b.l, t.l) + 0.05) / (Math.min(b.l, t.l) + 0.05) >= 4.5) return;
+      e.style.setProperty('color', b.l < 0.2 ? (e.closest('a') ? '#F2C94C' : '#F5F1E6') : '#14213D', 'important');
+    });
+  }
+  // diagrams: when a flowchart shrinks until its words can't be read, show it at a readable size in a box that slides sideways
+  function charts() {
+    [].forEach.call(document.querySelectorAll('.mermaid svg'), function (g) {
+      if (g.getAttribute('data-hive')) return;
+      var v = g.viewBox && g.viewBox.baseVal, w = g.getBoundingClientRect().width;
+      if (!v || !v.width || !w) return;
+      if (16 * w / v.width >= 12.5) return;
+      g.setAttribute('data-hive', '1');
+      var m = g.closest('.mermaid'), want = Math.round(v.width * 15 / 16);
+      g.style.setProperty('max-width', 'none', 'important'); g.style.setProperty('width', want + 'px', 'important'); g.style.setProperty('height', 'auto', 'important'); g.style.setProperty('display', 'block'); g.style.setProperty('margin', '0');
+      m.style.setProperty('overflow-x', 'auto', 'important'); m.style.setProperty('display', 'block', 'important'); m.style.setProperty('max-width', '100%', 'important'); m.style.setProperty('min-width', '0', 'important'); m.style.setProperty('width', 'auto', 'important'); m.style.setProperty('text-align', 'left'); m.style.webkitOverflowScrolling = 'touch';
+      m.setAttribute('tabindex', '0');
+      var n = document.createElement('p'); n.className = 'hive-slide-note';
+      n.style.cssText = 'font:700 16px/1.4 Arial,sans-serif;margin:0 0 8px;text-align:left';
+      n.textContent = 'Slide the chart sideways to see all of it \u2192';
+      m.parentNode.insertBefore(n, m);
+    });
+  }
+  look(); sizes();
   function key() {
     var host = location.hostname.toLowerCase(), parts = location.pathname.split('/').filter(Boolean);
     if (!parts.length) return '';
@@ -19,20 +110,21 @@
     var st = document.createElement('style');
     st.textContent = '#hive-footer{background:#14213d;color:#f5f1e6;padding:16px 18px;font:600 1.05rem/1.6 Inter,Arial,sans-serif;text-align:center;border-top:1px solid #2c3e5c}' +
       '#hive-footer a{color:#f2c94c;font-weight:700}#hive-footer .hf-sep{color:#8fa0b8;margin:0 8px}' +
-      '#hive-footer.hf-in{background:transparent;border-top:0;border-bottom:1px solid rgba(217,180,90,.35);margin:-26px -20px 22px}' +
+      '#hive-footer.hf-in{background:transparent;border-top:0;border-bottom:1px solid rgba(217,180,90,.35);margin:-26px 0 22px}' +
       '#hive-follow{text-align:center;color:#f5f1e6;font:18px/1.9 Georgia,serif;max-width:860px;margin:16px auto 4px;padding:0 18px}#hive-follow b{color:#D9B45A}#hive-follow a{color:#fff;text-decoration:underline;text-decoration-color:#D9B45A;text-underline-offset:3px;padding:4px 0}#hive-follow.hw-out{background:#14213d;max-width:none;margin:0;padding:14px 18px}' +
       '#hive-tips{text-align:center;padding:6px 18px 4px;font-family:Georgia,serif}' +
       '#hive-tips .ht-line{color:#f5f1e6;font-size:17px;line-height:1.55;max-width:760px;margin:16px auto 0}' +
       '#hive-tips .ht-btns{margin:16px 0 6px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}' +
       '#hive-tips .ht-btn{display:inline-block;border:2px solid #D9B45A;background:#D9B45A;color:#14213D;font:700 17px Georgia,serif;padding:11px 20px;border-radius:6px;text-decoration:none}' +
       '#hive-tips .ht-btn2{background:transparent;color:#D9B45A}' +
-      '#hive-tips .ht-small{font-size:14px;color:#c9b98f;margin:8px 0 0}';
+      '#hive-tips .ht-small{font-size:16px;color:#D8D3C4;margin:8px 0 0}';
     document.head.appendChild(st);
     var f = document.createElement('div');
     f.id = 'hive-footer';
     f.innerHTML = (dateText ? '<span>Page last updated ' + dateText + '</span><span class="hf-sep">&middot;</span>' : '') +
       '<a id="hf-search" href="' + LIB + 'index.html">Search every Hive page</a><span class="hf-sep">&middot;</span>' +
-      '<a href="' + LIB + 'all-pages.html">Browse every page, by shelf</a>';
+      '<a href="' + LIB + 'all-pages.html">Browse every page, by shelf</a><span class="hf-sep">&middot;</span>' +
+      '<a href="' + LIB + 'encyclopedia.html">Look up a name in the Encyclopedia</a>';
     // carry any words typed in this page's own search box over to the every-page search
     f.querySelector('#hf-search').addEventListener('click', function (e) {
       var box = document.querySelector('.hbx input[type=search], .hbx input[type=text], input[type=search]');
@@ -74,6 +166,8 @@
     }
   }
   function start() {
+    look(); sizes(); fit();
+    window.addEventListener('load', function () { sizes(); fit(); readable(); setTimeout(readable, 800); [300, 1200, 3000, 6000].forEach(function (t) { setTimeout(charts, t); }); document.addEventListener('toggle', function () { setTimeout(charts, 300); }, true); });
     fetch(LIB + 'data/updated.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
       var iso = d && d.pages && d.pages[key()], txt = '';
       if (iso) { var p = iso.split('-'); txt = MON[+p[1] - 1] + ' ' + (+p[2]) + ', ' + p[0]; }
