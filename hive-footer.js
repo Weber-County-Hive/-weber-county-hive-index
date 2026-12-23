@@ -154,6 +154,31 @@
       else if (hb) hb.appendChild(fw);
       else { fw.className = 'hw-out'; f.parentNode.insertBefore(fw, f.nextSibling); }
     }
+    // fold-out list of this page's people and groups, from the Encyclopedia; the list loads only when a reader opens it
+    (function () {
+      var d = document.createElement('details'); d.id = 'hive-names';
+      var c = document.createElement('style');
+      c.textContent = '#hive-names{background:#FAF6EC;color:#14213D;border:2px solid #A9822F;border-radius:8px;max-width:900px;margin:28px auto;font:18px/1.5 Georgia,serif;text-align:left}#hive-names summary{cursor:pointer;font-weight:700;font-size:20px;padding:14px 18px}#hive-names ul{list-style:none;margin:0;padding:0 18px 16px;columns:2 300px;column-gap:28px}#hive-names li{break-inside:avoid;padding:7px 0;border-top:1px solid #e4d9bd}#hive-names a{color:#14213D;font-weight:700}#hive-names p{margin:0;padding:0 18px 16px}@media(max-width:940px){#hive-names{margin:28px 16px}}';
+      document.head.appendChild(c);
+      d.innerHTML = '<summary>People and groups on this page (tap to open)</summary><p>Loading\u2026</p>';
+      d.addEventListener('toggle', function () {
+        if (!d.open || d.getAttribute('data-on')) return; d.setAttribute('data-on', '1');
+        var s = document.createElement('script'); s.src = LIB + 'encyclopedia-names.js';
+        s.onload = function () {
+          var me = decodeURIComponent(location.href.split(/[?#]/)[0]).toLowerCase().replace(/index\.html$/, ''), at = {};
+          ENC_PAGES.forEach(function (p, i) { if (decodeURIComponent(p[1].split(/[?#]/)[0]).toLowerCase().replace(/index\.html$/, '') === me) at[i] = 1; });
+          var L = ENC_NAMES.filter(function (n) { return n.p.some(function (i) { return at[i]; }); }).sort(function (a, b) { return a.n < b.n ? -1 : 1; });
+          var p = d.querySelector('p');
+          if (!L.length) { p.innerHTML = 'No cards point to this page yet. <a href="' + LIB + 'encyclopedia.html">Search the Encyclopedia</a>'; return; }
+          var u = document.createElement('ul');
+          u.innerHTML = L.map(function (n) { return '<li><a href="' + LIB + 'encyclopedia.html#' + n.i + '">' + n.n + '</a></li>'; }).join('');
+          d.replaceChild(u, p);
+        };
+        document.head.appendChild(s);
+      });
+      var stop = document.querySelector('.hbx-shelfwrap') || hb || f; while (stop.parentNode && stop.parentNode !== document.body) stop = stop.parentNode;
+      document.body.insertBefore(d, stop);
+    })();
     // same tip buttons on every page: add them only where the page doesn't already have them
     if (!document.querySelector('.hb-tips')) {
       var T = LIB + 'tips.html';
