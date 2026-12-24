@@ -143,10 +143,10 @@
       fw.id = 'hive-follow';
       fw.innerHTML = '<b>Follow the Hive:</b> ' + [
         ['https://webercountyhive.substack.com/subscribe', 'Subscribe free on Substack'],
-        ['https://www.youtube.com/@WeberCountyHive', 'YouTube @WeberCountyHive'],
+        ['https://www.youtube.com/@uthive', 'YouTube @uthive'],
         ['https://www.instagram.com/uthivepolitics/', 'Instagram @uthivepolitics'],
         ['https://www.facebook.com/1143312335530461', 'Facebook: Weber County Hive'],
-        ['https://www.tiktok.com/@webercountyhive', 'TikTok @webercountyhive'],
+        ['https://www.tiktok.com/@uthivepolitics', 'TikTok @uthivepolitics'],
         ['https://bsky.app/profile/webercountyhive.bsky.social', 'Bluesky']
       ].map(function (x) { return '<a href="' + x[0] + '">' + x[1] + '</a>'; }).join(' &middot; ');
       var tips = hb && hb.querySelector('.hb-tips');
