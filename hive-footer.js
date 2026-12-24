@@ -2,6 +2,7 @@
    Also adds the mission line and the Send a tip / Tips we checked / See a mistake buttons to any page footer that doesn't have them yet.
    "Page last updated" (from the nightly site index) + "Search every Hive page" + "Browse every page, by shelf".
    "Follow the Hive" links are added to any page that doesn't have them yet (Dec. 22, 2026).
+   Records Fund box is added to any page that doesn't already link to the fund (Dec. 24, 2026).
    New Hive look (Dec. 22, 2026): cream top bar, bee mark, navy footer, on any page that doesn't have hive-look.css of its own.
    To change the look everywhere, change hive-look.css in this repo.
    Lives in the Hive library repo; each site loads it with one line, so a change here updates every page. */
@@ -153,6 +154,18 @@
       if (tips) tips.parentNode.insertBefore(fw, tips);
       else if (hb) hb.appendChild(fw);
       else { fw.className = 'hw-out'; f.parentNode.insertBefore(fw, f.nextSibling); }
+    }
+    // Records Fund box (Dec. 24, 2026): on every page, unless the page already links to the fund
+    if (!document.querySelector('a[href*="buy.stripe.com/bJecN6evZ5n25W2aqJfQI00"], a[href*="hive-records-fund"], a[href*="tinyurl.com/WCHfund"]')) {
+      var rf = document.createElement('div');
+      rf.id = 'hive-fund';
+      var rc = document.createElement('style');
+      rc.textContent = '#hive-fund{background:#FAF6EC;color:#14213D;border:2px solid #A9822F;border-radius:8px;max-width:900px;margin:24px auto;padding:16px 20px;font:20px/1.5 Georgia,serif;text-align:center}#hive-fund b{font-size:22px}#hive-fund .rf-btn{display:inline-block;background:#14213D;color:#fff;font-weight:700;padding:10px 20px;border-radius:6px;text-decoration:none;margin:10px 8px 0}#hive-fund .rf-btn2{background:#fff;color:#14213D;border:2px solid #14213D}@media(max-width:940px){#hive-fund{margin:24px 16px}}';
+      document.head.appendChild(rc);
+      rf.innerHTML = '<b>Help pay for public records.</b> Records requests, fees and data cost money. The Hive Records Fund pays for them, and every record we get is posted for you to read.<br>' +
+        '<a class="rf-btn" href="https://buy.stripe.com/bJecN6evZ5n25W2aqJfQI00">Give to the Records Fund</a>' +
+        '<a class="rf-btn rf-btn2" href="https://weber-county-hive.github.io/Transparency/hive-records-fund.html">What the fund pays for</a>';
+      if (hb) hb.insertBefore(rf, hb.firstChild.nextSibling); else f.parentNode.insertBefore(rf, f);
     }
     // fold-out list of this page's people and groups, from the Encyclopedia; the list loads only when a reader opens it
     (function () {
