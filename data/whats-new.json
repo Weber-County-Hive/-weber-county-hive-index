@@ -1,7 +1,343 @@
 {
- "built": "2026-12-25T16:32:55.377Z",
- "since": "2026-12-18",
+ "built": "2026-12-26T15:40:37.986Z",
+ "since": "2026-12-19",
  "items": [
+  {
+   "repo": "-weber-county-hive-index",
+   "url": "https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html",
+   "title": "The Hive Encyclopedia — Who's Connected to Whom, by the Record",
+   "desc": "Every person and organization in Weber County Hive research, with who they are connected to, how, and the public record that shows it.",
+   "kind": "Updated",
+   "date": "2026-12-26T09:56:43-05:00"
+  },
+  {
+   "repo": "Taxation",
+   "url": "https://weber-county-hive.github.io/Taxation/weber-county-taxes-2026.html",
+   "title": "Weber County Taxes in 2026: The New Sales Tax and the Property Tax Increases — The Weber County Hive",
+   "desc": "What Weber County, its cities and its districts decided in 2026, what each costs, and how those increases compare with the rest of Utah.",
+   "kind": "Updated",
+   "date": "2026-12-26T09:55:56-05:00"
+  },
+  {
+   "repo": "Bill-Tracker",
+   "url": "https://weber-county-hive.github.io/Bill-Tracker/weber-hive-sb206.html",
+   "title": "CASE 2026-206 — S.B. 206, Tax Amendments — The Weber County Hive",
+   "desc": "",
+   "kind": "Updated",
+   "date": "2026-12-26T09:55:11-05:00"
+  },
+  {
+   "repo": "webercountyhive-coder/referendum",
+   "url": "https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html",
+   "title": "Roy Prop 10: The Tax Referendum",
+   "desc": "Roy City",
+   "kind": "Updated",
+   "date": "2026-12-26T09:54:34-05:00"
+  },
+  {
+   "repo": "Transparency",
+   "url": "https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation-part-2.html",
+   "title": "A New Line on the Bill, Part 2: Who Decides, and How to Take Part | The Weber County Hive",
+   "desc": "Weber Fire District says annexing Roy and Riverdale is not a tax increase. The district levy would still be a new line on the bill, and state law requires each city to cut its own rate. What the records show before the Oct. 1 hearings.",
+   "kind": "Updated",
+   "date": "2026-12-26T09:53:06-05:00"
+  },
+  {
+   "repo": "Transparency",
+   "url": "https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation-plain.html",
+   "title": "Roy and Riverdale's Fire Annexation, in Plain Words | Utah Hive Politics",
+   "desc": "Weber Fire District says annexing Roy and Riverdale is not a tax increase. The district levy would still be a new line on the bill, and state law requires each city to cut its own rate. What the records show before the Oct. 1 hearings.",
+   "kind": "Updated",
+   "date": "2026-12-26T09:53:06-05:00"
+  },
+  {
+   "repo": "Transparency",
+   "url": "https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation.html",
+   "title": "A New Line on the Bill: Roy and Riverdale's Fire District Annexation | The Weber County Hive",
+   "desc": "Weber Fire District says annexing Roy and Riverdale is not a tax increase. The district levy would still be a new line on the bill, and state law requires each city to cut its own rate. What the records show before the Oct. 1 hearings.",
+   "kind": "Updated",
+   "date": "2026-12-26T09:53:06-05:00"
+  },
+  {
+   "repo": "sunday_buzz",
+   "url": "https://weber-county-hive.github.io/sunday_buzz/2026-12-27.html",
+   "title": "The Sunday Buzz — Dec. 27, 2026 — Utah Hive Politics",
+   "desc": "Issue 14: how long Utah keeps plate reader data, a data center park’s first county vote in Carbon County, a bill to end developer-created towns, Beaver County’s energy docket, and a Christmas truce.",
+   "kind": "New",
+   "date": "2026-12-26T09:51:39-05:00"
+  },
+  {
+   "repo": "sunday_buzz",
+   "url": "https://weber-county-hive.github.io/sunday_buzz/",
+   "title": "The Sunday Buzz — Utah Hive Politics",
+   "desc": "The Sunday Buzz: the weekly recap from Utah Hive Politics and The Weber County Hive. Every story and case file from the week, linked to its source.",
+   "kind": "Updated",
+   "date": "2026-12-26T09:51:39-05:00"
+  },
+  {
+   "repo": "Transparency",
+   "url": "https://weber-county-hive.github.io/Transparency/selling-the-vote.html",
+   "title": "Selling the Vote: The Business of Political Marketing in Utah | Utah Hive Politics",
+   "desc": "What Utah campaigns spent on ads, mail, polls and signature gathering, what must be disclosed, and the bills whose names promised one thing while the law did another.",
+   "kind": "Updated",
+   "date": "2026-12-26T00:42:00-05:00"
+  },
+  {
+   "repo": "Bill-Tracker",
+   "url": "https://weber-county-hive.github.io/Bill-Tracker/weber-hive-hb510.html",
+   "title": "CASE 2026-510 — H.B. 510, Municipal Incorporation Modifications — The Weber County Hive",
+   "desc": "A bill to give counties a role before a new town is created. It passed the House 68 to 0 and failed in the Senate by one vote.",
+   "kind": "Updated",
+   "date": "2026-12-26T00:41:18-05:00"
+  },
+  {
+   "repo": "Transparency",
+   "url": "https://weber-county-hive.github.io/Transparency/sb258-preliminary-municipalities.html",
+   "title": "One Vote, Four Checks — The Weber County Hive",
+   "desc": "A 2024 Utah law lets landowners start a new town with no county vote. A 2026 bill to give counties a role failed by one vote.",
+   "kind": "Updated",
+   "date": "2026-12-26T00:20:13-05:00"
+  },
+  {
+   "repo": "Bill-Tracker",
+   "url": "https://weber-county-hive.github.io/Bill-Tracker/sb258-preliminary-municipalities.html",
+   "title": "One Vote, Four Checks — The Weber County Hive",
+   "desc": "A 2024 Utah law lets landowners start a new town with no county vote. A 2026 bill to give counties a role failed by one vote.",
+   "kind": "Updated",
+   "date": "2026-12-26T00:19:39-05:00"
+  },
+  {
+   "repo": "committees",
+   "url": "https://weber-county-hive.github.io/committees/weber-hive-committee-political-subdivisions-government-operations.html",
+   "title": "Who Sets the Rules for Utah's Cities, Counties and Elections? — Weber County Hive",
+   "desc": "Who sits on Utah's 2027 Political Subdivisions and Government Operations committees, how past bills did there, and the bills already waiting, including new steps before an open meetings lawsuit.",
+   "kind": "New",
+   "date": "2026-12-26T00:17:12-05:00"
+  },
+  {
+   "repo": "pac",
+   "url": "https://weber-county-hive.github.io/pac/h3-pac.html",
+   "title": "H3 PAC | The Weber County Hive — PAC",
+   "desc": "",
+   "kind": "Updated",
+   "date": "2026-12-25T23:51:08-05:00"
+  },
+  {
+   "repo": "Bill-Tracker",
+   "url": "https://weber-county-hive.github.io/Bill-Tracker/weber-hive-2026-hb422.html",
+   "title": "PID Board Disclosures, and a Way to Close a PID — H.B. 422 (2026) | The Weber County Hive",
+   "desc": "H.B. 422 would have made appointed PID board members post conflict-of-interest disclosures and required a district to dissolve once its debts were paid. It passed the House 66–1 and a Senate committee 5–0, then died at the end of the session.",
+   "kind": "Updated",
+   "date": "2026-12-25T23:48:48-05:00"
+  },
+  {
+   "repo": "Bill-Tracker",
+   "url": "https://weber-county-hive.github.io/Bill-Tracker/weber-hive-2027-bill-files.html",
+   "title": "2027 Bill Files to Watch | The Legislative Docket",
+   "desc": "Every open bill file for Utah",
+   "kind": "Updated",
+   "date": "2026-12-25T23:48:48-05:00"
+  },
+  {
+   "repo": "Bill-Tracker",
+   "url": "https://weber-county-hive.github.io/Bill-Tracker/weber-hive-hb457.html",
+   "title": "County Islands and the County Auditor — H.B. 457 | The Weber County Hive",
+   "desc": "",
+   "kind": "Updated",
+   "date": "2026-12-25T23:48:48-05:00"
+  },
+  {
+   "repo": "committees",
+   "url": "https://weber-county-hive.github.io/committees/",
+   "title": "Committees Board — Weber County Hive",
+   "desc": "",
+   "kind": "Updated",
+   "date": "2026-12-25T23:48:15-05:00"
+  },
+  {
+   "repo": "committees",
+   "url": "https://weber-county-hive.github.io/committees/weber-hive-committee-board-rubric.html",
+   "title": "15 Boards You Never Voted On — Weber County Hive",
+   "desc": "Since 2023, Utah lawmakers created boards over water, energy, housing loans, public money and your data. Voters fill none of the seats. See who does.",
+   "kind": "Updated",
+   "date": "2026-12-25T23:48:15-05:00"
+  },
+  {
+   "repo": "committees",
+   "url": "https://weber-county-hive.github.io/committees/weber-hive-committee-economic-development.html",
+   "title": "Economic Development & Workforce Services: Who Checks the Authorities? — Weber County Hive",
+   "desc": "Utah",
+   "kind": "Updated",
+   "date": "2026-12-25T23:48:15-05:00"
+  },
+  {
+   "repo": "committees",
+   "url": "https://weber-county-hive.github.io/committees/weber-hive-committee-revenue-taxation.html",
+   "title": "Who Writes Utah's Tax Rules? The Revenue and Taxation Committees — Weber County Hive",
+   "desc": "Who sits on Utah's 2027 Revenue and Taxation committees, the tax bills already waiting, and the bill that would end three reports on big changes in property values.",
+   "kind": "New",
+   "date": "2026-12-25T23:48:15-05:00"
+  },
+  {
+   "repo": "Transparency",
+   "url": "https://weber-county-hive.github.io/Transparency/history-repeating-free-land-affordable-housing.html",
+   "title": "History Repeating: Free Land Then, Affordable Housing Now | The Weber County Hive",
+   "desc": "",
+   "kind": "New",
+   "date": "2026-12-25T23:46:59-05:00"
+  },
+  {
+   "repo": "candidates2026",
+   "url": "https://weber-county-hive.github.io/candidates2026/six-questions-every-candidate.html",
+   "title": "Questions Every Utah Candidate Should Answer — Weber County Hive",
+   "desc": "Questions every Utah candidate should answer about money, power, records, taxes, water and unelected boards.",
+   "kind": "Updated",
+   "date": "2026-12-25T22:45:34-05:00"
+  },
+  {
+   "repo": "Transparency",
+   "url": "https://weber-county-hive.github.io/Transparency/two-nonprofits-same-two-leaders.html",
+   "title": "Two Nonprofits, the Same Two Leaders | The Weber County Hive",
+   "desc": "State and IRS records list Jed Nilson as president and Mike Ostermiller as treasurer of two Ogden nonprofits. What each group does, what its records show, and what to ask.",
+   "kind": "New",
+   "date": "2026-12-25T22:45:23-05:00"
+  },
+  {
+   "repo": "bait-and-switch",
+   "url": "https://weber-county-hive.github.io/bait-and-switch/weber-hive-bait-and-switch-part-2.html",
+   "title": "Bills That Did the Opposite, Part 2 — The Weber County Hive",
+   "desc": "Four more Utah bills that changed on the way to becoming law, and the pattern across all of them.",
+   "kind": "Updated",
+   "date": "2026-12-25T22:45:04-05:00"
+  },
+  {
+   "repo": "bait-and-switch",
+   "url": "https://weber-county-hive.github.io/bait-and-switch/weber-hive-bait-and-switch.html",
+   "title": "Bills That Did the Opposite — The Weber County Hive",
+   "desc": "Utah bills whose final version did something different from what they first promised. Part 1: food tax, lake commissioner, water protests, air board.",
+   "kind": "Updated",
+   "date": "2026-12-25T22:45:04-05:00"
+  },
+  {
+   "repo": "Transparency",
+   "url": "https://weber-county-hive.github.io/Transparency/holding-power.html",
+   "title": "Holding Power: How the Rules Kept One Party in Charge | Utah Hive Politics",
+   "desc": "How Utah",
+   "kind": "Updated",
+   "date": "2026-12-25T22:44:34-05:00"
+  },
+  {
+   "repo": "Transparency",
+   "url": "https://weber-county-hive.github.io/Transparency/weber-hive-bait-and-switch-part-2.html",
+   "title": "Bills That Did the Opposite, Part 2 — The Weber County Hive",
+   "desc": "Four more Utah bills that changed on the way to becoming law, and the pattern across all of them.",
+   "kind": "Updated",
+   "date": "2026-12-25T22:44:34-05:00"
+  },
+  {
+   "repo": "Transparency",
+   "url": "https://weber-county-hive.github.io/Transparency/weber-hive-bait-and-switch.html",
+   "title": "Bills That Did the Opposite — The Weber County Hive",
+   "desc": "Utah bills whose final version did something different from what they first promised. Part 1: food tax, lake commissioner, water protests, air board.",
+   "kind": "Updated",
+   "date": "2026-12-25T22:44:34-05:00"
+  },
+  {
+   "repo": "Bill-Tracker",
+   "url": "https://weber-county-hive.github.io/Bill-Tracker/weber-hive-hb373.html",
+   "title": "CASE 2024-373-BSW — H.B. 392 & H.B. 373, Repealing the Board It Created — The Weber County Hive",
+   "desc": "How Utah created an air policy advisory board in 2017 and repealed it in 2024, with the votes, the seats and what the law says now.",
+   "kind": "Updated",
+   "date": "2026-12-25T22:44:04-05:00"
+  },
+  {
+   "repo": "committees",
+   "url": "https://weber-county-hive.github.io/committees/weber-hive-committee-cib-confirmation.html",
+   "title": "Who Hands Out the Mineral Lease Money — Senate Economic Development & Workforce Services Confirmation Committee — Weber County Hive",
+   "desc": "The Senate committee that vets the governor",
+   "kind": "Updated",
+   "date": "2026-12-25T22:43:33-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/mike-ostermiller.html",
+   "title": "Mike Ostermiller | Unelected Power | The Weber County Hive",
+   "desc": "",
+   "kind": "Updated",
+   "date": "2026-12-25T22:41:07-05:00"
+  },
+  {
+   "repo": "Transparency",
+   "url": "https://weber-county-hive.github.io/Transparency/nilson-foundation.html",
+   "title": "Ten Days — The Nilson Foundation's 501(c)(3) Claim | Transparency",
+   "desc": "",
+   "kind": "Updated",
+   "date": "2026-12-25T22:40:38-05:00"
+  },
+  {
+   "repo": "PIDS-Utah",
+   "url": "https://weber-county-hive.github.io/PIDS-Utah/weber-pid-school-funds.html",
+   "title": "Where Does Your School-Tax Dollar Go? | The Weber County Hive",
+   "desc": "",
+   "kind": "Updated",
+   "date": "2026-12-25T22:40:07-05:00"
+  },
+  {
+   "repo": "Taxation",
+   "url": "https://weber-county-hive.github.io/Taxation/taxation-for-beginners.html",
+   "title": "Taxation for Beginners — Weber County Hive",
+   "desc": "",
+   "kind": "Updated",
+   "date": "2026-12-25T21:02:17-05:00"
+  },
+  {
+   "repo": "webercountyhive-coder/Data-Centers",
+   "url": "https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-nuclear-projects.html",
+   "title": "Utah's Nuclear Projects and the Data Centers Behind Them | The Weber County Hive",
+   "desc": "Every nuclear project and proposal in Utah as of October 2026, where each one stands, and what the public record says about who would use the power.",
+   "kind": "Updated",
+   "date": "2026-12-25T20:18:12-05:00"
+  },
+  {
+   "repo": "webercountyhive-coder/Data-Centers",
+   "url": "https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-west-weber-nuclear.html",
+   "title": "West Weber: Zoned for Data Centers, Now Talking Nuclear | The Weber County Hive",
+   "desc": "Weber County made data centers a permitted use on West Weber port land in 2023. State law now lets big power users build their own plants. In 2026 the county began public talks on nuclear. What the records show, in order.",
+   "kind": "Updated",
+   "date": "2026-12-25T20:18:12-05:00"
+  },
+  {
+   "repo": "Transparency",
+   "url": "https://weber-county-hive.github.io/Transparency/powder-mountain-rewritten-agreement-plain.html",
+   "title": "Powder Mountain's New Deal, in Plain Words",
+   "desc": "Plain-words version: what Powder Mountain",
+   "kind": "Updated",
+   "date": "2026-12-25T20:17:43-05:00"
+  },
+  {
+   "repo": "Transparency",
+   "url": "https://weber-county-hive.github.io/Transparency/powder-mountain-rewritten-agreement.html",
+   "title": "Powder Mountain's Rewritten Agreement: What It Keeps, Drops and Costs",
+   "desc": "Powder Mountain",
+   "kind": "Updated",
+   "date": "2026-12-25T20:17:43-05:00"
+  },
+  {
+   "repo": "Transparency",
+   "url": "https://weber-county-hive.github.io/Transparency/records-we-asked-for.html",
+   "title": "Records We Asked For | The Weber County Hive",
+   "desc": "Public records requests from The Weber County Hive: what we asked for, who we asked, and what came back.",
+   "kind": "New",
+   "date": "2026-12-25T20:17:43-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/stratos-who-pays.html",
+   "title": "Stratos: Who Pays, Who Gets Paid | Unelected Power | Utah Hive Politics",
+   "desc": "MIDA",
+   "kind": "Updated",
+   "date": "2026-12-25T11:53:07-05:00"
+  },
   {
    "repo": "webercountyhive-coder/countyofficials",
    "url": "https://webercountyhive-coder.github.io/countyofficials/carlos-moreno.html",
@@ -19,44 +355,12 @@
    "date": "2026-12-25T10:37:42-05:00"
   },
   {
-   "repo": "-weber-county-hive-index",
-   "url": "https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html",
-   "title": "The Hive Encyclopedia — Who's Connected to Whom, by the Record",
-   "desc": "Every person and organization in Weber County Hive research, with who they are connected to, how, and the public record that shows it.",
-   "kind": "Updated",
-   "date": "2026-12-25T10:37:15-05:00"
-  },
-  {
    "repo": "-weber-county-hive-ledger",
    "url": "https://weber-county-hive.github.io/-weber-county-hive-ledger/marketing-in-utah-politics.html",
    "title": "Who Gets Paid to Sell You a Candidate | The Ledger",
    "desc": "Marketing money in Utah politics: Reagan Outdoor Advertising gave $183,276 to 2026 Utah campaigns and was paid $95,715.83 by them, plus Election Hive, Roost and Gathering Inc., from the state",
    "kind": "Updated",
    "date": "2026-12-25T10:36:43-05:00"
-  },
-  {
-   "repo": "Transparency",
-   "url": "https://weber-county-hive.github.io/Transparency/history-repeating-free-land-affordable-housing.html",
-   "title": "History Repeating: Free Land Then, Affordable Housing Now | The Weber County Hive",
-   "desc": "",
-   "kind": "New",
-   "date": "2026-12-25T01:18:19-05:00"
-  },
-  {
-   "repo": "Taxation",
-   "url": "https://weber-county-hive.github.io/Taxation/taxation-for-beginners.html",
-   "title": "Taxation for Beginners — Weber County Hive",
-   "desc": "",
-   "kind": "Updated",
-   "date": "2026-12-25T01:16:58-05:00"
-  },
-  {
-   "repo": "Bill-Tracker",
-   "url": "https://weber-county-hive.github.io/Bill-Tracker/weber-hive-2027-bill-files.html",
-   "title": "2027 Bill Files to Watch | The Legislative Docket",
-   "desc": "Every open bill file for Utah",
-   "kind": "Updated",
-   "date": "2026-12-25T01:16:26-05:00"
   },
   {
    "repo": "PIDS-Utah",
@@ -73,14 +377,6 @@
    "desc": "",
    "kind": "Updated",
    "date": "2026-12-24T18:01:28-05:00"
-  },
-  {
-   "repo": "Transparency",
-   "url": "https://weber-county-hive.github.io/Transparency/records-we-asked-for.html",
-   "title": "Records We Asked For | The Weber County Hive",
-   "desc": "Public records requests from The Weber County Hive: what we asked for, who we asked, and what came back.",
-   "kind": "New",
-   "date": "2026-12-24T17:05:32-05:00"
   },
   {
    "repo": "community-calendar",
@@ -307,14 +603,6 @@
    "date": "2026-12-24T11:37:48-05:00"
   },
   {
-   "repo": "PIDS-Utah",
-   "url": "https://weber-county-hive.github.io/PIDS-Utah/weber-pid-school-funds.html",
-   "title": "Where Does Your School-Tax Dollar Go? | The Weber County Hive",
-   "desc": "",
-   "kind": "Updated",
-   "date": "2026-12-24T11:37:48-05:00"
-  },
-  {
    "repo": "Transparency",
    "url": "https://weber-county-hive.github.io/Transparency/gage-froerer-debt-votes.html",
    "title": "Gage Froerer's Debt Votes: Weber County and MIDA | The Weber County Hive",
@@ -395,19 +683,11 @@
    "date": "2026-12-24T11:17:14-05:00"
   },
   {
-   "repo": "Bill-Tracker",
-   "url": "https://weber-county-hive.github.io/Bill-Tracker/sb258-preliminary-municipalities.html",
-   "title": "One Vote, Four Checks — The Weber County Hive",
-   "desc": "",
-   "kind": "Updated",
-   "date": "2026-12-24T11:00:19-05:00"
-  },
-  {
    "repo": "Transparency",
    "url": "https://weber-county-hive.github.io/Transparency/powder-mountain-said-vs-done-plain.html",
    "title": "Powder Mountain Since 2013, in Plain Words",
    "desc": "Powder Mountain since 2013 in plain words: public acres, the Cache County side, who pays, and who decides.",
-   "kind": "New",
+   "kind": "Updated",
    "date": "2026-12-24T10:21:59-05:00"
   },
   {
@@ -462,14 +742,6 @@
    "repo": "Bill-Tracker",
    "url": "https://weber-county-hive.github.io/Bill-Tracker/weber-hive-hb509.html",
    "title": "CASE 2026-509 — H.B. 509, From Protection to Just a Study — The Weber County Hive",
-   "desc": "",
-   "kind": "Updated",
-   "date": "2026-12-24T01:42:13-05:00"
-  },
-  {
-   "repo": "Bill-Tracker",
-   "url": "https://weber-county-hive.github.io/Bill-Tracker/weber-hive-hb510.html",
-   "title": "CASE 2026-510 — H.B. 510, Municipal Incorporation Modifications — The Weber County Hive",
    "desc": "",
    "kind": "Updated",
    "date": "2026-12-24T01:42:13-05:00"
@@ -590,14 +862,6 @@
    "repo": "Bill-Tracker",
    "url": "https://weber-county-hive.github.io/Bill-Tracker/weber-hive-sb2001-hb185.html",
    "title": "CASE 2020-185-BSW — S.B. 2001 & H.B. 185, Repealed Before the Referendum Could Happen — The Weber County Hive",
-   "desc": "",
-   "kind": "Updated",
-   "date": "2026-12-24T01:42:13-05:00"
-  },
-  {
-   "repo": "Bill-Tracker",
-   "url": "https://weber-county-hive.github.io/Bill-Tracker/weber-hive-sb206.html",
-   "title": "CASE 2026-206 — S.B. 206, Tax Amendments — The Weber County Hive",
    "desc": "",
    "kind": "Updated",
    "date": "2026-12-24T01:42:13-05:00"
@@ -924,14 +1188,6 @@
   },
   {
    "repo": "Bill-Tracker",
-   "url": "https://weber-county-hive.github.io/Bill-Tracker/weber-hive-2026-hb422.html",
-   "title": "PID Board Disclosures, and a Way to Close a PID — H.B. 422 (2026) | The Weber County Hive",
-   "desc": "H.B. 422 would have made appointed PID board members post conflict-of-interest disclosures and required a district to dissolve once its debts were paid. It passed the House 66–1 and a Senate committee 5–0, then died at the end of the session.",
-   "kind": "Updated",
-   "date": "2026-12-24T01:41:06-05:00"
-  },
-  {
-   "repo": "Bill-Tracker",
    "url": "https://weber-county-hive.github.io/Bill-Tracker/weber-hive-2026-hb501-plain.html",
    "title": "A Water Bill Built on a $1.2 Billion-a-Year Estimate, in Plain Words | The Weber County Hive",
    "desc": "",
@@ -1180,14 +1436,6 @@
   },
   {
    "repo": "Bill-Tracker",
-   "url": "https://weber-county-hive.github.io/Bill-Tracker/weber-hive-hb373.html",
-   "title": "CASE 2024-373-BSW — H.B. 392 & H.B. 373, Repealing the Board It Created — The Weber County Hive",
-   "desc": "",
-   "kind": "Updated",
-   "date": "2026-12-24T01:41:06-05:00"
-  },
-  {
-   "repo": "Bill-Tracker",
    "url": "https://weber-county-hive.github.io/Bill-Tracker/weber-hive-hb378.html",
    "title": "CASE 2026-378 — H.B. 378, The Dust Rule With No Rules Left — The Weber County Hive",
    "desc": "",
@@ -1198,14 +1446,6 @@
    "repo": "Bill-Tracker",
    "url": "https://weber-county-hive.github.io/Bill-Tracker/weber-hive-hb410-348.html",
    "title": "H.B. 410 + H.B. 348 — Great Salt Lake Water Leasing | The Weber County Hive Docket",
-   "desc": "",
-   "kind": "Updated",
-   "date": "2026-12-24T01:41:06-05:00"
-  },
-  {
-   "repo": "Bill-Tracker",
-   "url": "https://weber-county-hive.github.io/Bill-Tracker/weber-hive-hb457.html",
-   "title": "County Islands and the County Auditor — H.B. 457 | The Weber County Hive",
    "desc": "",
    "kind": "Updated",
    "date": "2026-12-24T01:41:06-05:00"
@@ -2036,14 +2276,6 @@
   },
   {
    "repo": "Transparency",
-   "url": "https://weber-county-hive.github.io/Transparency/powder-mountain-rewritten-agreement.html",
-   "title": "Powder Mountain's Rewritten Agreement: What It Keeps, Drops and Costs",
-   "desc": "Powder Mountain",
-   "kind": "Updated",
-   "date": "2026-12-24T01:31:43-05:00"
-  },
-  {
-   "repo": "Transparency",
    "url": "https://weber-county-hive.github.io/Transparency/weber-fire-district-growth-part-2.html",
    "title": "Paying for the Next Station, Part 2: Stations and dates | The Weber County Hive",
    "desc": "Weber Fire District funds growth four ways: a 23.58% levy increase, a lease revenue bond of up to $40 million, a 50% share of its Nordic Village tax increment, and a developer-built Powder Mountain station. What has been said and what the records show.",
@@ -2073,14 +2305,6 @@
    "desc": "Utah law protects identifiable plate data government agencies keep. A 2027 bill, S.B. 34, would require agency ownership and control of data and public anonymized audits. Which agencies outside Utah can search Utah plate data is still an open question.",
    "kind": "Updated",
    "date": "2026-12-24T01:30:41-05:00"
-  },
-  {
-   "repo": "webercountyhive-coder/referendum",
-   "url": "https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html",
-   "title": "Roy Prop 10: The Tax Referendum",
-   "desc": "Roy City",
-   "kind": "Updated",
-   "date": "2026-12-23T18:22:24-05:00"
   },
   {
    "repo": "Transparency",
@@ -2257,14 +2481,6 @@
    "desc": "Weber County",
    "kind": "Updated",
    "date": "2026-12-23T01:22:43-05:00"
-  },
-  {
-   "repo": "Transparency",
-   "url": "https://weber-county-hive.github.io/Transparency/powder-mountain-rewritten-agreement-plain.html",
-   "title": "Powder Mountain's New Deal, in Plain Words",
-   "desc": "Plain-words version: what Powder Mountain",
-   "kind": "Updated",
-   "date": "2026-12-23T01:04:27-05:00"
   },
   {
    "repo": "-weber-county-hive-index",
@@ -2516,14 +2732,6 @@
   },
   {
    "repo": "Transparency",
-   "url": "https://weber-county-hive.github.io/Transparency/selling-the-vote.html",
-   "title": "Selling the Vote: The Business of Political Marketing in Utah | Utah Hive Politics",
-   "desc": "What Utah campaigns spent on ads, mail, polls and signature gathering, what must be disclosed, and the bills whose names promised one thing while the law did another.",
-   "kind": "Updated",
-   "date": "2026-12-22T17:34:24-05:00"
-  },
-  {
-   "repo": "Transparency",
    "url": "https://weber-county-hive.github.io/Transparency/who-gets-a-say.html",
    "title": "Who Gets a Say: Utah's Primary and Map Rules, 2018–2026 | Utah Hive Politics",
    "desc": "How Utah",
@@ -2571,28 +2779,12 @@
    "date": "2026-12-22T17:33:24-05:00"
   },
   {
-   "repo": "webercountyhive-coder/Data-Centers",
-   "url": "https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-nuclear-projects.html",
-   "title": "Utah's Nuclear Projects and the Data Centers Behind Them | The Weber County Hive",
-   "desc": "Every nuclear project and proposal in Utah as of October 2026, where each one stands, and what the public record says about who would use the power.",
-   "kind": "Updated",
-   "date": "2026-12-22T11:18:24-05:00"
-  },
-  {
    "repo": "public-lands",
    "url": "https://weber-county-hive.github.io/public-lands/weber-hive-public-land-changes-hands.html",
    "title": "How Public Land Changes Hands in Utah",
    "desc": "Four ways public land changes hands in Utah — easements, exchanges, transfers and monument boundaries — with real examples from the public record, the state laws underneath, and the questions worth asking.",
    "kind": "Updated",
    "date": "2026-12-22T11:17:34-05:00"
-  },
-  {
-   "repo": "Transparency",
-   "url": "https://weber-county-hive.github.io/Transparency/sb258-preliminary-municipalities.html",
-   "title": "One Vote, Four Checks — The Weber County Hive",
-   "desc": "",
-   "kind": "Updated",
-   "date": "2026-12-22T10:41:37-05:00"
   },
   {
    "repo": "Great-Salt-Lake",
@@ -3039,7 +3231,7 @@
    "url": "https://weber-county-hive.github.io/Ogden-City/how-ogden-alleys-work.html",
    "title": "How Ogden's alleys work: the laws, the rules and three real cases | Ogden City | Utah Hive Politics",
    "desc": "Who owns an Ogden alley, who has to take care of it, who can put poles in it, and what changes when one is closed or vacated. The state laws, the City rules and three real cases, from public records.",
-   "kind": "New",
+   "kind": "Updated",
    "date": "2026-12-20T17:03:15-05:00"
   },
   {
@@ -3047,7 +3239,7 @@
    "url": "https://weber-county-hive.github.io/Ogden-City/ogden-accessibility-disability-commission.html",
    "title": "Ogden accessibility and disability commission | Ogden City | Utah Hive Politics",
    "desc": "Two Ogden council members proposed an Accessibility and Disability Commission. What was said at the Dec. 15, 2026 work session, how Salt Lake City runs its commission, and what comes next.",
-   "kind": "New",
+   "kind": "Updated",
    "date": "2026-12-20T16:55:28-05:00"
   },
   {
@@ -3057,70 +3249,6 @@
    "desc": "Who sits on Utah",
    "kind": "Updated",
    "date": "2026-12-20T11:11:03-05:00"
-  },
-  {
-   "repo": "Transparency",
-   "url": "https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation.html",
-   "title": "A New Line on the Bill: Roy and Riverdale's Fire District Annexation | The Weber County Hive",
-   "desc": "Weber Fire District says annexing Roy and Riverdale is not a tax increase. The district levy would still be a new line on the bill, and state law requires each city to cut its own rate. What the records show before the Oct. 1 hearings.",
-   "kind": "Updated",
-   "date": "2026-12-19T22:28:56-05:00"
-  },
-  {
-   "repo": "sunday_buzz",
-   "url": "https://weber-county-hive.github.io/sunday_buzz/",
-   "title": "The Sunday Buzz — Utah Hive Politics",
-   "desc": "The Sunday Buzz: the weekly recap from Utah Hive Politics and The Weber County Hive. Every story and case file from the week, linked to its source.",
-   "kind": "Updated",
-   "date": "2026-12-19T11:09:00-05:00"
-  },
-  {
-   "repo": "committees",
-   "url": "https://weber-county-hive.github.io/committees/",
-   "title": "Committees Board — Weber County Hive",
-   "desc": "",
-   "kind": "Updated",
-   "date": "2026-12-18T17:40:36-05:00"
-  },
-  {
-   "repo": "committees",
-   "url": "https://weber-county-hive.github.io/committees/weber-hive-committee-economic-development.html",
-   "title": "Economic Development & Workforce Services: Who Checks the Authorities? — Weber County Hive",
-   "desc": "Utah",
-   "kind": "New",
-   "date": "2026-12-18T17:40:36-05:00"
-  },
-  {
-   "repo": "Ogden-City",
-   "url": "https://weber-county-hive.github.io/Ogden-City/",
-   "title": "Ogden City | Utah Hive Politics",
-   "desc": "Ogden City government from its own records: RDA land deals, city spending and officials.",
-   "kind": "Updated",
-   "date": "2026-12-18T15:12:53-05:00"
-  },
-  {
-   "repo": "committees",
-   "url": "https://weber-county-hive.github.io/committees/weber-hive-committee-alpr-oversight.html",
-   "title": "The Committees That Decide Whether ALPR Gets Oversight — Weber County Hive",
-   "desc": "",
-   "kind": "Updated",
-   "date": "2026-12-18T13:52:20-05:00"
-  },
-  {
-   "repo": "HOW-WE-FOUND-IT",
-   "url": "https://weber-county-hive.github.io/HOW-WE-FOUND-IT/ogden-alley-plats-trail.html",
-   "title": "Reading Ogden's alley plats | How We Found It | Utah Hive Politics",
-   "desc": "How the Hive checked a list of historic Ogden plats against the County Recorder",
-   "kind": "Updated",
-   "date": "2026-12-18T12:05:15-05:00"
-  },
-  {
-   "repo": "Ogden-City",
-   "url": "https://weber-county-hive.github.io/Ogden-City/ogden-historic-alley-plats.html",
-   "title": "Who owns Ogden's old alleys? What the plats say | Ogden City | Utah Hive Politics",
-   "desc": "We pulled the County",
-   "kind": "Updated",
-   "date": "2026-12-18T12:04:54-05:00"
   }
  ]
 }
