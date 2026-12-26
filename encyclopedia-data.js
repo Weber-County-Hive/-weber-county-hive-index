@@ -5,7 +5,7 @@
 // pages: Hive pages where this entry appears.
 // To add someone: copy an entry, give it a new id and the next call number.
 
-const ENC_UPDATED = "Dec. 25, 2026";
+const ENC_UPDATED = "Dec. 26, 2026";
 
 const R = {
   nvLom:    "https://emma.msrb.org/P31542312.pdf",
@@ -4201,11 +4201,12 @@ const ENTRIES = [
 { id:"sheri-bingham", call:"EN 100.284", type:"person", name:"Sheri Bingham",
   who:["Mayor, Hooper; member of the Wasatch Front Regional Council."],
   links:[
+    {to:"weber-fire-district", rel:"Board member; voted yes on adding Roy and Riverdale", date:"Nov. 10, 2026", rec:"Draft board minutes", url:"https://www.utah.gov/pmn/files/1528961.pdf"},
     {to:"hooper-city", rel:"Mayor", rec:"City website", url:"https://www.hoopercity.gov/meet-your-city-officials"},
     {to:"weber-fire-district", rel:"Listed as a mayor's assignment", rec:"City website", url:"https://www.hoopercity.gov/meet-your-city-officials"},
     {to:"central-weber-sewer", rel:"Listed as a mayor's assignment", rec:"City website", url:"https://www.hoopercity.gov/meet-your-city-officials"},
     {to:"wfrc", rel:"Mayor, Hooper, Wasatch Front Regional Council (WFRC)", date:"2026", rec:"WFRC roster, as listed on our page", url:"https://weber-county-hive.github.io/committees/weber-hive-committee-wfrc-wfedd.html"}],
-  pages:[{t:"Developments: Hooper Crossing", u:"https://weber-county-hive.github.io/developments/hooper-crossing.html"}, {t:"Committees Board: Two Councils, One Building: WFRC and WFEDD", u:"https://weber-county-hive.github.io/committees/weber-hive-committee-wfrc-wfedd.html"}] },
+  pages:[{t:"Transparency: A New Line on the Bill, Part 2: Who Decides, and How to Take Part", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation-part-2.html"}, {t:"Developments: Hooper Crossing", u:"https://weber-county-hive.github.io/developments/hooper-crossing.html"}, {t:"Committees Board: Two Councils, One Building: WFRC and WFEDD", u:"https://weber-county-hive.github.io/committees/weber-hive-committee-wfrc-wfedd.html"}] },
 { id:"carlos-braceras", call:"EN 100.285", type:"person", name:"Carlos Braceras",
   who:["Executive director, UDOT; member of the Wasatch Front Regional Council."],
   links:[
@@ -4434,11 +4435,12 @@ const ENTRIES = [
 { id:"deidre-henderson", call:"EN 100.328", type:"person", name:"Lt. Gov. Deidre Henderson",
   who:["Utah lieutenant governor (R); her office runs elections and campaign finance filing. As a senator she sponsored Utah's 2018 voter-privacy laws. She said officials considered Stuart Adams's PAC reporting issues resolved after amendments or explanations."],
   links:[
+    {to:"weber-fire-district", rel:"Signed the certificates adding Roy and Riverdale to the district (203341 and 203342)", date:"Dec. 14, 2026", rec:"State certificate", url:"https://entitiesandboundaries.utah.gov/wp-content/uploads/203341-ROY-CITY-ANNEXATION-INTO-WEBER-FIRE-DISTRICT.pdf"},
     {to:"gc-prop-4", rel:"Defendant in her official capacity, as elections officer (Prop 4 case, GC 008)", rec:"Court filings, as cited on our page", url:"https://webercountyhive-coder.github.io/GOVERNMENT-IN-COURT/prop-4-redistricting-case.html"},
     {to:"utah-lt-governor-elections", rel:"Lieutenant governor; heads the office", rec:"State records", url:"https://weber-county-hive.github.io/Transparency/weber-hive-enforcement-gap.html"},
     {to:"spencer-cox", rel:"Lieutenant governor in his administration", rec:"State records", url:"https://weber-county-hive.github.io/Transparency/weber-hive-enforcement-gap.html"},
     {to:"alliance-for-a-better-utah", rel:"Responded that the Adams reporting issues were considered resolved", rec:"KSL reporting, as cited on our page", url:"https://weber-county-hive.github.io/Transparency/weber-hive-enforcement-gap.html"}],
-  pages:[{t:"Transparency: The Enforcement Gap", u:"https://weber-county-hive.github.io/Transparency/weber-hive-enforcement-gap.html"}, {t:"Ledger: Who's Asking (polling and targeting)", u:"https://weber-county-hive.github.io/-weber-county-hive-ledger/polling-and-targeting.html"}] },
+  pages:[{t:"Transparency: A New Line on the Bill, Part 2: Who Decides, and How to Take Part", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation-part-2.html"}, {t:"Transparency: The Enforcement Gap", u:"https://weber-county-hive.github.io/Transparency/weber-hive-enforcement-gap.html"}, {t:"Ledger: Who's Asking (polling and targeting)", u:"https://weber-county-hive.github.io/-weber-county-hive-ledger/polling-and-targeting.html"}] },
 { id:"kevin-garn", call:"EN 100.329", type:"person", name:"Kevin Garn",
   who:["Former Utah House majority leader (R). Gave Bob Stevenson $10,000 on Feb. 26, 2026, his largest individual donation, and gave to the House Speaker Leadership PAC in the same period as Nexiuum and Western Metals Recycling."],
   links:[
@@ -4824,12 +4826,13 @@ const ENTRIES = [
 { id:"janet-wampler", call:"EN 100.381", type:"person", name:"Janet Wampler",
   who:["Mayor of Ogden Valley City; wrote budget updates in Ogden Valley News.", "Family business record: Wampler Family WCRH, LLC (formed Mar. 27, 2018; active, last renewed Mar. 31, 2026) lists Atlee Wampler as Governing Person and John Lewis as registered agent, both at 3718 N. Wolf Creek Dr., Eden (entries updated Sept. 13, 2024).", "Her father, Atlee Wampler, is the Governing Person of that LLC. She has told the public that her father and John Lewis worked together in the past and no longer do.", "Husband: Manuel Prieto. He now runs the family's short-term rental business, Northern Utah Getaways LLC (state entity 11616164-0160, formed Jan. 17, 2020, active). Our June 2026 reading of the state record found she removed herself from the LLC about one month after she was sworn in as mayor, and Prieto was listed in her place.", "Atlee Wampler gave Utah Forward PAC $5,000 on Apr. 17, 2022, two days before John Lewis and Shane Dunleavy each gave $5,000 (Utah Forward PAC reports, as listed on our Laura Warburton page)."],
   links:[
+    {to:"weber-fire-district", rel:"Board member; voted yes on adding Roy and Riverdale", date:"Nov. 10, 2026", rec:"Draft board minutes", url:"https://www.utah.gov/pmn/files/1528961.pdf"},
     {to:"atlee-wampler", rel:"Her father", rec:"Our June 7 story", url:"https://webercountyhive.substack.com/p/who-is-building-ogden-valley-city"},
     {to:"ogden-valley-city", rel:"Mayor, Ogden Valley City", rec:"Our case page", url:"https://webercountyhive-coder.github.io/GOVERNMENT-IN-COURT/ogden-valley-city-v-tax-commission.html"},
     {to:"wampler-family-wcrh", rel:"Family LLC; Governing Person is her father, Atlee Wampler", rec:"Utah Division of Corporations, entity 10772609-0160 (read on the rendered page Dec. 7, 2026)", url:"https://businessregistration.utah.gov/EntitySearch/OnlineEntitySearch"},
     {to:"utah-forward", rel:"Her father, Atlee Wampler, gave it $5,000", date:"Apr. 17, 2022", rec:"Utah Forward PAC reports, as listed on our Laura Warburton page", url:"https://weber-county-hive.github.io/Unelected-Power/laura-warburton.html"},
     {to:"john-lewis", rel:"Registered agent of her father's LLC, Wampler Family WCRH; she has told the public her father and Lewis worked together in the past", date:"2018–2026", rec:"Utah Division of Corporations, entity 10772609-0160 (read on the rendered page Dec. 7, 2026)", url:"https://businessregistration.utah.gov/EntitySearch/OnlineEntitySearch"}],
-  pages:[{t:"PIDS-Utah: The Boundary That Left Them Out", u:"https://weber-county-hive.github.io/PIDS-Utah/ogden-valley-boundary-exclusion.html"}, {t:"Government in Court: Ogden Valley City v. Tax Commission", u:"https://webercountyhive-coder.github.io/GOVERNMENT-IN-COURT/ogden-valley-city-v-tax-commission.html"}, {t:"Unelected Power: Chris Roybal", u:"https://weber-county-hive.github.io/Unelected-Power/chris-roybal.html"}] },
+  pages:[{t:"Transparency: A New Line on the Bill, Part 2: Who Decides, and How to Take Part", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation-part-2.html"}, {t:"PIDS-Utah: The Boundary That Left Them Out", u:"https://weber-county-hive.github.io/PIDS-Utah/ogden-valley-boundary-exclusion.html"}, {t:"Government in Court: Ogden Valley City v. Tax Commission", u:"https://webercountyhive-coder.github.io/GOVERNMENT-IN-COURT/ogden-valley-city-v-tax-commission.html"}, {t:"Unelected Power: Chris Roybal", u:"https://weber-county-hive.github.io/Unelected-Power/chris-roybal.html"}] },
 { id:"corbin-gordon", call:"EN 100.382", type:"person", name:"Corbin Gordon",
   who:["Ogden Valley City attorney (Gordon Law Group), handling its Tax Commission appeal pro bono."],
   links:[
@@ -5265,28 +5268,32 @@ const ENTRIES = [
 { id:"jason-sphar", call:"EN 100.448", type:"person", name:"Jason Sphar",
   who:["Roy council member; seconded Resolution 26-24 (yes)."],
   links:[
+    {to:"weber-fire-district", rel:"Voted yes on both Roy fire transfers", date:"Dec. 15, 2026", rec:"Roy council recording", url:"https://www.youtube.com/watch?v=cXrC_XUJutw&t=5543s"},
     {to:"rf-roy-prop-10", rel:"Roy council member; seconded Resolution 26-24 (yes)", date:"2026", rec:"Roy minutes and letters, as read on our page", url:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"},
     {to:"roy-city", rel:"City official", rec:"Roy city records", url:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"}],
-  pages:[{t:"Referendum Docket: Roy Prop 10", u:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"}] },
+  pages:[{t:"Transparency: A New Line on the Bill, Part 2: Who Decides, and How to Take Part", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation-part-2.html"}, {t:"Referendum Docket: Roy Prop 10", u:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"}] },
 { id:"alexis-jackson", call:"EN 100.449", type:"person", name:"Alexis Jackson",
   who:["Roy council member; voted yes on Resolution 26-24, later urged voters to \"vote FOR the referendum\"."],
   links:[
+    {to:"weber-fire-district", rel:"Voted yes on both Roy fire transfers", date:"Dec. 15, 2026", rec:"Roy council recording", url:"https://www.youtube.com/watch?v=cXrC_XUJutw&t=5543s"},
     {to:"rf-roy-prop-10", rel:"Roy council member; voted yes on Resolution 26-24, later urged voters to \"vote FOR the referendum\"", date:"2026", rec:"Roy minutes and letters, as read on our page", url:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"},
     {to:"roy-city", rel:"City official", rec:"Roy city records", url:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"},
     {to:"sharon-bolos", rel:"Daughter, per the commissioner's own public posts", rec:"Public posts, as cited on our page", url:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"}],
-  pages:[{t:"Referendum Docket: Roy Prop 10", u:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"}, {t:"Political Pedigrees: The Nilson–Arrington Connection", u:"https://webercountyhive-coder.github.io/-Political-Pedigrees/nilson-arrington.html"}] },
+  pages:[{t:"Transparency: A New Line on the Bill, Part 2: Who Decides, and How to Take Part", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation-part-2.html"}, {t:"Referendum Docket: Roy Prop 10", u:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"}, {t:"Political Pedigrees: The Nilson–Arrington Connection", u:"https://webercountyhive-coder.github.io/-Political-Pedigrees/nilson-arrington.html"}] },
 { id:"janel-hulbert", call:"EN 100.450", type:"person", name:"Janel Hulbert",
   who:["Roy council member; voted yes on Resolution 26-24."],
   links:[
+    {to:"weber-fire-district", rel:"Voted yes on both Roy fire transfers", date:"Dec. 15, 2026", rec:"Roy council recording", url:"https://www.youtube.com/watch?v=cXrC_XUJutw&t=5543s"},
     {to:"rf-roy-prop-10", rel:"Roy council member; voted yes on Resolution 26-24", date:"2026", rec:"Roy minutes and letters, as read on our page", url:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"},
     {to:"roy-city", rel:"City official", rec:"Roy city records", url:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"}],
-  pages:[{t:"Referendum Docket: Roy Prop 10", u:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"}] },
+  pages:[{t:"Transparency: A New Line on the Bill, Part 2: Who Decides, and How to Take Part", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation-part-2.html"}, {t:"Referendum Docket: Roy Prop 10", u:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"}] },
 { id:"bryon-saxton", call:"EN 100.451", type:"person", name:"Bryon Saxton",
   who:["Roy council member; voted no on Resolution 26-24."],
   links:[
+    {to:"weber-fire-district", rel:"Voted yes on both Roy fire transfers", date:"Dec. 15, 2026", rec:"Roy council recording", url:"https://www.youtube.com/watch?v=cXrC_XUJutw&t=5543s"},
     {to:"rf-roy-prop-10", rel:"Roy council member; voted no on Resolution 26-24", date:"2026", rec:"Roy minutes and letters, as read on our page", url:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"},
     {to:"roy-city", rel:"City official", rec:"Roy city records", url:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"}],
-  pages:[{t:"Referendum Docket: Roy Prop 10", u:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"}] },
+  pages:[{t:"Transparency: A New Line on the Bill, Part 2: Who Decides, and How to Take Part", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation-part-2.html"}, {t:"Referendum Docket: Roy Prop 10", u:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"}] },
 { id:"ann-jackson", call:"EN 100.452", type:"person", name:"Ann Jackson",
   who:["Roy mayor; did not vote; said she never supported the original 55% proposal."],
   links:[
@@ -10922,8 +10929,18 @@ const ENTRIES = [
     {to:"weber-commission", rel:"County payments: $7,333.67 in FY2026", date:"2026", rec:"Transparent Utah vendor payments", url:"https://weber-county-hive.github.io/Ogden-City/standard-examiner-payments.html"}],
   pages:[{t:"Ogden City: Standard-Examiner payments", u:"https://weber-county-hive.github.io/Ogden-City/standard-examiner-payments.html"}] },
 { id:"weber-fire-district", call:"EN 200.300", type:"org", name:"Weber Fire District",
-  who:["Fire district serving unincorporated Weber County and member cities; four trustees elected at large and one appointed by each member city. 2026 rate 0.001301 (about $16.27 million); a lease revenue bond of up to $40 million for two stations, a training facility and offices. Agreed to share 50% of its Nordic Village tax growth for 15 years ($5,440,513 over the plan).", "Fire Chief Britt Clark hears its records appeals; the Hive's appeal of invoice 26-690 is pending."],
+  who:["Fire district serving unincorporated Weber County and member cities; four trustees elected at large and one appointed by each member city. 2026 rate 0.001301 (about $16.27 million); a lease revenue bond of up to $40 million for two stations, a training facility and offices. Agreed to share 50% of its Nordic Village tax growth for 15 years ($5,440,513 over the plan).", "Fire Chief Britt Clark hears its records appeals; the Hive's appeal of invoice 26-690 is pending.", "State certificates for the Roy and Riverdale annexations were signed Dec. 14, 2026."],
   links:[
+    {to:"deidre-henderson", rel:"Signed the Roy and Riverdale annexation certificates", date:"Dec. 14, 2026", rec:"State certificate", url:"https://entitiesandboundaries.utah.gov/wp-content/uploads/203341-ROY-CITY-ANNEXATION-INTO-WEBER-FIRE-DISTRICT.pdf"},
+    {to:"kevin-ward", rel:"Board chair; absent for the Nov. 10 votes", date:"Nov. 10, 2026", rec:"Draft board minutes", url:"https://www.utah.gov/pmn/files/1528961.pdf"},
+    {to:"michael-hancock", rel:"Board vice chair; voted yes on both annexations", date:"Nov. 10, 2026", rec:"Draft board minutes", url:"https://www.utah.gov/pmn/files/1528961.pdf"},
+    {to:"jim-truett", rel:"Board treasurer; voted yes on both annexations", date:"Nov. 10, 2026", rec:"Draft board minutes", url:"https://www.utah.gov/pmn/files/1528961.pdf"},
+    {to:"kristi-bell", rel:"Board member; voted yes on both annexations", date:"Nov. 10, 2026", rec:"Draft board minutes", url:"https://www.utah.gov/pmn/files/1528961.pdf"},
+    {to:"david-bolos", rel:"Board member; voted yes on both annexations", date:"Nov. 10, 2026", rec:"Draft board minutes", url:"https://www.utah.gov/pmn/files/1528961.pdf"},
+    {to:"val-heiner", rel:"Board member; voted yes on both annexations", date:"Nov. 10, 2026", rec:"Draft board minutes", url:"https://www.utah.gov/pmn/files/1528961.pdf"},
+    {to:"les-syme", rel:"Board member; voted yes on both annexations", date:"Nov. 10, 2026", rec:"Draft board minutes", url:"https://www.utah.gov/pmn/files/1528961.pdf"},
+    {to:"rob-vanderwood", rel:"Board member; voted yes on both annexations", date:"Nov. 10, 2026", rec:"Draft board minutes", url:"https://www.utah.gov/pmn/files/1528961.pdf"},
+    {to:"david-yonan", rel:"Board member; voted yes on both annexations", date:"Nov. 10, 2026", rec:"Draft board minutes", url:"https://www.utah.gov/pmn/files/1528961.pdf"},
     {to:"hooper-cra", rel:"Asked for an estimated $540,831 in tax growth over 15 years", date:"Jan. 7, 2027 hearing", rec:"Hearing notice, p. 2", url:"https://www.utah.gov/pmn/files/1536219.pdf"},
     {to:"lrb-public-finance", rel:"Its 2025 model counted on $751,092 from the district", rec:"Study, p. 32", url:"https://www.utah.gov/pmn/files/1279071.pdf"},
     {to:"roy-city", rel:"Roy and Riverdale annexation (2026)", date:"2026", rec:"District hearing notices", url:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation.html"},
@@ -11213,8 +11230,10 @@ const ENTRIES = [
     {to:"rf-box-elder-stratos", rel:"Related fight over a ballot vote", rec:"Our Referendum Docket page", url:"https://webercountyhive-coder.github.io/referendum/pid-mida-referendums-blocked.html"}],
   pages:[{t:"MAP 006: Citizen referendums", u:"https://weber-county-hive.github.io/utah-maps/citizen-referendums.html"}, {t:"Referendum Docket: Eagle Mountain second tax referendum", u:"https://webercountyhive-coder.github.io/referendum/eagle-mountain-tax-referendum-2.html"}, {t:"Eagle Mountain finance history", u:"https://webercountyhive-coder.github.io/referendum/eagle-mountain-finance-history.html"}] },
 { id:"roy-city", call:"EN 200.327", type:"org", name:"Roy City",
-  who:["City in Weber County. Adopted a 34.25% property-tax increase Aug. 11, 2026 (Resolution 26-24, 4-1), adding $1,749,050 a year. Residents petitioned it to a vote (Prop 10); the city ruled the petition insufficient Oct. 20, 2026 after names were removed."],
+  who:["City in Weber County. Adopted a 34.25% property-tax increase Aug. 11, 2026 (Resolution 26-24, 4-1), adding $1,749,050 a year. Residents petitioned it to a vote (Prop 10); the city ruled the petition insufficient Oct. 20, 2026 after names were removed.", "Dec. 15, 2026: the council voted 4-0 to transfer Stations 31 and 32, and 4-0 to transfer trucks and equipment, to Weber Fire District."],
   links:[
+    {to:"weber-fire-district", rel:"Voted 4-0 to transfer two fire stations with no purchase price", date:"Dec. 15, 2026", rec:"Roy council packet", url:"https://www.utah.gov/pmn/files/1531643.pdf"},
+    {to:"theron-williams", rel:"Fire chief, July 2026", date:"July 14, 2026", rec:"Fire annexation page", url:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation.html"},
     {to:"weber-fire-district", rel:"Proposed annexation into the district (2026)", date:"2026", rec:"District hearing notices", url:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation.html"},
     {to:"central-weber-sewer", rel:"Both among six 2025 Weber increases blocked by the state", date:"2025", rec:"Weber County combined 2025 notice; KSL", url:"https://weber-county-hive.github.io/Transparency/weber-county-tax-increases-since-2019.html"},
     {to:"north-view-fire-district", rel:"Both among six 2025 Weber increases blocked by the state", date:"2025", rec:"Weber County combined 2025 notice; KSL", url:"https://weber-county-hive.github.io/Transparency/weber-county-tax-increases-since-2019.html"},
@@ -12690,9 +12709,112 @@ const ENTRIES = [
     {to:"lync", rel:"Council heard Lync's Sage Creek subdivision (Oct. 16, 2025)", date:"2025", rec:"Plain City minutes", url:"https://weber-county-hive.github.io/Ogden-City/gibson-ave-lync.html"},
     {to:"lincoln-hill", rel:"City hired Lincoln Hill Partners", rec:"Our Ogden City page", url:"https://weber-county-hive.github.io/Ogden-City/gibson-ave-lync.html"}],
   pages:[{t:"Ogden City: Gibson Ave and Lync", u:"https://weber-county-hive.github.io/Ogden-City/gibson-ave-lync.html"}, {t:"Political Pedigrees: Gibson family", u:"https://webercountyhive-coder.github.io/-Political-Pedigrees/gibson-family.html"}, {t:"Developments: Pleasant Plains: Up to 3,500 Homes Proposed in Plain City", u:"https://weber-county-hive.github.io/developments/pleasant-plains.html"}, {t:"Map: How close to the lake", u:"https://weber-county-hive.github.io/utah-maps/how-close-to-the-lake.html"}, {t:"Follow the Deed: More Lots, Same Playbook", u:"https://weber-county-hive.github.io/followthedeed/weber-hive-west-weber-network.html"}, {t:"PIDs Utah: 1781 Gibson Ave. and Lync", u:"https://weber-county-hive.github.io/PIDS-Utah/gibson-ave-lync.html"}, {t:"Political Pedigrees: The Nilson–Arrington Connection", u:"https://webercountyhive-coder.github.io/-Political-Pedigrees/nilson-arrington.html"}, {t:"Politics For Begginers: The Box Was Empty. Here's How We Still Know.", u:"https://weber-county-hive.github.io/politics-for-begginers/weber-hive-beginners-coi.html"}, {t:"Follow the Deed: More Lots, Same Playbook, in plain words", u:"https://weber-county-hive.github.io/followthedeed/weber-hive-west-weber-network-plain.html"}, {t:"Political Pedigrees: The Gibson Family, in plain words — Political Pedigrees in Utah", u:"https://webercountyhive-coder.github.io/-Political-Pedigrees/gibson-family-plain.html"}, {t:"Candidates 2026: Judge Bryan Jon Memmott — 2026 Retention Case File", u:"https://weber-county-hive.github.io/candidates2026/judge-bryan-memmott.html"}, {t:"Sunday_Buzz: The Sunday Buzz — Nov. 8, 2026", u:"https://weber-county-hive.github.io/sunday_buzz/2026-11-08.html"}, {t:"Developments: Pleasant Plains in Plain Words", u:"https://weber-county-hive.github.io/developments/pleasant-plains-plain.html"}, {t:"Unelected Power: Laura Warburton", u:"https://weber-county-hive.github.io/Unelected-Power/laura-warburton.html"}, {t:"Candidates 2026: HD-6: Bishop vs. Rich", u:"https://weber-county-hive.github.io/candidates2026/hd6-bishop-rich.html"}, {t:"The Ledger: Follow the Money — The Roybal Chain", u:"https://weber-county-hive.github.io/-weber-county-hive-ledger/west-weber-pac-chain.html"}, {t:"Utah House: Rep. Rob Bishop", u:"https://weber-county-hive.github.io/Utah-House/weber-hive-bishop.html"}, {t:"Transparency: Who Got Weber County's Pandemic Relief Money (ARPA)", u:"https://weber-county-hive.github.io/Transparency/who-got-the-arpa-money.html"}] },
-{ id:"riverdale-city", call:"EN 200.451", type:"org", name:"Riverdale City",
-  who:["City in Weber County that held a Sept. 15, 2026 hearing on joining Weber Fire District; staff projected a $3 million yearly shortfall from 2030 and $1 million in savings from the move."],
+{ id:"alan-arnold", call:"EN 100.695", type:"person", name:"Alan Arnold",
+  who:["Riverdale City Council member. On Dec. 15, 2026 voted yes on the fire agreements and no on the letter setting the city's $1,333,447 tax cut."],
   links:[
+    {to:"riverdale-city", rel:"Council member; voted yes on the fire agreements, no on the tax cut letter", date:"Dec. 15, 2026", rec:"Council recording", url:"https://www.youtube.com/watch?v=96SECVr7-bE&t=5992s"},
+    {to:"riverdale-city", rel:"City council member", date:"2026", rec:"City website", url:"https://www.riverdaleutah.gov/government/city_council.php"}],
+  pages:[{t:"Transparency: A New Line on the Bill, Part 2: Who Decides, and How to Take Part", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation-part-2.html"}] },
+{ id:"bart-stevens", call:"EN 100.696", type:"person", name:"Bart Stevens",
+  who:["Riverdale City Council member. Voted yes on the fire agreements and the tax letter, Dec. 15, 2026."],
+  links:[
+    {to:"riverdale-city", rel:"Council member; voted yes on the fire agreements and the tax cut letter", date:"Dec. 15, 2026", rec:"Council recording", url:"https://www.youtube.com/watch?v=96SECVr7-bE&t=5992s"},
+    {to:"riverdale-city", rel:"City council member", date:"2026", rec:"City website", url:"https://www.riverdaleutah.gov/government/city_council.php"}],
+  pages:[{t:"Transparency: A New Line on the Bill, Part 2: Who Decides, and How to Take Part", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation-part-2.html"}] },
+{ id:"anne-hansen", call:"EN 100.697", type:"person", name:"Anne Hansen",
+  who:["Riverdale City Council member. Voted yes on the fire agreements and the tax letter, Dec. 15, 2026."],
+  links:[
+    {to:"riverdale-city", rel:"Council member; voted yes on the fire agreements and the tax cut letter", date:"Dec. 15, 2026", rec:"Council recording", url:"https://www.youtube.com/watch?v=96SECVr7-bE&t=5992s"},
+    {to:"riverdale-city", rel:"City council member", date:"2026", rec:"City website", url:"https://www.riverdaleutah.gov/government/city_council.php"}],
+  pages:[{t:"Transparency: A New Line on the Bill, Part 2: Who Decides, and How to Take Part", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation-part-2.html"}] },
+{ id:"michael-richter", call:"EN 100.698", type:"person", name:"Michael Richter",
+  who:["Riverdale City Council member. Voted yes on the fire agreements and the tax letter, Dec. 15, 2026."],
+  links:[
+    {to:"riverdale-city", rel:"Council member; voted yes on the fire agreements and the tax cut letter", date:"Dec. 15, 2026", rec:"Council recording", url:"https://www.youtube.com/watch?v=96SECVr7-bE&t=5992s"},
+    {to:"riverdale-city", rel:"City council member", date:"2026", rec:"City website", url:"https://www.riverdaleutah.gov/government/city_council.php"}],
+  pages:[{t:"Transparency: A New Line on the Bill, Part 2: Who Decides, and How to Take Part", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation-part-2.html"}] },
+{ id:"kent-anderson", call:"EN 100.699", type:"person", name:"Kent Anderson",
+  who:["Riverdale City Council member. Voted yes on the fire agreements and the tax letter, Dec. 15, 2026."],
+  links:[
+    {to:"riverdale-city", rel:"Council member; voted yes on the fire agreements and the tax cut letter", date:"Dec. 15, 2026", rec:"Council recording", url:"https://www.youtube.com/watch?v=96SECVr7-bE&t=5992s"},
+    {to:"riverdale-city", rel:"City council member", date:"2026", rec:"City website", url:"https://www.riverdaleutah.gov/government/city_council.php"}],
+  pages:[{t:"Transparency: A New Line on the Bill, Part 2: Who Decides, and How to Take Part", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation-part-2.html"}] },
+{ id:"braden-mitchell", call:"EN 100.700", type:"person", name:"Braden Mitchell",
+  who:["Mayor of Riverdale in 2026, when the council approved the move to Weber Fire District."],
+  links:[
+    {to:"riverdale-city", rel:"Mayor", date:"2026", rec:"Council packet", url:"https://www.utah.gov/pmn/files/1533253.pdf"}],
+  pages:[{t:"Transparency: A New Line on the Bill, Part 2: Who Decides, and How to Take Part", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation-part-2.html"}] },
+{ id:"steve-brooks", call:"EN 100.701", type:"person", name:"Steve Brooks",
+  who:["Riverdale city administrator and attorney. Presented the fire agreements to the council on Dec. 15, 2026."],
+  links:[
+    {to:"riverdale-city", rel:"City administrator and attorney; presented the fire agreements", date:"Dec. 15, 2026", rec:"Council packet", url:"https://www.utah.gov/pmn/files/1533253.pdf"}],
+  pages:[{t:"Transparency: A New Line on the Bill, Part 2: Who Decides, and How to Take Part", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation-part-2.html"}] },
+{ id:"adam-long", call:"EN 100.702", type:"person", name:"Adam Long",
+  who:["Attorney who advised Riverdale on taxes. On Nov. 4, 2026 gave the council a range for the fire tax cut: about $313,000 to $1.5 million."],
+  links:[
+    {to:"riverdale-city", rel:"Attorney; gave the council the tax cut range", date:"Nov. 4, 2026", rec:"Council recording", url:"https://www.youtube.com/watch?v=dUlBq4EneVI&t=7185s"}],
+  pages:[{t:"Transparency: A New Line on the Bill, Part 2: Who Decides, and How to Take Part", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation-part-2.html"}] },
+{ id:"kevin-ward", call:"EN 100.703", type:"person", name:"Kevin Ward",
+  who:["Weber Fire District board chair in 2026. Absent for the Nov. 10, 2026 votes on Roy and Riverdale."],
+  links:[
+    {to:"weber-fire-district", rel:"Board chair; absent for the Nov. 10 votes", date:"Nov. 10, 2026", rec:"Draft board minutes", url:"https://www.utah.gov/pmn/files/1528961.pdf"}],
+  pages:[{t:"Transparency: A New Line on the Bill, Part 2: Who Decides, and How to Take Part", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation-part-2.html"}] },
+{ id:"michael-hancock", call:"EN 100.704", type:"person", name:"Michael Hancock",
+  who:["Weber Fire District board vice chair. Voted yes on adding Roy and Riverdale, Nov. 10, 2026."],
+  links:[
+    {to:"weber-fire-district", rel:"Board vice chair; voted yes on both annexations", date:"Nov. 10, 2026", rec:"Draft board minutes", url:"https://www.utah.gov/pmn/files/1528961.pdf"}],
+  pages:[{t:"Transparency: A New Line on the Bill, Part 2: Who Decides, and How to Take Part", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation-part-2.html"}] },
+{ id:"jim-truett", call:"EN 100.705", type:"person", name:"Jim Truett",
+  who:["Weber Fire District board treasurer. Voted yes on adding Roy and Riverdale, Nov. 10, 2026."],
+  links:[
+    {to:"weber-fire-district", rel:"Board treasurer; voted yes on both annexations", date:"Nov. 10, 2026", rec:"Draft board minutes", url:"https://www.utah.gov/pmn/files/1528961.pdf"}],
+  pages:[{t:"Transparency: A New Line on the Bill, Part 2: Who Decides, and How to Take Part", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation-part-2.html"}] },
+{ id:"kristi-bell", call:"EN 100.706", type:"person", name:"Kristi Bell",
+  who:["Weber Fire District board member. Voted yes on adding Roy and Riverdale, Nov. 10, 2026."],
+  links:[
+    {to:"weber-fire-district", rel:"Board member; voted yes on both annexations", date:"Nov. 10, 2026", rec:"Draft board minutes", url:"https://www.utah.gov/pmn/files/1528961.pdf"}],
+  pages:[{t:"Transparency: A New Line on the Bill, Part 2: Who Decides, and How to Take Part", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation-part-2.html"}] },
+{ id:"david-bolos", call:"EN 100.707", type:"person", name:"David Bolos",
+  who:["Weber Fire District board member. Voted yes on adding Roy and Riverdale, Nov. 10, 2026."],
+  links:[
+    {to:"weber-fire-district", rel:"Board member; voted yes on both annexations", date:"Nov. 10, 2026", rec:"Draft board minutes", url:"https://www.utah.gov/pmn/files/1528961.pdf"}],
+  pages:[{t:"Transparency: A New Line on the Bill, Part 2: Who Decides, and How to Take Part", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation-part-2.html"}] },
+{ id:"val-heiner", call:"EN 100.708", type:"person", name:"Val Heiner",
+  who:["Weber Fire District board member. Voted yes on adding Roy and Riverdale, Nov. 10, 2026."],
+  links:[
+    {to:"weber-fire-district", rel:"Board member; voted yes on both annexations", date:"Nov. 10, 2026", rec:"Draft board minutes", url:"https://www.utah.gov/pmn/files/1528961.pdf"}],
+  pages:[{t:"Transparency: A New Line on the Bill, Part 2: Who Decides, and How to Take Part", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation-part-2.html"}] },
+{ id:"les-syme", call:"EN 100.709", type:"person", name:"Les Syme",
+  who:["Weber Fire District board member. Voted yes on adding Roy and Riverdale, Nov. 10, 2026."],
+  links:[
+    {to:"weber-fire-district", rel:"Board member; voted yes on both annexations", date:"Nov. 10, 2026", rec:"Draft board minutes", url:"https://www.utah.gov/pmn/files/1528961.pdf"}],
+  pages:[{t:"Transparency: A New Line on the Bill, Part 2: Who Decides, and How to Take Part", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation-part-2.html"}] },
+{ id:"rob-vanderwood", call:"EN 100.710", type:"person", name:"Rob Vanderwood",
+  who:["Weber Fire District board member. Voted yes on adding Roy and Riverdale, Nov. 10, 2026."],
+  links:[
+    {to:"weber-fire-district", rel:"Board member; voted yes on both annexations", date:"Nov. 10, 2026", rec:"Draft board minutes", url:"https://www.utah.gov/pmn/files/1528961.pdf"}],
+  pages:[{t:"Transparency: A New Line on the Bill, Part 2: Who Decides, and How to Take Part", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation-part-2.html"}] },
+{ id:"david-yonan", call:"EN 100.711", type:"person", name:"David Yonan",
+  who:["Weber Fire District board member. Voted yes on adding Roy and Riverdale, Nov. 10, 2026."],
+  links:[
+    {to:"weber-fire-district", rel:"Board member; voted yes on both annexations", date:"Nov. 10, 2026", rec:"Draft board minutes", url:"https://www.utah.gov/pmn/files/1528961.pdf"}],
+  pages:[{t:"Transparency: A New Line on the Bill, Part 2: Who Decides, and How to Take Part", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation-part-2.html"}] },
+{ id:"theron-williams", call:"EN 100.712", type:"person", name:"Theron Williams",
+  who:["Roy fire chief in July 2026. Told the fire district board that joining was the best option for Roy."],
+  links:[
+    {to:"roy-city", rel:"Fire chief; spoke at the July 14 hearing", date:"July 14, 2026", rec:"Fire annexation page", url:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation.html"}],
+  pages:[{t:"Transparency: A New Line on the Bill, Part 2: Who Decides, and How to Take Part", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation-part-2.html"}] },
+{ id:"riverdale-city", call:"EN 200.451", type:"org", name:"Riverdale City",
+  who:["City in Weber County that held a Sept. 15, 2026 hearing on joining Weber Fire District; staff projected a $3 million yearly shortfall from 2030 and $1 million in savings from the move.", "Dec. 15, 2026: the council voted 4-1 for a $1,333,447 property tax cut for 2027. The city keeps Station 41 and leases it to the district for $1 a year."],
+  links:[
+    {to:"alan-arnold", rel:"Council member; voted yes on the fire agreements, no on the tax cut letter", date:"Dec. 15, 2026", rec:"Council recording", url:"https://www.youtube.com/watch?v=96SECVr7-bE&t=5992s"},
+    {to:"bart-stevens", rel:"Council member; voted yes on the fire agreements and the tax cut letter", date:"Dec. 15, 2026", rec:"Council recording", url:"https://www.youtube.com/watch?v=96SECVr7-bE&t=5992s"},
+    {to:"anne-hansen", rel:"Council member; voted yes on the fire agreements and the tax cut letter", date:"Dec. 15, 2026", rec:"Council recording", url:"https://www.youtube.com/watch?v=96SECVr7-bE&t=5992s"},
+    {to:"michael-richter", rel:"Council member; voted yes on the fire agreements and the tax cut letter", date:"Dec. 15, 2026", rec:"Council recording", url:"https://www.youtube.com/watch?v=96SECVr7-bE&t=5992s"},
+    {to:"kent-anderson", rel:"Council member; voted yes on the fire agreements and the tax cut letter", date:"Dec. 15, 2026", rec:"Council recording", url:"https://www.youtube.com/watch?v=96SECVr7-bE&t=5992s"},
+    {to:"braden-mitchell", rel:"Mayor", date:"2026", rec:"Council packet", url:"https://www.utah.gov/pmn/files/1533253.pdf"},
+    {to:"steve-brooks", rel:"City administrator and attorney; presented the fire agreements", date:"Dec. 15, 2026", rec:"Council packet", url:"https://www.utah.gov/pmn/files/1533253.pdf"},
+    {to:"adam-long", rel:"Attorney; gave the council the tax cut range", date:"Nov. 4, 2026", rec:"Council recording", url:"https://www.youtube.com/watch?v=dUlBq4EneVI&t=7185s"},
     {to:"weber-fire-district", rel:"Proposed annexation into the district (2026)", date:"2026", rec:"Riverdale council packet, Oct. 6, 2026", url:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation.html"}],
   pages:[{t:"Weber Fire District annexation", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation.html"}, {t:"Transparency: A New Line on the Bill, Part 2: Who Decides, and How to Take Part", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-annexation-part-2.html"}, {t:"Transparency: Weber Fire District growth", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-growth.html"}, {t:"Transparency: Paying for the Next Station, Part 2: Stations and dates", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-growth-part-2.html"}, {t:"Transparency: Paying for the Next Station, Part 4: The math, grades and questions", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-growth-part-4.html"}, {t:"Transparency: Paying for the Next Station, Part 3: PIDs and developers", u:"https://weber-county-hive.github.io/Transparency/weber-fire-district-growth-part-3.html"}] },
 { id:"utah-republican-party", call:"EN 200.452", type:"org", name:"Utah Republican Party",
