@@ -657,7 +657,7 @@ const ENTRIES = [
     {to:"erik-craythorne", rel:"Business partners in Willow Tree LLC and Whitesides Place LLC", rec:"State business registry (Hive HD-13 case file)", url:""},
     {to:"kyle-palmer", rel:"Palmer is treasurer of both PACs Schultz leads", rec:"PAC registrations", url:R.speakerPac},
     {to:"melissa-schultz", rel:"Husband", rec:"PAC reports", url:R.speakerPac},
-    {to:"utah-forward", rel:"He and Melissa Schultz gave Utah Forward PAC $12,000, its largest identified donor", date:"Nov. 22, 2025", rec:"Chris Roybal case page", url:P.roybal.u},
+    {to:"utah-forward", rel:"He and Melissa Schultz gave Utah Forward PAC $12,000", date:"Nov. 22, 2025", rec:"Chris Roybal case page", url:P.roybal.u},
     {to:"uhrec", rel:"Primary officer of the House Republican Election Committee", rec:"PAC registration", url:R.uhrec},
     {to:"speaker-pac", rel:"The Speaker's leadership PAC (Nilson gifts 2025–2026)", rec:"State campaign finance", url:R.dex},
     {to:"nupac", rel:"$1,000 from NUPAC", date:"June 25, 2026", rec:"NUPAC reports", url:R.nupac},
@@ -1016,7 +1016,7 @@ const ENTRIES = [
   links:[
     {to:"ben-nadolski", rel:"$5,000 to his campaign", date:"Dec. 27, 2023", rec:"Nadolski campaign disclosures", url:P.gib.u},
     {to:"mike-schultz", rel:"Wife", rec:"PAC reports", url:R.speakerPac},
-    {to:"utah-forward", rel:"With Mike Schultz, the PAC's largest identified donor: $12,000", date:"Nov. 22, 2025", rec:"Chris Roybal case page", url:P.roybal.u},
+    {to:"utah-forward", rel:"With Mike Schultz, gave the PAC $12,000", date:"Nov. 22, 2025", rec:"Chris Roybal case page", url:P.roybal.u},
     {to:"speaker-pac", rel:"\"Mike & Melissa Shultz\" paid $2,019.07 for travel", date:"Oct. 16, 2024", rec:"House Speaker Leadership PAC report", url:R.speakerPac}
   ],
   pages:[P.roybal, {t:"Political Pedigrees: The Gibson Family — Political Pedigrees in Utah", u:"https://webercountyhive-coder.github.io/-Political-Pedigrees/gibson-family.html"},{t:"County Officials: Case File: Carlos Moreno — Salt Lake County Council District 2", u:"https://webercountyhive-coder.github.io/countyofficials/carlos-moreno.html"}] },
