@@ -11,10 +11,10 @@
   :root{--paper:#f4f0e6;--card:#faf7ef;--ink:#1c1c1a;--dim:#5b5850;--border:#ddd6c4;--dark:#17130c;--gold:#d4af37;--gold-ink:#8a6d1f}
   *{box-sizing:border-box}
   body{margin:0;background:var(--paper);color:var(--ink);font-family:'Source Serif 4',Georgia,serif;line-height:1.5;font-size:18px}
-  header{background:linear-gradient(160deg,#2a2013,var(--dark) 70%);border-bottom:4px solid var(--gold);padding:40px 20px 36px;text-align:center}
-  header .eyebrow{font:500 13px 'IBM Plex Mono',monospace;letter-spacing:3px;color:#c9a96a;text-transform:uppercase}
-  header h1{font:800 clamp(2rem,5vw,3rem)/1.15 'Playfair Display',serif;color:var(--gold);margin:8px 0 8px}
-  header p{color:#e8dbb5;font-size:1.15rem;max-width:640px;margin:0 auto}
+  header{background:#14213D;border-bottom:4px solid #A9822F;padding:40px 20px 36px;text-align:center}
+  header .eyebrow{font:700 16px 'Inter',sans-serif;color:#D9B45A}
+  header h1{font:800 clamp(2rem,5vw,3rem)/1.15 'Playfair Display',serif;color:#F2C94C;margin:8px 0 8px}
+  header p{color:#F5F1E6;font-size:1.15rem;max-width:640px;margin:0 auto}
   header a{color:#f2c94c}
   .wrap{max-width:1100px;margin:0 auto;padding:28px 18px 80px}
   .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 10px}
@@ -44,11 +44,14 @@
   .none{display:none;font:1.1rem 'Inter',sans-serif;padding:20px;text-align:center}
   footer{text-align:center;font:1rem 'Inter',sans-serif;color:var(--dim);padding:20px}
   footer a{color:var(--gold-ink);font-weight:700}
+.hb-bar{background:#FAF6EC;border-bottom:3px solid #A9822F;padding:12px 20px}.hb-bar a{display:flex;align-items:center;gap:12px;max-width:1100px;margin:0 auto;text-decoration:none}.hb-bar img{width:60px;height:60px;border-radius:50%;display:block;flex:none}.hb-bar .hb-name{display:block;color:#14213D;font:600 21px/1.2 Georgia,serif;letter-spacing:.08em}.hb-bar .hb-sub{display:block;color:#8A6A1F;font:700 16px/1.3 Georgia,serif}
 </style>
+<link rel="stylesheet" href="hive-look.css">
 </head>
 <body>
+<div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="hive-bee-mark.png" alt="Weber County Hive bee mark"><span><span class="hb-name">Weber County Hive</span><span class="hb-sub">Utah Hive Politics</span></span></a></div>
 <header>
-  <div class="eyebrow">The Hive library &middot; every page</div>
+  <div class="eyebrow">The Hive library: every page</div>
   <h1>Every Hive Page, by Shelf</h1>
   <p>Every page on every Hive site, on the same shelves as the <a href="index.html">Hive library</a>. Each card is one project. Newest pages first. Updated every night.</p>
 </header>
