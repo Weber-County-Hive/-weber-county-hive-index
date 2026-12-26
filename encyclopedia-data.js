@@ -11509,7 +11509,7 @@ const ENTRIES = [
     {to:"wf-e6743", rel:"Applicant", date:"2025", rec:"State exchange tracker", url:"https://weber-county-hive.github.io/Transparency/weber-hive-powder-mountain-water.html"}],
   pages:[{t:"Wells at the Top", u:"https://weber-county-hive.github.io/Transparency/weber-hive-powder-mountain-water.html"}] },
 { id:"wf-e6560", call:"EN 200.358", type:"org", name:"Water filing: E6560 (Powder Mountain wells and snowmaking)",
-  wt:true, who:["State Engineer exchange application filed Nov. 30, 2023 by the Powder Mountain Water and Sewer Improvement District: combine 600+ acre-feet, five new mountaintop wells, snowmaking. Protested by 9 filers; hearing Feb. 22, 2024; still listed in final review with no decision posted."],
+  wt:true, who:["State Engineer exchange application filed Nov. 30, 2023 by the Powder Mountain Water and Sewer Improvement District: 134 acre-feet, replacing three older approvals; new mountaintop wells and snowmaking (amount corrected Dec. 26, 2026). Protested by 9 filers; hearing Feb. 22, 2024; still listed in final review with no decision posted."],
   links:[
     {to:"teresa-wilhelmsen", rel:"Decided by the State Engineer", rec:"Utah Division of Water Rights tracker", url:"https://weber-county-hive.github.io/Transparency/weber-hive-powder-mountain-water.html"},
     {to:"powder-mountain-water-district", rel:"Applicant", date:"2023", rec:"State exchange tracker", url:"https://weber-county-hive.github.io/Transparency/weber-hive-powder-mountain-water.html"},
