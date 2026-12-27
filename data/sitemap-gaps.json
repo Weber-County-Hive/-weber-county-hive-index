@@ -1,21 +1,5 @@
 {
- "built": "2026-12-26T15:40:37.986Z",
- "count": 3,
- "gaps": [
-  {
-   "repo": "candidates2026",
-   "problem": "forwarding page listed in sitemap",
-   "page": "doers-network.html"
-  },
-  {
-   "repo": "candidates2026",
-   "problem": "forwarding page listed in sitemap",
-   "page": "weber-hive-doers-network (1).html"
-  },
-  {
-   "repo": "candidates2026",
-   "problem": "forwarding page listed in sitemap",
-   "page": "weber-hive-doers-network.html"
-  }
- ]
+ "built": "2026-12-27T03:25:58.996Z",
+ "count": 0,
+ "gaps": []
 }
