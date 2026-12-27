@@ -39,5 +39,12 @@ window.HIVE_SHELVES = [
   { prefix: "LG", name: "The Ledger", url: "https://weber-county-hive.github.io/-weber-county-hive-ledger/index.html" },
   { prefix: "DV", name: "Developments", url: "https://weber-county-hive.github.io/developments/index.html" },
   { prefix: "PP", name: "Political Pedigrees", url: "https://webercountyhive-coder.github.io/-Political-Pedigrees/index.html" },
-  { prefix: "HW", name: "How We Found It", url: "https://weber-county-hive.github.io/HOW-WE-FOUND-IT/index.html" }
+  { prefix: "HW", name: "How We Found It", url: "https://weber-county-hive.github.io/HOW-WE-FOUND-IT/index.html" },
+  { prefix: "BT", name: "Bill Tracker (Legislative Docket)", url: "https://weber-county-hive.github.io/Bill-Tracker/index.html" },
+  { prefix: "CA", name: "Candidates 2026", url: "https://weber-county-hive.github.io/candidates2026/index.html" },
+  { prefix: "OC", name: "Ogden City", url: "https://weber-county-hive.github.io/Ogden-City/index.html" },
+  { prefix: "GC", name: "Government in Court", url: "https://webercountyhive-coder.github.io/GOVERNMENT-IN-COURT/index.html" },
+  { prefix: "DW", name: "Utah Data Center Watch", url: "https://webercountyhive-coder.github.io/Utah-Data-Center-Watch/index.html" },
+  { prefix: "MH", name: "Public Meeting Hub", url: "https://webercountyhive-coder.github.io/utah-public-meetings/index.html" },
+  { prefix: "TN", name: "Then and Now", url: "https://weber-county-hive.github.io/then-and-now/index.html" }
 ];
