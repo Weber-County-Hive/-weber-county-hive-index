@@ -2193,4 +2193,8 @@ var ENC_NAMES = [{"i":"alan-arnold","n":"Alan Arnold","a":"","t":"person","c":"E
 {"i":"swca","n":"SWCA Environmental Consultants","a":"SWCA","t":"org","c":"EN 200.568","w":"Consulting firm that made the state's list of 161 lake projects and co-wrote the June 2026 report…","p":[769,910]},
 {"i":"utah-dwq","n":"Utah Division of Water Quality","a":"DWQ","t":"org","c":"EN 200.569","w":"State agency that issues permits to put water back into lakes and rivers. It is reviewing the Waterleaf…","p":[800]},
 {"i":"sentinel-security-life","n":"Sentinel Security Life","a":"Sentinel Security Life Insurance Company","t":"org","c":"EN 200.570","w":"Utah life insurance company, regulated by the Utah Insurance Department (NAIC 68802). It is owned by…","p":[178,244]},
-{"i":"finwise-bank","n":"FinWise Bank","a":"FinWise Bancorp","t":"org","c":"EN 200.571","w":"Utah-chartered bank that makes loans with online lending companies. The head of its parent company,…","p":[226,291]}];
+{"i":"finwise-bank","n":"FinWise Bank","a":"FinWise Bancorp","t":"org","c":"EN 200.571","w":"Utah-chartered bank that makes loans with online lending companies. The head of its parent company,…","p":[226,291]},
+{"i":"efg-consulting","n":"EFG Consulting","a":"Energy Finance & Government Consulting; EFG, LLC","t":"org","c":"EN 200.572","w":"Wrote the 2026 draft plan for Hooper Crossing. Cody Deeter is its president.","p":[897]},
+{"i":"bryce-wilcox","n":"Bryce Wilcox","a":"","t":"person","c":"EN 100.717","w":"Hooper council member in 2024. Pushed for the fiscal study and made the motion to hire LRB.","p":[897]},
+{"i":"debra-marigoni","n":"Debra Marigoni","a":"","t":"person","c":"EN 100.718","w":"Hooper council member in 2024. Voted yes on hiring LRB.","p":[897]},
+{"i":"lisa-northrop","n":"Lisa Northrop","a":"","t":"person","c":"EN 100.719","w":"Hooper council member in 2024. Voted yes on hiring LRB.","p":[897]}];
