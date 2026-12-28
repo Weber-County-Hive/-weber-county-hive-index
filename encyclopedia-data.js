@@ -9961,8 +9961,8 @@ const ENTRIES = [
 { id:"sage-creek-ifd", call:"EN 200.206", type:"org", name:"Sage Creek Infrastructure Financing District (Plain City)",
   who:["An infrastructure financing district (IFD), the newer cousin of a PID created under a 2024 law (17D-5). Its bill is an assessment of $64,212.60 per home. The district's ordinance requires it to be paid off by each home's final inspection. Debt on record: $8.155 million."],
   links:[
-    {to:"plain-city", rel:"The district's land is in Plain City", date:"2024", rec:"Sage Creek owner consent agreement, Oct. 29, 2024", url:"https://www.utah.gov/pmn/files/1188083.pdf"},
-    {to:"utah-pids-statewide", rel:"Its ordinance requires payoff by each home's final inspection", date:"2024", rec:"Sage Creek assessment ordinance, section 7(a)", url:"https://www.utah.gov/pmn/files/1188087.pdf"},
+    {to:"plain-city", rel:"The district's land is in Plain City", date:"2024", rec:"Sage Creek owner consent agreement, Oct. 24, 2024", url:"https://www.utah.gov/pmn/files/1190299.pdf"},
+    {to:"utah-pids-statewide", rel:"Its ordinance requires payoff by each home's final inspection", date:"2024", rec:"Sage Creek assessment ordinance, section 7(a)", url:"https://www.utah.gov/pmn/files/1190297.pdf"},
     {to:"utah-pids-statewide", rel:"One of the districts counted in the statewide PID total", rec:"PIDS-Utah pages", url:"https://weber-county-hive.github.io/PIDS-Utah/how-pids-work.html"}],
   pages:[{t:"PIDS-Utah: How PIDs Work: Weber County's districts", u:"https://weber-county-hive.github.io/PIDS-Utah/how-pids-work.html"}, {t:"Transparency: Powder Mountain's Rewritten Agreement (TR 100.25)", u:"https://weber-county-hive.github.io/Transparency/powder-mountain-rewritten-agreement.html"}, {t:"PIDS Utah: Where Does Your School-Tax Dollar Go?", u:"https://weber-county-hive.github.io/PIDS-Utah/weber-pid-school-funds.html"}] },
 { id:"mida-mountain-village-pid", call:"EN 200.207", type:"org", name:"MIDA Mountain Village PID",
