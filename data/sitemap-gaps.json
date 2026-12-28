@@ -1,5 +1,11 @@
 {
- "built": "2026-12-27T03:25:58.996Z",
- "count": 0,
- "gaps": []
+ "built": "2026-12-28T19:59:37.221Z",
+ "count": 1,
+ "gaps": [
+  {
+   "repo": "Utah-hive-news-spotlights",
+   "problem": "forwarding page listed in sitemap",
+   "page": "2026-10-18.html"
+  }
+ ]
 }
