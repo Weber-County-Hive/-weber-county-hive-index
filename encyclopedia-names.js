@@ -1,5 +1,5 @@
 // ===== HIVE ENCYCLOPEDIA — NAME LIST FOR THE MASTER INDEX SEARCH =====
-// Made from encyclopedia-data.js (updated Dec. 27, 2026). Remake this file whenever the Encyclopedia is updated.
+// Made from encyclopedia-data.js (updated Dec. 28, 2026). Remake this file whenever the Encyclopedia is updated.
 // ENC_PAGES: every Hive page an Encyclopedia entry appears on. ENC_NAMES: one line per person or organization; p = the pages it appears on.
 var ENC_PAGES = [["Unelected Power: Laura Warburton","https://weber-county-hive.github.io/Unelected-Power/laura-warburton.html"],
 ["Follow the Deed: The Trustee Signed His Own Deal","https://weber-county-hive.github.io/followthedeed/weber-hive-nordic-village-froerer.html"],
@@ -911,7 +911,11 @@ var ENC_PAGES = [["Unelected Power: Laura Warburton","https://weber-county-hive.
 ["Data Centers: West Weber and nuclear, the county file that names Valar","https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-west-weber-nuclear.html#valar"],
 ["Committees: Public Utilities, Energy & Transportation, who decides what goes on your power bill (CM 100.10)","https://weber-county-hive.github.io/committees/weber-hive-committee-public-utilities-energy-transportation.html"],
 ["PIDS-Utah: Wildcat Square, plain words","https://weber-county-hive.github.io/PIDS-Utah/wildcat-square-cra-ogden-plain.html"],
-["Great Salt Lake: $511 Million Short","https://weber-county-hive.github.io/Great-Salt-Lake/weber-gsl-funding-gap.html"]];
+["Great Salt Lake: $511 Million Short","https://weber-county-hive.github.io/Great-Salt-Lake/weber-gsl-funding-gap.html"],
+["Follow the Deed: The Highway Route","https://weber-county-hive.github.io/followthedeed/weber-hive-west-weber-highway.html"],
+["Follow the Deed: The Highway Route, in plain words","https://weber-county-hive.github.io/followthedeed/weber-hive-west-weber-highway-plain.html"],
+["Transparency: Records We Asked For","https://weber-county-hive.github.io/Transparency/records-we-asked-for.html"],
+["Transparency: Westbridge Meadows, in plain words","https://weber-county-hive.github.io/Transparency/westbridge-meadows-plain.html"]];
 var ENC_NAMES = [{"i":"alan-arnold","n":"Alan Arnold","a":"","t":"person","c":"EN 100.695","w":"Riverdale City Council member. On Dec. 15, 2026 voted yes on the fire agreements and no on the letter…","p":[780]},
 {"i":"bart-stevens","n":"Bart Stevens","a":"","t":"person","c":"EN 100.696","w":"Riverdale City Council member. Voted yes on the fire agreements and the tax letter, Dec. 15, 2026.","p":[780]},
 {"i":"anne-hansen","n":"Anne Hansen","a":"","t":"person","c":"EN 100.697","w":"Riverdale City Council member. Voted yes on the fire agreements and the tax letter, Dec. 15, 2026.","p":[780]},
@@ -1221,7 +1225,7 @@ var ENC_NAMES = [{"i":"alan-arnold","n":"Alan Arnold","a":"","t":"person","c":"E
 {"i":"jaron-wallace","n":"Jaron Wallace","a":"","t":"person","c":"EN 100.282","w":"Director, Utah San Rafael Energy Lab; on an advanced nuclear institute board. Spoke at Emery County's 2025…","p":[324,637]},
 {"i":"dawn-ramsey","n":"Dawn Ramsey","a":"","t":"person","c":"EN 100.283","w":"Mayor, South Jordan; member of the Wasatch Front Regional Council.","p":[92]},
 {"i":"sheri-bingham","n":"Sheri Bingham","a":"","t":"person","c":"EN 100.284","w":"Mayor, Hooper; member of the Wasatch Front Regional Council.","p":[92,897,780]},
-{"i":"carlos-braceras","n":"Carlos Braceras","a":"","t":"person","c":"EN 100.285","w":"Executive director, UDOT; member of the Wasatch Front Regional Council.","p":[92]},
+{"i":"carlos-braceras","n":"Carlos Braceras","a":"","t":"person","c":"EN 100.285","w":"Head of UDOT since May 6, 2013. His title changed from executive director to commissioner in May…","p":[92]},
 {"i":"dirk-burton","n":"Dirk Burton","a":"","t":"person","c":"EN 100.286","w":"Mayor, West Jordan; member of the Wasatch Front Regional Council.","p":[92]},
 {"i":"jay-fox","n":"Jay Fox","a":"","t":"person","c":"EN 100.287","w":"Executive director, UTA; member of the Wasatch Front Regional Council.","p":[92]},
 {"i":"mike-newton","n":"Mike Newton","a":"","t":"person","c":"EN 100.288","w":"Commissioner, Morgan County; member of the Wasatch Front Regional Council.","p":[92]},
@@ -1798,7 +1802,7 @@ var ENC_NAMES = [{"i":"alan-arnold","n":"Alan Arnold","a":"","t":"person","c":"E
 {"i":"utah-pids-statewide","n":"Utah's public infrastructure districts (statewide)","a":"","t":"org","c":"EN 200.199","w":"Utah law has let cities, counties and state authorities create public infrastructure districts (PIDs)…","p":[213,301,374]},
 {"i":"mount-ogden-pids","n":"Mount Ogden PIDs Nos. 1–3 (Snowbasin)","a":"","t":"org","c":"EN 200.200","w":"Three public infrastructure districts the Weber County Commission created in November 2022 at Snowbasin…","p":[104,2,213,170]},
 {"i":"pcc-pid","n":"Promontory Commerce Center PID No. 1 (West Weber)","a":"","t":"org","c":"EN 200.201","w":"The district that borrows for roads, water and sewer at BlackPine's Promontory Commerce Center business…","p":[16,301,213]},
-{"i":"blackpine-llc","n":"BlackPine, LLC","a":"","t":"org","c":"EN 200.202","w":"Developer of the Promontory Commerce Center business park in West Weber. Daniel Stephens signs as managing…","p":[16]},
+{"i":"blackpine-llc","n":"BlackPine, LLC","a":"Black Pine","t":"org","c":"EN 200.202","w":"Developer of the Promontory Commerce Center business park in West Weber. Daniel Stephens signs as…","p":[911,8,16]},
 {"i":"pcc-land-llc","n":"PCC Land, LLC","a":"","t":"org","c":"EN 200.203","w":"Owns all 19 parcels (329.5 acres) that pay the Promontory Commerce Center PID back, per the March 30, 2026…","p":[16,189]},
 {"i":"lomond-heights-pid","n":"Lomond Heights PID (Harrisville)","a":"","t":"org","c":"EN 200.204","w":"District in Harrisville with a mill levy of up to 5 mills plus planned assessments. A June 12, 2026 bond…","p":[213]},
 {"i":"farr-west-landing-pid","n":"Farr West Landing PID (Farr West)","a":"","t":"org","c":"EN 200.205","w":"District in Farr West with a mill levy of up to 6 mills, plus city tax increment. Debt not found yet in…","p":[213]},
@@ -2059,7 +2063,7 @@ var ENC_NAMES = [{"i":"alan-arnold","n":"Alan Arnold","a":"","t":"person","c":"E
 {"i":"unified-fire-authority","n":"Unified Fire Authority","a":"","t":"org","c":"EN 200.446","w":"Fire and EMS provider for about 474,000 residents in Salt Lake County and Eagle Mountain (Unified Fire…","p":[707]},
 {"i":"north-village-ssd","n":"North Village Special Service District","a":"","t":"org","c":"EN 200.447","w":"Special service district in Wasatch County. Rachel Kahler says she served two years on it.","p":[640,638,433]},
 {"i":"longhorn-ifd","n":"Longhorn Infrastructure Financing District","a":"","t":"org","c":"EN 200.448","w":"West Weber financing district created in 2025 on a landowners' petition with the protest period waived;…","p":[876,66,449,709,333,16]},
-{"i":"western-weber-planning-commission","n":"Western Weber Planning Commission","a":"","t":"org","c":"EN 200.449","w":"Weber County planning commission for the western county. Took up the 355-acre M-T zone rezone (Dec. 13,…","p":[876,96,5,16]},
+{"i":"western-weber-planning-commission","n":"Western Weber Planning Commission","a":"","t":"org","c":"EN 200.449","w":"Ended Dec. 3, 2025, when the county combined it with the Ogden Valley Planning Commission into one…","p":[876,96,5,16]},
 {"i":"plain-city","n":"Plain City","a":"","t":"org","c":"EN 200.450","w":"City in Weber County. Its council heard Lync's Sage Creek subdivision (Oct. 16, 2025) with then-mayor Jon…","p":[66,6,877,876,8,75,5,9,22,76,878,481,879,0,79,10,476,23,748,98,12]},
 {"i":"riverdale-city","n":"Riverdale City","a":"","t":"org","c":"EN 200.451","w":"City in Weber County that held a Sept. 15, 2026 hearing on joining Weber Fire District; staff projected a…","p":[779,780,644,708,707,442]},
 {"i":"utah-republican-party","n":"Utah Republican Party","a":"","t":"org","c":"EN 200.452","w":"The state Republican Party. Its State Party Indicia postage program and party giving appear across Hive…","p":[157,199,197,249,11,188,129,176,190,880,79,250,417,416]},
@@ -2197,4 +2201,11 @@ var ENC_NAMES = [{"i":"alan-arnold","n":"Alan Arnold","a":"","t":"person","c":"E
 {"i":"efg-consulting","n":"EFG Consulting","a":"Energy Finance & Government Consulting; EFG, LLC","t":"org","c":"EN 200.572","w":"Wrote the 2026 draft plan for Hooper Crossing. Cody Deeter is its president.","p":[897]},
 {"i":"bryce-wilcox","n":"Bryce Wilcox","a":"","t":"person","c":"EN 100.717","w":"Hooper council member in 2024. Pushed for the fiscal study and made the motion to hire LRB.","p":[897]},
 {"i":"debra-marigoni","n":"Debra Marigoni","a":"","t":"person","c":"EN 100.718","w":"Hooper council member in 2024. Voted yes on hiring LRB.","p":[897]},
-{"i":"lisa-northrop","n":"Lisa Northrop","a":"","t":"person","c":"EN 100.719","w":"Hooper council member in 2024. Voted yes on hiring LRB.","p":[897]}];
+{"i":"lisa-northrop","n":"Lisa Northrop","a":"","t":"person","c":"EN 100.719","w":"Hooper council member in 2024. Voted yes on hiring LRB.","p":[897]},
+{"i":"udot","n":"Utah Department of Transportation (UDOT)","a":"UDOT","t":"org","c":"EN 200.573","w":"State agency that builds and runs state highways. Carlos Braceras leads it; his title changed from…","p":[911,912,527,427,531,58,92,310,266,913,258,877,876]},
+{"i":"agc-of-utah","n":"Associated General Contractors of Utah (AGC)","a":"AGC of Utah; Associated General Contractors","t":"org","c":"EN 200.574","w":"Trade group for construction companies. State campaign reports list it as \"Associated General…","p":[195]},
+{"i":"dfcm","n":"Utah Division of Facilities Construction and Management (DFCM)","a":"DFCM","t":"org","c":"EN 200.575","w":"State division that manages construction of state buildings. Director: Andrew Marr.","p":[233]},
+{"i":"capitol-preservation-board","n":"Capitol Preservation Board","a":"State Capitol Preservation Board; CPB","t":"org","c":"EN 200.576","w":"Eleven-member state board, created in 1998, that oversees the Utah Capitol and its grounds.…","p":[170]},
+{"i":"wolf-creek-ifd","n":"Wolf Creek Infrastructure Financing District No. 1 (Eden)","a":"Wolf Creek IFD","t":"org","c":"EN 200.577","w":"A district that borrows for roads, water and sewer at the Wolf Creek area developments in Eden. It…","p":[441]},
+{"i":"washington-county-water","n":"Washington County Water Conservancy District","a":"WCWCD","t":"org","c":"EN 200.578","w":"Public water district for Washington County, in southwest Utah. General manager: Zach Renstrom.","p":[219]},
+{"i":"weber-county-planning-commission","n":"Weber County Planning Commission","a":"WCPC","t":"org","c":"EN 200.579","w":"Seven-member board that advises the County Commission on land use in unincorporated Weber County.…","p":[4,742,3,757,27,914]}];
