@@ -1,7 +1,487 @@
 {
- "built": "2026-12-28T19:59:37.221Z",
- "since": "2026-12-21",
+ "built": "2026-12-29T17:13:44.219Z",
+ "since": "2026-12-22",
  "items": [
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/chris-kyler-plain.html",
+   "title": "Chris Kyler, Plain Words | Unelected Power | Utah Hive Politics",
+   "desc": "The short, simple version: Chris Kyler runs the Utah Association of Realtors and is also its registered lobbyist.",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/chris-kyler.html",
+   "title": "Chris Kyler | Unelected Power | The Weber County Hive",
+   "desc": "",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/chris-roybal-plain.html",
+   "title": "Chris Roybal, in plain words | Unelected Power | Utah Hive Politics",
+   "desc": "The short, simple version: Chris Roybal, the Northern Utah Economic Alliance, and a PAC that paid a Weber County commissioner.",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/chris-roybal.html",
+   "title": "Chris Roybal | Unelected Power | The Weber County Hive",
+   "desc": "",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/community-alliance-main-street-plain.html",
+   "title": "Community Alliance for Main Street, Plain Words | Unelected Power | Utah Hive Politics",
+   "desc": "The short, simple version: the Heber City nonprofit that runs downtown events, its City contract, and what its own records show.",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/community-alliance-main-street.html",
+   "title": "The Nonprofit That Runs Downtown — Community Alliance for Main Street | Unelected Power",
+   "desc": "CAMS runs Heber City",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/dallin-koecher-plain.html",
+   "title": "Dallin Koecher, Plain Words | Unelected Power | Utah Hive Politics",
+   "desc": "The short, simple version: the Heber Valley Chamber director on the county open-space board, and the boards missing from his disclosure form.",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/dallin-koecher.html",
+   "title": "Dallin Koecher — Unelected Power — The Weber County Hive",
+   "desc": "",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/dan-hemmert-plain.html",
+   "title": "Dan Hemmert, in plain words | Unelected Power | Utah Hive Politics",
+   "desc": "The short, simple version: Dan Hemmert went from state senator to state office director to lobbyist to head of MIDA.",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/dan-hemmert.html",
+   "title": "Dan Hemmert | Unelected Power | The Weber County Hive",
+   "desc": "",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/edcutah-plain.html",
+   "title": "EDCUtah, in plain words | Unelected Power | Utah Hive Politics",
+   "desc": "The short, simple version: who pays EDCUtah, who runs it, and what it markets.",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/edcutah.html",
+   "title": "EDCUtah | Unelected Power | The Weber County Hive",
+   "desc": "",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/falcon-hill-roy-plain.html",
+   "title": "Falcon Hill and Roy, in Plain Words | Unelected Power | Utah Hive Politics",
+   "desc": "The short, simple version: the state tax zone at Hill Air Force Base, what MIDA",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/falcon-hill-roy.html",
+   "title": "Falcon Hill and Roy | Unelected Power | Utah Hive Politics",
+   "desc": "MIDA",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/",
+   "title": "Unelected Power | Utah Hive Politics",
+   "desc": "Utah officials and organizations that hold power without being elected, shelved by place. Every page listed, with its call number.",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/jed-stevenson-plain.html",
+   "title": "Jed Stevenson, in Plain Words | Unelected Power | Utah Hive Politics",
+   "desc": "The short, simple version: the two charter-school companies Jed Stevenson runs, and the Senate seat ties around them.",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/jed-stevenson.html",
+   "title": "Jed Stevenson | Unelected Power",
+   "desc": "",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/jefferson-moss-plain.html",
+   "title": "Jefferson Moss, Plain Words | Unelected Power | Utah Hive Politics",
+   "desc": "The short, simple version: Jefferson Moss left the Utah House to run the state",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/jefferson-moss.html",
+   "title": "Jefferson Moss | Unelected Power | The Weber County Hive",
+   "desc": "",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/laura-warburton-plain.html",
+   "title": "Laura Warburton, in Plain Words | Unelected Power | Utah Hive Politics",
+   "desc": "The short, simple version: three roles Laura Warburton held in Ogden Valley, and what the money and voting records show.",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/laura-warburton.html",
+   "title": "Laura Warburton | Unelected Power | The Weber County Hive",
+   "desc": "",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/layton-shuffle-plain.html",
+   "title": "The Layton Shuffle, in Plain Words | Unelected Power | Utah Hive Politics",
+   "desc": "The short, simple version: six Davis County-area seats changing hands in 2026, and how several of them connect.",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/layton-shuffle.html",
+   "title": "The Layton Shuffle | Unelected Power",
+   "desc": "",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/matt-brower-plain.html",
+   "title": "Matt Brower, Plain Words | Unelected Power | Utah Hive Politics",
+   "desc": "The short, simple version: Heber City",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/matt-brower.html",
+   "title": "Matt Brower — The Board Seat That Never Came Up | Unelected Power",
+   "desc": "",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/mida-hearing-fact-check-plain.html",
+   "title": "MIDA Hearing, Plain Words | Unelected Power | Utah Hive Politics",
+   "desc": "The short, simple version: what the Military Installation Development Authority (MIDA) told legislators on Oct. 21, 2026, and what its own records show.",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/mida-hearing-fact-check.html",
+   "title": "MIDA Hearing Check | Unelected Power | Utah Hive Politics",
+   "desc": "What the Military Installation Development Authority (MIDA) told legislators at an Oct. 21, 2026 committee hearing, checked one claim at a time against state law, MIDA",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/mike-ostermiller-plain.html",
+   "title": "Mike Ostermiller, in plain words | Unelected Power | Utah Hive Politics",
+   "desc": "The short, simple version: Mike Ostermiller has sat on the MIDA board since 2008 without ever running for office.",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/mike-ostermiller.html",
+   "title": "Mike Ostermiller | Unelected Power | The Weber County Hive",
+   "desc": "",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/ogden-ice-unelected-enforcement-plain.html",
+   "title": "The Ogden Officer and the ICE Agent, Plain Words | Unelected Power | Utah Hive Politics",
+   "desc": "The short, simple version: what happened at an ICE arrest in Ogden on Aug. 25, 2026, and who made the decisions.",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/ogden-ice-unelected-enforcement.html",
+   "title": "The Officer Who Wasn't Elected, The Agent Who Never Will Be | Unelected Power",
+   "desc": "",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/ryan-starks-plain.html",
+   "title": "Ryan Starks, in plain words | Unelected Power | Utah Hive Politics",
+   "desc": "The short, simple version: Ryan Starks approved a $3.2 million state grant, then days later announced he was leaving to lead EDCUtah.",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/ryan-starks.html",
+   "title": "Ryan Starks | Unelected Power | The Weber County Hive",
+   "desc": "",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/steve-waldrip-plain.html",
+   "title": "Steve Waldrip, Plain Words | Unelected Power | Utah Hive Politics",
+   "desc": "The short, simple version: Steve Waldrip, the state",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/steve-waldrip.html",
+   "title": "Steve Waldrip — Unelected Power — The Weber County Hive",
+   "desc": "",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/stratos-who-pays.html",
+   "title": "Stratos: Who Pays, Who Gets Paid | Unelected Power | Utah Hive Politics",
+   "desc": "MIDA",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/uipa-hearing-fact-check-plain.html",
+   "title": "Inland Port Hearing, Plain Words | Unelected Power | Utah Hive Politics",
+   "desc": "The short, simple version: what the Utah Inland Port Authority told legislators on Oct. 21, 2026, and what its own records show.",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/uipa-hearing-fact-check.html",
+   "title": "Inland Port Hearing Check | Unelected Power | Utah Hive Politics",
+   "desc": "What the Utah Inland Port Authority told legislators at an Oct. 21, 2026 committee hearing, checked one claim at a time against UIPA",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/utah-rising-plain.html",
+   "title": "Utah Rising, in Plain Words | Unelected Power | Utah Hive Politics",
+   "desc": "The short, simple version: a $3.2 million state grant to a business-led economic plan whose own committees include the office that approved it.",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/utah-rising.html",
+   "title": "Utah Rising | Unelected Power | The Weber County Hive",
+   "desc": "",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/utgop-state-indicia-plain.html",
+   "title": "The State Party Indicia, in Plain Words | Unelected Power | Utah Hive Politics",
+   "desc": "The plain-words version: how Utah Republican candidates can mail on the party",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/utgop-state-indicia.html",
+   "title": "The State Party Indicia | Unelected Power | Utah Hive Politics",
+   "desc": "The Utah Republican Party",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/who-decides-part-3-mida-plain.html",
+   "title": "Who Decides, Part 3: MIDA, Plain Words | Unelected Power | Utah Hive Politics",
+   "desc": "The short, simple version of Who Decides, Part 3: who runs the Military Installation Development Authority (MIDA), who writes its rules, and how 22 changes from 2007 to 2026 grade for the public.",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "Unelected-Power",
+   "url": "https://weber-county-hive.github.io/Unelected-Power/who-decides-part-3-mida.html",
+   "title": "Who Decides, Part 3: MIDA | Unelected Power | Utah Hive Politics",
+   "desc": "Who Decides, Part 3: the Military Installation Development Authority (MIDA). Who sits on its board, every bill that changed its powers from 2007 to 2026 with sponsors and votes, how each change grades for the public, and the 2027 bills to watch.",
+   "kind": "Updated",
+   "date": "2026-12-29T11:22:49-05:00"
+  },
+  {
+   "repo": "developments",
+   "url": "https://weber-county-hive.github.io/developments/hooper-crossing.html",
+   "title": "Hooper Crossing: Who Asked, Who Pays, Who Decides | The Weber County Hive",
+   "desc": "A Smith",
+   "kind": "New",
+   "date": "2026-12-29T10:53:36-05:00"
+  },
+  {
+   "repo": "-weber-county-hive-ledger",
+   "url": "https://weber-county-hive.github.io/-weber-county-hive-ledger/",
+   "title": "The Weber County Hive — Money-Flow Ledger",
+   "desc": "",
+   "kind": "Updated",
+   "date": "2026-12-29T10:46:37-05:00"
+  },
+  {
+   "repo": "-weber-county-hive-ledger",
+   "url": "https://weber-county-hive.github.io/-weber-county-hive-ledger/officials-pay.html",
+   "title": "Who Pays Them? What Top Officials Make — The Weber County Hive",
+   "desc": "What 11 top Weber County and Utah officials were paid in 2025, and every other public body we found paying them, from Transparent Utah.",
+   "kind": "New",
+   "date": "2026-12-29T10:46:37-05:00"
+  },
+  {
+   "repo": "webercountyhive-coder/Data-Centers",
+   "url": "https://webercountyhive-coder.github.io/Data-Centers/stratos.html",
+   "title": "Stratos: Everything We've Reported — The Weber County Hive",
+   "desc": "",
+   "kind": "Updated",
+   "date": "2026-12-29T10:39:29-05:00"
+  },
+  {
+   "repo": "PIDS-Utah",
+   "url": "https://weber-county-hive.github.io/PIDS-Utah/stratos-ruby-pipeline-mida.html",
+   "title": "Box Elder County Explanation — Stratos, the Ruby Pipeline, and MIDA",
+   "desc": "",
+   "kind": "Updated",
+   "date": "2026-12-29T10:38:59-05:00"
+  },
+  {
+   "repo": "Transparency",
+   "url": "https://weber-county-hive.github.io/Transparency/powder-mountain-rewritten-agreement-plain.html",
+   "title": "Powder Mountain's New Deal, in Plain Words",
+   "desc": "Plain-words version: what Powder Mountain",
+   "kind": "Updated",
+   "date": "2026-12-29T09:06:48-07:00"
+  },
+  {
+   "repo": "Transparency",
+   "url": "https://weber-county-hive.github.io/Transparency/powder-mountain-rewritten-agreement.html",
+   "title": "Powder Mountain's Rewritten Agreement: What It Keeps, Drops and Costs",
+   "desc": "Powder Mountain",
+   "kind": "Updated",
+   "date": "2026-12-29T09:06:48-07:00"
+  },
+  {
+   "repo": "Transparency",
+   "url": "https://weber-county-hive.github.io/Transparency/powder-mountain-said-vs-done.html",
+   "title": "Powder Mountain Since 2013: What Was Said, What Changed, What the Public Gave",
+   "desc": "Powder Mountain since 2013: owner statements next to what changed, public ski acres, the roads, the snow tax and snowblower, the fire station, and what the public gave and got.",
+   "kind": "Updated",
+   "date": "2026-12-29T08:21:56-07:00"
+  },
+  {
+   "repo": "webercountyhive-coder/Nuclear-Energy",
+   "url": "https://webercountyhive-coder.github.io/Nuclear-Energy/nuclear-questions-plain.html",
+   "title": "Nuclear Power: Risk, Waste and Cost, in plain words | Nuclear Energy | Utah Hive Politics",
+   "desc": "Plain answers about nuclear accidents, used fuel, uranium mining, cost and public input in Utah, from public records.",
+   "kind": "New",
+   "date": "2026-12-28T20:37:59-05:00"
+  },
+  {
+   "repo": "webercountyhive-coder/Nuclear-Energy",
+   "url": "https://webercountyhive-coder.github.io/Nuclear-Energy/nuclear-questions.html",
+   "title": "Nuclear Power: Risk, Waste and Cost | Nuclear Energy | Utah Hive Politics",
+   "desc": "What federal and Utah records say about the odds of an accident, where used fuel goes, what mining did, what it costs and whether the public was asked.",
+   "kind": "New",
+   "date": "2026-12-28T20:37:59-05:00"
+  },
+  {
+   "repo": "Transparency",
+   "url": "https://weber-county-hive.github.io/Transparency/records-we-asked-for.html",
+   "title": "Records We Asked For | The Weber County Hive",
+   "desc": "Public records requests from The Weber County Hive: what we asked for, who we asked, and what came back.",
+   "kind": "New",
+   "date": "2026-12-28T18:35:30-07:00"
+  },
+  {
+   "repo": "webercountyhive-coder/Data-Centers",
+   "url": "https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-west-weber-nuclear.html",
+   "title": "West Weber: Zoned for Data Centers, Now Talking Nuclear | The Weber County Hive",
+   "desc": "Weber County made data centers a permitted use on West Weber port land in 2023. State law now lets big power users build their own plants. In 2026 the county began public talks on nuclear. What the records show, in order.",
+   "kind": "Updated",
+   "date": "2026-12-28T18:26:57-05:00"
+  },
+  {
+   "repo": "Transparency",
+   "url": "https://weber-county-hive.github.io/Transparency/who-got-the-arpa-money.html",
+   "title": "Who Got the ARPA Money | The Weber County Hive",
+   "desc": "",
+   "kind": "Updated",
+   "date": "2026-12-28T17:14:01-07:00"
+  },
+  {
+   "repo": "Education",
+   "url": "https://weber-county-hive.github.io/Education/weber-county-schools-dashboard.html",
+   "title": "Compare Every Public School in Weber County | The Weber County Hive",
+   "desc": "Test scores, class size, teachers and spending for 88 public school locations in Weber County, from the state’s own files. Pick any two and compare.",
+   "kind": "New",
+   "date": "2026-12-28T16:26:12-05:00"
+  },
+  {
+   "repo": "Transparency",
+   "url": "https://weber-county-hive.github.io/Transparency/westbridge-meadows-plain.html",
+   "title": "Westbridge Meadows, in Plain Words",
+   "desc": "Plain-words version: about 417 acres could join Westbridge Meadows; who pays and when you can speak.",
+   "kind": "Updated",
+   "date": "2026-12-28T16:25:27-05:00"
+  },
+  {
+   "repo": "Transparency",
+   "url": "https://weber-county-hive.github.io/Transparency/westbridge-meadows.html",
+   "title": "Westbridge Meadows: About 417 More Acres Up for a Hearing",
+   "desc": "Two West Weber rezones would add about 417 acres to Westbridge Meadows: homes, money terms, the date changes, and the Dec. 10 hearing.",
+   "kind": "Updated",
+   "date": "2026-12-28T16:25:27-05:00"
+  },
   {
    "repo": "Bill-Tracker",
    "url": "https://weber-county-hive.github.io/Bill-Tracker/weber-hive-2027-bill-files.html",
@@ -52,14 +532,6 @@
   },
   {
    "repo": "-weber-county-hive-ledger",
-   "url": "https://weber-county-hive.github.io/-weber-county-hive-ledger/",
-   "title": "The Weber County Hive — Money-Flow Ledger",
-   "desc": "",
-   "kind": "Updated",
-   "date": "2026-12-28T14:21:47-05:00"
-  },
-  {
-   "repo": "-weber-county-hive-ledger",
    "url": "https://weber-county-hive.github.io/-weber-county-hive-ledger/realestate.html",
    "title": "Real Estate Money — The Weber County Hive",
    "desc": "",
@@ -89,14 +561,6 @@
    "desc": "Every person and organization in Weber County Hive research, with who they are connected to, how, and the public record that shows it.",
    "kind": "Updated",
    "date": "2026-12-28T14:13:19-05:00"
-  },
-  {
-   "repo": "-weber-county-hive-ledger",
-   "url": "https://weber-county-hive.github.io/-weber-county-hive-ledger/officials-pay.html",
-   "title": "Who Pays Them? What Top Officials Make — The Weber County Hive",
-   "desc": "What 11 top Weber County and Utah officials were paid in 2025, and every other public body we found paying them, from Transparent Utah.",
-   "kind": "New",
-   "date": "2026-12-28T13:49:13-05:00"
   },
   {
    "repo": "Transparency",
@@ -804,33 +1268,9 @@
   },
   {
    "repo": "Transparency",
-   "url": "https://weber-county-hive.github.io/Transparency/who-got-the-arpa-money.html",
-   "title": "Who Got the ARPA Money | The Weber County Hive",
-   "desc": "",
-   "kind": "Updated",
-   "date": "2026-12-28T12:21:12-07:00"
-  },
-  {
-   "repo": "Transparency",
    "url": "https://weber-county-hive.github.io/Transparency/pleasant-view-who-decides-appeals.html",
    "title": "Who Gets to Decide an Appeal in Pleasant View? | The Weber County Hive",
    "desc": "A 2026 Utah law stopped many city councils from deciding new land use appeals. Pleasant View",
-   "kind": "New",
-   "date": "2026-12-28T11:56:33-07:00"
-  },
-  {
-   "repo": "Transparency",
-   "url": "https://weber-county-hive.github.io/Transparency/powder-mountain-rewritten-agreement.html",
-   "title": "Powder Mountain's Rewritten Agreement: What It Keeps, Drops and Costs",
-   "desc": "Powder Mountain",
-   "kind": "Updated",
-   "date": "2026-12-28T11:56:33-07:00"
-  },
-  {
-   "repo": "Transparency",
-   "url": "https://weber-county-hive.github.io/Transparency/records-we-asked-for.html",
-   "title": "Records We Asked For | The Weber County Hive",
-   "desc": "Public records requests from The Weber County Hive: what we asked for, who we asked, and what came back.",
    "kind": "New",
    "date": "2026-12-28T11:56:33-07:00"
   },
@@ -841,22 +1281,6 @@
    "desc": "",
    "kind": "Updated",
    "date": "2026-12-28T11:53:48-05:00"
-  },
-  {
-   "repo": "Unelected-Power",
-   "url": "https://weber-county-hive.github.io/Unelected-Power/who-decides-part-3-mida.html",
-   "title": "Who Decides, Part 3: MIDA | Unelected Power | Utah Hive Politics",
-   "desc": "Who Decides, Part 3: the Military Installation Development Authority (MIDA). Who sits on its board, every bill that changed its powers from 2007 to 2026 with sponsors and votes, how each change grades for the public, and the 2027 bills to watch.",
-   "kind": "Updated",
-   "date": "2026-12-28T11:53:24-05:00"
-  },
-  {
-   "repo": "developments",
-   "url": "https://weber-county-hive.github.io/developments/hooper-crossing.html",
-   "title": "Hooper Crossing: Who Asked, Who Pays, Who Decides | The Weber County Hive",
-   "desc": "A Smith",
-   "kind": "New",
-   "date": "2026-12-28T11:52:58-05:00"
   },
   {
    "repo": "-weber-county-hive-ledger",
@@ -1044,25 +1468,9 @@
   },
   {
    "repo": "Transparency",
-   "url": "https://weber-county-hive.github.io/Transparency/powder-mountain-rewritten-agreement-plain.html",
-   "title": "Powder Mountain's New Deal, in Plain Words",
-   "desc": "Plain-words version: what Powder Mountain",
-   "kind": "Updated",
-   "date": "2026-12-28T09:32:52-07:00"
-  },
-  {
-   "repo": "Transparency",
    "url": "https://weber-county-hive.github.io/Transparency/powder-mountain-said-vs-done-plain.html",
    "title": "Powder Mountain Since 2013, in Plain Words",
    "desc": "Powder Mountain since 2013 in plain words: public acres, the Cache County side, who pays, and who decides.",
-   "kind": "Updated",
-   "date": "2026-12-28T08:46:53-07:00"
-  },
-  {
-   "repo": "Transparency",
-   "url": "https://weber-county-hive.github.io/Transparency/powder-mountain-said-vs-done.html",
-   "title": "Powder Mountain Since 2013: What Was Said, What Changed, What the Public Gave",
-   "desc": "Powder Mountain since 2013: owner statements next to what changed, public ski acres, the roads, the snow tax and snowblower, the fire station, and what the public gave and got.",
    "kind": "Updated",
    "date": "2026-12-28T08:46:53-07:00"
   },
@@ -1143,7 +1551,7 @@
    "url": "https://weber-county-hive.github.io/Bill-Tracker/weber-hive-sb188-lease-revenue-bonds.html",
    "title": "The Fix That Was Left to Die — Lease Revenue Bond Amendments — S.B. 188 (2025) and H.B. 332 (2026) | The Weber County Hive",
    "desc": "A 2025 law exempted some school bonds from the $200 million cap on debt voters don",
-   "kind": "New",
+   "kind": "Updated",
    "date": "2026-12-27T23:44:35-05:00"
   },
   {
@@ -1991,7 +2399,7 @@
    "url": "https://weber-county-hive.github.io/politics-for-begginers/weber-hive-beginners-terms.html",
    "title": "Words to Know | Politics for Beginners | The Weber County Hive",
    "desc": "186 Utah politics words in plain language, with links to the Hive pages that explain them.",
-   "kind": "New",
+   "kind": "Updated",
    "date": "2026-12-27T19:12:36-05:00"
   },
   {
@@ -2459,22 +2867,6 @@
    "date": "2026-12-27T10:39:21-05:00"
   },
   {
-   "repo": "PIDS-Utah",
-   "url": "https://weber-county-hive.github.io/PIDS-Utah/stratos-ruby-pipeline-mida.html",
-   "title": "Box Elder County Explanation — Stratos, the Ruby Pipeline, and MIDA",
-   "desc": "",
-   "kind": "Updated",
-   "date": "2026-12-27T10:38:03-05:00"
-  },
-  {
-   "repo": "Unelected-Power",
-   "url": "https://weber-county-hive.github.io/Unelected-Power/stratos-who-pays.html",
-   "title": "Stratos: Who Pays, Who Gets Paid | Unelected Power | Utah Hive Politics",
-   "desc": "MIDA",
-   "kind": "Updated",
-   "date": "2026-12-27T10:37:08-05:00"
-  },
-  {
    "repo": "Education",
    "url": "https://weber-county-hive.github.io/Education/tooele-county-sd.html",
    "title": "Tooele County SD — Education — The Weber County Hive",
@@ -2511,14 +2903,6 @@
    "url": "https://weber-county-hive.github.io/Education/utah-fits-all-weber.html",
    "title": "Utah Fits All: What Weber County’s 1,068 Counts | The Weber County Hive",
    "desc": "1,068 Weber County students had a Utah Fits All scholarship in 2025–26. What that number means, where $94.73 million went, and what happens at the Jan. 11 Supreme Court hearing.",
-   "kind": "New",
-   "date": "2026-12-26T23:38:08-05:00"
-  },
-  {
-   "repo": "Education",
-   "url": "https://weber-county-hive.github.io/Education/weber-county-schools-dashboard.html",
-   "title": "Compare Every Public School in Weber County | The Weber County Hive",
-   "desc": "Test scores, class size, teachers and spending for 88 public school locations in Weber County, from the state’s own files. Pick any two and compare.",
    "kind": "New",
    "date": "2026-12-26T23:38:08-05:00"
   },
@@ -3103,7 +3487,7 @@
    "url": "https://weber-county-hive.github.io/Bill-Tracker/bill-watch.html",
    "title": "2027 Bill Watch — The Legislative Docket",
    "desc": "The 2027 Utah bills the Hive watches, checked every hour: new numbers, status changes, committee hearings and votes, straight from le.utah.gov.",
-   "kind": "New",
+   "kind": "Updated",
    "date": "2026-12-26T17:27:17-05:00"
   },
   {
@@ -3831,7 +4215,7 @@
    "url": "https://weber-county-hive.github.io/-weber-county-hive-index/all-pages.html",
    "title": "Every Hive Page, by Shelf | The Weber County Hive",
    "desc": "Every page on every Hive site, sorted onto the same shelves as the Hive library: money and elections, people, the Legislature, land and water, oversight, history and the Hive",
-   "kind": "New",
+   "kind": "Updated",
    "date": "2026-12-26T16:44:35-05:00"
   },
   {
@@ -3875,22 +4259,6 @@
    "date": "2026-12-26T16:25:00-05:00"
   },
   {
-   "repo": "Unelected-Power",
-   "url": "https://weber-county-hive.github.io/Unelected-Power/chris-roybal-plain.html",
-   "title": "Chris Roybal, in plain words | Unelected Power | Utah Hive Politics",
-   "desc": "The short, simple version: Chris Roybal, the Northern Utah Economic Alliance, and a PAC that paid a Weber County commissioner.",
-   "kind": "Updated",
-   "date": "2026-12-26T16:24:02-05:00"
-  },
-  {
-   "repo": "Unelected-Power",
-   "url": "https://weber-county-hive.github.io/Unelected-Power/chris-roybal.html",
-   "title": "Chris Roybal | Unelected Power | The Weber County Hive",
-   "desc": "",
-   "kind": "Updated",
-   "date": "2026-12-26T16:24:02-05:00"
-  },
-  {
    "repo": "Transparency",
    "url": "https://weber-county-hive.github.io/Transparency/utah-debt-and-the-laws.html",
    "title": "Who Approves Utah's Debt? The Growth, the Laws and the Votes | The Weber County Hive",
@@ -3923,14 +4291,6 @@
    "date": "2026-12-26T16:22:13-05:00"
   },
   {
-   "repo": "webercountyhive-coder/Data-Centers",
-   "url": "https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-west-weber-nuclear.html",
-   "title": "West Weber: Zoned for Data Centers, Now Talking Nuclear | The Weber County Hive",
-   "desc": "Weber County made data centers a permitted use on West Weber port land in 2023. State law now lets big power users build their own plants. In 2026 the county began public talks on nuclear. What the records show, in order.",
-   "kind": "Updated",
-   "date": "2026-12-26T16:18:13-05:00"
-  },
-  {
    "repo": "followthedeed",
    "url": "https://weber-county-hive.github.io/followthedeed/weber-hive-schultz-water-rights.html",
    "title": "The Applicant Holds Those Rights | Follow the Deed | Utah Hive Politics",
@@ -3951,7 +4311,7 @@
    "url": "https://weber-county-hive.github.io/Transparency/history-repeating-free-land-affordable-housing.html",
    "title": "History Repeating: Free Land Then, Affordable Housing Now | The Weber County Hive",
    "desc": "",
-   "kind": "New",
+   "kind": "Updated",
    "date": "2026-12-26T14:08:55-05:00"
   },
   {
@@ -4027,14 +4387,6 @@
    "date": "2026-12-25T22:45:23-05:00"
   },
   {
-   "repo": "Unelected-Power",
-   "url": "https://weber-county-hive.github.io/Unelected-Power/mike-ostermiller.html",
-   "title": "Mike Ostermiller | Unelected Power | The Weber County Hive",
-   "desc": "",
-   "kind": "Updated",
-   "date": "2026-12-25T22:41:07-05:00"
-  },
-  {
    "repo": "Taxation",
    "url": "https://weber-county-hive.github.io/Taxation/taxation-for-beginners.html",
    "title": "Taxation for Beginners — Weber County Hive",
@@ -4047,7 +4399,7 @@
    "url": "https://weber-county-hive.github.io/politics-for-begginers/weber-hive-beginners-bill-starts.html",
    "title": "How a Bill Gets Started in Utah | Politics for Beginners | The Weber County Hive",
    "desc": "When new and re-elected Utah lawmakers can file bill requests, the priority deadlines, and what happens on day 11.",
-   "kind": "New",
+   "kind": "Updated",
    "date": "2026-12-25T10:37:42-05:00"
   },
   {
@@ -4063,7 +4415,7 @@
    "url": "https://weber-county-hive.github.io/community-calendar/meetings.html",
    "title": "Public Meetings Calendar — Community Calendar",
    "desc": "Every public meeting from Weber County, its cities and districts, MIDA, state boards and legislative committees. Search by city, county or state, add a meeting to your calendar, or subscribe.",
-   "kind": "New",
+   "kind": "Updated",
    "date": "2026-12-24T15:41:33-05:00"
   },
   {
@@ -4071,7 +4423,7 @@
    "url": "https://weber-county-hive.github.io/community-calendar/public-notice-watch.html",
    "title": "Public Notice Watch — Community Calendar",
    "desc": "New agendas, minutes and meeting recordings from Weber County boards, cities, districts, MIDA, state boards and legislative committees, checked every hour.",
-   "kind": "New",
+   "kind": "Updated",
    "date": "2026-12-24T15:41:33-05:00"
   },
   {
@@ -4089,22 +4441,6 @@
    "desc": "Health care money in Utah politics: what hospitals, insurers and doctors",
    "kind": "New",
    "date": "2026-12-24T15:39:02-05:00"
-  },
-  {
-   "repo": "webercountyhive-coder/Nuclear-Energy",
-   "url": "https://webercountyhive-coder.github.io/Nuclear-Energy/nuclear-questions-plain.html",
-   "title": "Nuclear Power: Risk, Waste and Cost, in plain words | Nuclear Energy | Utah Hive Politics",
-   "desc": "Plain answers about nuclear accidents, used fuel, uranium mining, cost and public input in Utah, from public records.",
-   "kind": "New",
-   "date": "2026-12-24T15:02:22-05:00"
-  },
-  {
-   "repo": "webercountyhive-coder/Nuclear-Energy",
-   "url": "https://webercountyhive-coder.github.io/Nuclear-Energy/nuclear-questions.html",
-   "title": "Nuclear Power: Risk, Waste and Cost | Nuclear Energy | Utah Hive Politics",
-   "desc": "What federal and Utah records say about the odds of an accident, where used fuel goes, what mining did, what it costs and whether the public was asked.",
-   "kind": "New",
-   "date": "2026-12-24T15:02:22-05:00"
   },
   {
    "repo": "webercountyhive-coder/Nuclear-Energy",
@@ -4231,7 +4567,7 @@
    "url": "https://weber-county-hive.github.io/Transparency/nrc-doe-reactor-rule.html",
    "title": "One Reactor, Two Regulators: the NRC and DOE Reactor Rule | The Weber County Hive",
    "desc": "A 2026 federal rule lets companies bring a Department of Energy test-reactor approval to the Nuclear Regulatory Commission. Here is what it says, and what it means for the test reactor in Emery County, Utah.",
-   "kind": "New",
+   "kind": "Updated",
    "date": "2026-12-24T12:51:04-05:00"
   },
   {
@@ -4359,7 +4695,7 @@
    "url": "https://weber-county-hive.github.io/politics-for-begginers/weber-hive-beginners-bill-becomes-law.html",
    "title": "How a Bill Becomes Law in Utah | Politics for Beginners | The Weber County Hive",
    "desc": "The eight steps from request to law in Utah, the votes needed, the governor",
-   "kind": "New",
+   "kind": "Updated",
    "date": "2026-12-24T01:34:06-05:00"
   },
   {
@@ -4499,14 +4835,6 @@
    "date": "2026-12-24T01:31:43-05:00"
   },
   {
-   "repo": "Unelected-Power",
-   "url": "https://weber-county-hive.github.io/Unelected-Power/laura-warburton.html",
-   "title": "Laura Warburton | Unelected Power | The Weber County Hive",
-   "desc": "",
-   "kind": "Updated",
-   "date": "2026-12-23T11:18:40-05:00"
-  },
-  {
    "repo": "developments",
    "url": "https://weber-county-hive.github.io/developments/pleasant-plains.html",
    "title": "Pleasant Plains: Up to 3,500 Homes Proposed in Plain City | The Weber County Hive",
@@ -4529,22 +4857,6 @@
    "desc": "",
    "kind": "Updated",
    "date": "2026-12-23T11:00:26-05:00"
-  },
-  {
-   "repo": "Unelected-Power",
-   "url": "https://weber-county-hive.github.io/Unelected-Power/edcutah.html",
-   "title": "EDCUtah | Unelected Power | The Weber County Hive",
-   "desc": "",
-   "kind": "Updated",
-   "date": "2026-12-23T10:59:19-05:00"
-  },
-  {
-   "repo": "Transparency",
-   "url": "https://weber-county-hive.github.io/Transparency/westbridge-meadows.html",
-   "title": "Westbridge Meadows: About 417 More Acres Up for a Hearing",
-   "desc": "Two West Weber rezones would add about 417 acres to Westbridge Meadows: homes, money terms, the date changes, and the Dec. 10 hearing.",
-   "kind": "Updated",
-   "date": "2026-12-23T10:58:59-05:00"
   },
   {
    "repo": "Transparency",
@@ -4633,62 +4945,6 @@
    "desc": "Who recruits Utah candidates, who paid for signature gathering in 2026, under what names, and what the law requires, from the public record.",
    "kind": "Updated",
    "date": "2026-12-22T17:33:24-05:00"
-  },
-  {
-   "repo": "public-lands",
-   "url": "https://weber-county-hive.github.io/public-lands/weber-hive-public-land-changes-hands.html",
-   "title": "How Public Land Changes Hands in Utah",
-   "desc": "Four ways public land changes hands in Utah — easements, exchanges, transfers and monument boundaries — with real examples from the public record, the state laws underneath, and the questions worth asking.",
-   "kind": "Updated",
-   "date": "2026-12-22T11:17:34-05:00"
-  },
-  {
-   "repo": "sunday_buzz",
-   "url": "https://weber-county-hive.github.io/sunday_buzz/2026-12-20.html",
-   "title": "The Sunday Buzz — Dec. 20, 2026 — Utah Hive Politics",
-   "desc": "Issue 13: who decides at MIDA and the Inland Port, Weber County’s Federal Immigration budget lines, the Wolf Creek water case, Harrisville’s bond petition, and who got Weber County’s pandemic relief money.",
-   "kind": "Updated",
-   "date": "2026-12-21T23:57:08-05:00"
-  },
-  {
-   "repo": "developments",
-   "url": "https://weber-county-hive.github.io/developments/",
-   "title": "Developments in Weber County | The Weber County Hive",
-   "desc": "A map of large housing developments, annexations and financing districts in Weber County, Utah, with links to public records and Hive case files.",
-   "kind": "Updated",
-   "date": "2026-12-21T23:56:45-05:00"
-  },
-  {
-   "repo": "webercountyhive-coder/Utah-Data-Center-Watch",
-   "url": "https://webercountyhive-coder.github.io/Utah-Data-Center-Watch/records.html",
-   "title": "Records & Related Investigations | Utah Hive Politics",
-   "desc": "",
-   "kind": "Updated",
-   "date": "2026-12-21T23:56:21-05:00"
-  },
-  {
-   "repo": "PIDS-Utah",
-   "url": "https://weber-county-hive.github.io/PIDS-Utah/gibson-ave-lync.html",
-   "title": "1781 Gibson Ave. and Lync | Ogden City | Utah Hive Politics",
-   "desc": "Ogden",
-   "kind": "Updated",
-   "date": "2026-12-21T23:54:07-05:00"
-  },
-  {
-   "repo": "community-calendar",
-   "url": "https://weber-county-hive.github.io/community-calendar/",
-   "title": "Community Calendar — The Weber County Hive",
-   "desc": "Important dates for Utah voters and neighbors: elections, deadlines, hearings and community events, each linked to its source.",
-   "kind": "Updated",
-   "date": "2026-12-21T19:23:51-05:00"
-  },
-  {
-   "repo": "public-lands",
-   "url": "https://weber-county-hive.github.io/public-lands/weber-hive-hansel-valley-questions-no-one-studied.html",
-   "title": "Hansel Valley: What No One Studied",
-   "desc": "What the public record shows about Hansel Valley",
-   "kind": "Updated",
-   "date": "2026-12-21T15:00:24-05:00"
   }
  ]
 }
