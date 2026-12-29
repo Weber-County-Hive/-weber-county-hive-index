@@ -46,5 +46,6 @@ window.HIVE_SHELVES = [
   { prefix: "GC", name: "Government in Court", url: "https://webercountyhive-coder.github.io/GOVERNMENT-IN-COURT/index.html" },
   { prefix: "DW", name: "Utah Data Center Watch", url: "https://webercountyhive-coder.github.io/Utah-Data-Center-Watch/index.html" },
   { prefix: "MH", name: "Public Meeting Hub", url: "https://webercountyhive-coder.github.io/utah-public-meetings/index.html" },
-  { prefix: "TN", name: "Then and Now", url: "https://weber-county-hive.github.io/then-and-now/index.html" }
+  { prefix: "TN", name: "Then and Now", url: "https://weber-county-hive.github.io/then-and-now/index.html" },
+  { prefix: "AL", name: "The Hive Article Library", url: "https://weber-county-hive.github.io/Hive-Article-Library/index.html" }
 ];
