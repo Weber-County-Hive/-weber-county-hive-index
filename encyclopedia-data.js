@@ -5,7 +5,7 @@
 // pages: Hive pages where this entry appears.
 // To add someone: copy an entry, give it a new id and the next call number.
 
-const ENC_UPDATED = "Dec. 28, 2026";
+const ENC_UPDATED = "Dec. 29, 2026";
 
 const R = {
   nvLom:    "https://emma.msrb.org/P31542312.pdf",
@@ -2307,7 +2307,7 @@ const ENTRIES = [
   pages:[{t:"Follow the Deed: Nordic Village and Froerer", u:R.nordicFro}, {t:"Hive Index: Nordic Valley, France's 2030 Games and Utah's 2034 Games", u:"https://weber-county-hive.github.io/-weber-county-hive-index/olympics-web.html"}] },
 
 { id:"pat-burns", call:"EN 100.107", type:"person", name:"Pat Burns",
-  who:["Owner of Lync Construction / Lync Development; developer behind Herrick Estates, West Creek, Sage Creek and Longhorn (West Weber network case file).", "Appointed to the Little Mountain Service Area board June 25, 2024 (Resolution 34-2024). Builder director on the Northern Wasatch Home Builders Association board."],
+  who:["Owner of Lync Construction / Lync Development; developer behind Herrick Estates, West Creek, Sage Creek and Longhorn (West Weber network case file).", "Appointed to the Little Mountain Service Area board June 25, 2024 (Resolution 34-2024). Builder director on the Northern Wasatch Home Builders Association board.", "Applicant for Stagecoach Estates (2021) and Bitton Estates phases 1 and 2 in western Weber County. (Record: county planning packets.)"],
   links:[
     {to:"longhorn-ifd", rel:"Trustee", date:"2025", rec:"District governing documents, as read on our page", url:"https://weber-county-hive.github.io/Ogden-City/gibson-ave-lync.html"},
     {to:"ogden-rda", rel:"Named in the draft Gibson Ave. agreement", date:"2026", rec:"Draft agreement, as read on our page", url:"https://weber-county-hive.github.io/Ogden-City/gibson-ave-lync.html"},
@@ -2315,8 +2315,9 @@ const ENTRIES = [
     {to:"jon-beesley", rel:"Beesley worked for Lync while Plain City mayor; Lync had projects before Plain City (e.g., Burns Plain City, Sept. 9, 2021 planning minutes)", rec:"West Weber network case file; Plain City planning minutes", url:R.wwNet},
     {to:"lmsa", rel:"Board member, appointed the same meeting Stephanie Russell's ARPA-to-PCC-PID agreement passed", date:"June 25, 2024", rec:"County Commission minutes; Resolution 34-2024", url:R.wwPac},
     {to:"stephanie-russell", rel:"She is LMSA's manager and registered lobbyist; he sits on its board", rec:"West Weber PAC chain case file", url:R.wwPac}, 
-    {to:"west-warren-park-district", rel:"His Longhorn Estates contract calls for $7,500 per lot for parks", date:"Mar. 26, 2024", rec:"County contract, as read on our page", url:"https://weber-county-hive.github.io/followthedeed/weber-hive-west-weber-network.html"}],
-  pages:[{t:"Follow the Deed: The West Weber Network", u:R.wwNet}, {t:"Ogden City: 1781 Gibson Ave. and Lync", u:R.gibAve}, {t:"The Ledger: The West Weber PAC Chain", u:R.wwPac}, {t:"UIPA: Little Mountain Service Area", u:R.lmsa}, {t:"PIDs Utah: 1781 Gibson Ave. and Lync", u:"https://weber-county-hive.github.io/PIDS-Utah/gibson-ave-lync.html"}, {t:"Follow the Deed: More Lots, Same Playbook, in plain words", u:"https://weber-county-hive.github.io/followthedeed/weber-hive-west-weber-network-plain.html"}, {t:"PIDS Utah: $7,500 a Home", u:"https://weber-county-hive.github.io/PIDS-Utah/west-weber-7500-black-pine.html"}, {t:"Transparency: Then vs. Now: Earlier Plans and Later Approvals in Ogden Valley", u:"https://weber-county-hive.github.io/Transparency/weber-hive-then-vs-now.html"}, {t:"Transparency: Who Got Weber County's Pandemic Relief Money (ARPA)", u:"https://weber-county-hive.github.io/Transparency/who-got-the-arpa-money.html"}] },
+    {to:"west-warren-park-district", rel:"His Longhorn Estates contract calls for $7,500 per lot for parks", date:"Mar. 26, 2024", rec:"County contract, as read on our page", url:"https://weber-county-hive.github.io/followthedeed/weber-hive-west-weber-network.html"},
+    {to:"mcarthur-homes", rel:"Applicant for Stagecoach Estates (2021); McArthur Homes is the developer on the phase 1 plat (2024)", date:"2021 to 2024", rec:"County packet, May 19, 2021; recorded plat 98-15", url:"https://www.utah.gov/pmn/files/718461.pdf"}],
+  pages:[{t:"Developments: Who Checks the Ground Under West Weber's New Homes?", u:"https://weber-county-hive.github.io/developments/west-weber-ground.html"}, {t:"Follow the Deed: The West Weber Network", u:R.wwNet}, {t:"Ogden City: 1781 Gibson Ave. and Lync", u:R.gibAve}, {t:"The Ledger: The West Weber PAC Chain", u:R.wwPac}, {t:"UIPA: Little Mountain Service Area", u:R.lmsa}, {t:"PIDs Utah: 1781 Gibson Ave. and Lync", u:"https://weber-county-hive.github.io/PIDS-Utah/gibson-ave-lync.html"}, {t:"Follow the Deed: More Lots, Same Playbook, in plain words", u:"https://weber-county-hive.github.io/followthedeed/weber-hive-west-weber-network-plain.html"}, {t:"PIDS Utah: $7,500 a Home", u:"https://weber-county-hive.github.io/PIDS-Utah/west-weber-7500-black-pine.html"}, {t:"Transparency: Then vs. Now: Earlier Plans and Later Approvals in Ogden Valley", u:"https://weber-county-hive.github.io/Transparency/weber-hive-then-vs-now.html"}, {t:"Transparency: Who Got Weber County's Pandemic Relief Money (ARPA)", u:"https://weber-county-hive.github.io/Transparency/who-got-the-arpa-money.html"}] },
 { id:"stephanie-russell", call:"EN 100.108", type:"person", name:"Stephanie Sage Russell",
   who:["Weber County Economic Development (& Government Affairs) Director; 2025 county pay $184,955.53 (UIPA case file).", "Also Little Mountain Service Area manager, and its registered lobbyist through her own DBA, Sage Development Group (registered Sept. 18, 2024; LMSA is her only client). Previously worked at the Northern Utah Economic Alliance.",
     "Weber County pay (Transparent Utah, employee pay search, read Dec. 21, 2026): 2025: $184,955.53 total ($137,732.90 wages). 2024: $179,603.35. 2023: $168,460.22. 2022: $139,040.58. 2021: $26,027.23 (part year).",
@@ -7617,11 +7618,46 @@ const ENTRIES = [
     {to:"gage-froerer", rel:"He moved the $1.9M state ARPA contract (April 5, 2022) and voted aye on the Nov. 21, 2023 amendment; he is listed as a Housing Authority trustee", rec:"Commission minutes", url:R.arpa}],
   pages:[{t:"Transparency: Who Got Weber County's Pandemic Relief Money (ARPA)", u:R.arpa}, {t:"Transparency: Weber Housing Authority", u:"https://weber-county-hive.github.io/Transparency/weber-housing-authority.html"}] },
 
+{ id:"utah-geological-survey", call:"EN 200.582", type:"org", name:"Utah Geological Survey", aka:"UGS",
+  who:["State agency that maps ground hazards. Its 1994 map rates western Weber County high for liquefaction. (Record: Public Information Series 27, Aug. 1994.)", "Its 2020 guide recommends a hazard investigation for all new buildings people will occupy, where hazards are known or suspected. (Record: Circular 128, p. 140.)"],
+  links:[],
+  pages:[{t:"Developments: Who Checks the Ground Under West Weber's New Homes?", u:"https://weber-county-hive.github.io/developments/west-weber-ground.html"}] },
+
+{ id:"ogden-3-llc", call:"EN 200.583", type:"org", name:"Ogden 3, LLC",
+  who:["Owner and developer on the Winston Park plats, phases 1 to 3. Wade Rumsey was the applicant in 2021. (Record: recorded plats 93-57, 101-2 and 102-95; county packet, May 19, 2021.)"],
+  links:[
+    {to:"agec-engineers", rel:"AGEC wrote the 2016 soil report used for Winston Park", date:"Sept. 29, 2016", rec:"County planning packet, May 19, 2021", url:"https://www.utah.gov/pmn/files/718461.pdf"}],
+  pages:[{t:"Developments: Who Checks the Ground Under West Weber's New Homes?", u:"https://weber-county-hive.github.io/developments/west-weber-ground.html"}] },
+
+{ id:"mcarthur-homes", call:"EN 200.584", type:"org", name:"McArthur Homes, Inc.",
+  who:["Developer listed on the Stagecoach Estates phase 1 plat. (Record: recorded plat 98-15, Oct. 1, 2024.)"],
+  links:[
+    {to:"pat-burns", rel:"Pat Burns was the applicant for Stagecoach Estates in 2021", date:"May 19, 2021", rec:"County planning packet", url:"https://www.utah.gov/pmn/files/718461.pdf"}],
+  pages:[{t:"Developments: Who Checks the Ground Under West Weber's New Homes?", u:"https://weber-county-hive.github.io/developments/west-weber-ground.html"}] },
+
+{ id:"cmt-engineering", call:"EN 200.585", type:"org", name:"CMT Engineering (CMT Technical Services)", aka:"CMT",
+  who:["Wrote the 2018 soil report used for Stagecoach Estates and the 2025 study cited for Martini Legacy. (Record: county packets, May 19, 2021 and Aug. 12, 2025.)"],
+  links:[
+    {to:"pat-burns", rel:"Soil report used in the Stagecoach Estates application", date:"March 7, 2018", rec:"County planning packet, May 19, 2021", url:"https://www.utah.gov/pmn/files/718461.pdf"}],
+  pages:[{t:"Developments: Who Checks the Ground Under West Weber's New Homes?", u:"https://weber-county-hive.github.io/developments/west-weber-ground.html"}] },
+
+{ id:"agec-engineers", call:"EN 200.586", type:"org", name:"Applied Geotechnical Engineering Consultants (AGEC)", aka:"AGEC",
+  who:["Wrote the 2016 soil report used for Winston Park. (Record: county packet, May 19, 2021.)"],
+  links:[
+    {to:"ogden-3-llc", rel:"Soil report used for Winston Park", date:"Sept. 29, 2016", rec:"County planning packet, May 19, 2021", url:"https://www.utah.gov/pmn/files/718461.pdf"}],
+  pages:[{t:"Developments: Who Checks the Ground Under West Weber's New Homes?", u:"https://weber-county-hive.github.io/developments/west-weber-ground.html"}] },
+
+{ id:"taylor-west-weber-water", call:"EN 200.587", type:"org", name:"Taylor West Weber Water Improvement District", aka:"TWWWID",
+  who:["Supplies drinking water in Taylor, West Weber and nearby areas from three wells plus Weber Basin water. (Record: 2025 water report; 2024 water plan.)", "Says iron discolors its water. Filters at two tank sites are expected sometime in 2028. (Record: district rates page, read Dec. 29, 2026.)"],
+  links:[
+    {to:"weber-basin-water", rel:"Buys water from Weber Basin", date:"2024", rec:"2024 water conservation plan", url:"https://conservewater.utah.gov/wp-content/uploads/SubmittedWaterPlans/Taylor-West-Weber-WID-Water-Conservation-Plan-2024.pdf"}],
+  pages:[{t:"Developments: Who Checks the Ground Under West Weber's New Homes?", u:"https://weber-county-hive.github.io/developments/west-weber-ground.html"}] },
+
 { id:"heritage-land-development", call:"EN 200.522", type:"org", name:"Heritage Land Development, LLC",
-  who:["Signed a 2021 \"Sewer Pioneering Agreement\" with Weber County for an oversized lift station in Taylor ($704,449.68). In that deal the county agreed to take ownership and maintenance of the lift station."],
+  who:["Signed a 2021 \"Sewer Pioneering Agreement\" with Weber County for an oversized lift station in Taylor ($704,449.68). In that deal the county agreed to take ownership and maintenance of the lift station.", "Developer of Taylor Landing (156 lots approved). Its plats note a high water table. County 2020 appeal records list Jay Stocking as owner. (Record: recorded plats; county appeal packet, 2020.)"],
   links:[
     {to:"weber-commission", rel:"Sewer Pioneering Agreement for the Taylor lift station, $704,449.68", date:"2021", rec:"Weber County agreement, as cited on our ARPA page", url:R.arpa}],
-  pages:[{t:"Transparency: Who Got Weber County's Pandemic Relief Money (ARPA)", u:R.arpa}] },
+  pages:[{t:"Developments: Who Checks the Ground Under West Weber's New Homes?", u:"https://weber-county-hive.github.io/developments/west-weber-ground.html"}, {t:"Transparency: Who Got Weber County's Pandemic Relief Money (ARPA)", u:R.arpa}] },
 
 { id:"liberty-village-llc", call:"EN 200.43", type:"org", name:"Liberty Village LLC",
   who:["Formed July 2022, dissolved June 2024. Members: Edenview, Co. (Dunleavy) and Lewis Group Holdings (Lewis).", "A parcel it held (220100071) passed to GWC Capital and is now titled to Nordic Village PID No. 1, valued at $2.637 million."],

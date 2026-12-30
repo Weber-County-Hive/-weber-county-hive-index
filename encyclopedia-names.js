@@ -1,5 +1,5 @@
 // ===== HIVE ENCYCLOPEDIA — NAME LIST FOR THE MASTER INDEX SEARCH =====
-// Made from encyclopedia-data.js (updated Dec. 28, 2026). Remake this file whenever the Encyclopedia is updated.
+// Made from encyclopedia-data.js (updated Dec. 29, 2026). Remake this file whenever the Encyclopedia is updated.
 // ENC_PAGES: every Hive page an Encyclopedia entry appears on. ENC_NAMES: one line per person or organization; p = the pages it appears on.
 var ENC_PAGES = [["Unelected Power: Laura Warburton","https://weber-county-hive.github.io/Unelected-Power/laura-warburton.html"],
 ["Follow the Deed: The Trustee Signed His Own Deal","https://weber-county-hive.github.io/followthedeed/weber-hive-nordic-village-froerer.html"],
@@ -916,7 +916,8 @@ var ENC_PAGES = [["Unelected Power: Laura Warburton","https://weber-county-hive.
 ["Follow the Deed: The Highway Route, in plain words","https://weber-county-hive.github.io/followthedeed/weber-hive-west-weber-highway-plain.html"],
 ["Transparency: Records We Asked For","https://weber-county-hive.github.io/Transparency/records-we-asked-for.html"],
 ["Transparency: Westbridge Meadows, in plain words","https://weber-county-hive.github.io/Transparency/westbridge-meadows-plain.html"],
-["The Ledger: Four Firms, Many Governments","https://weber-county-hive.github.io/-weber-county-hive-ledger/consultants-hooper-crossing.html"]];
+["The Ledger: Four Firms, Many Governments","https://weber-county-hive.github.io/-weber-county-hive-ledger/consultants-hooper-crossing.html"],
+["Developments: Who Checks the Ground Under West Weber's New Homes?","https://weber-county-hive.github.io/developments/west-weber-ground.html"]];
 var ENC_NAMES = [{"i":"alan-arnold","n":"Alan Arnold","a":"","t":"person","c":"EN 100.695","w":"Riverdale City Council member. On Dec. 15, 2026 voted yes on the fire agreements and no on the letter…","p":[780]},
 {"i":"bart-stevens","n":"Bart Stevens","a":"","t":"person","c":"EN 100.696","w":"Riverdale City Council member. Voted yes on the fire agreements and the tax letter, Dec. 15, 2026.","p":[780]},
 {"i":"anne-hansen","n":"Anne Hansen","a":"","t":"person","c":"EN 100.697","w":"Riverdale City Council member. Voted yes on the fire agreements and the tax letter, Dec. 15, 2026.","p":[780]},
@@ -1049,7 +1050,7 @@ var ENC_NAMES = [{"i":"alan-arnold","n":"Alan Arnold","a":"","t":"person","c":"E
 {"i":"brook-cole","n":"Brook Cole","a":"","t":"person","c":"EN 100.105","w":"Nordic Village PID trustee; DC-PEG LLC manager.","p":[1,109]},
 {"i":"edgar-grospiron","n":"Edgar Grospiron","a":"","t":"person","c":"EN 100.666","w":"Former president of the organizing committee for France's 2030 Winter Games (COJOP Alpes françaises…","p":[170]},
 {"i":"renaud-muselier","n":"Renaud Muselier","a":"","t":"person","c":"EN 100.106","w":"President of France's Provence-Alpes-Côte d'Azur region (Région Sud). Co-president of Solideo Alpes 2030…","p":[1,170]},
-{"i":"pat-burns","n":"Pat Burns","a":"","t":"person","c":"EN 100.107","w":"Owner of Lync Construction / Lync Development; developer behind Herrick Estates, West Creek, Sage Creek…","p":[8,66,10,448,75,22,16,449,23]},
+{"i":"pat-burns","n":"Pat Burns","a":"","t":"person","c":"EN 100.107","w":"Owner of Lync Construction / Lync Development; developer behind Herrick Estates, West Creek, Sage Creek…","p":[8,66,10,448,75,22,16,449,23,916]},
 {"i":"stephanie-russell","n":"Stephanie Sage Russell","a":"","t":"person","c":"EN 100.108","w":"Weber County Economic Development (& Government Affairs) Director; 2025 county pay $184,955.53 (UIPA case…","p":[23,448,10,8,66,899]},
 {"i":"steve-farrell","n":"Steve Farrell","a":"","t":"person","c":"EN 100.656","w":"Former Wasatch County Council member and former MIDA board member; honored by MIDA at its Jan. 7, 2025…","p":[28]},
 {"i":"karl-mcmillan","n":"Karl McMillan","a":"","t":"person","c":"EN 100.109","w":"Wasatch County Council member; MIDA board member, appointed January 2025 (Hive research, June 2026).","p":[28]},
@@ -1644,7 +1645,7 @@ var ENC_NAMES = [{"i":"alan-arnold","n":"Alan Arnold","a":"","t":"person","c":"E
 {"i":"kane-creek-preservation","n":"Kane Creek Preservation and Development","a":"","t":"org","c":"EN 200.519","w":"Party to the proposed Echo Canyon Resort master development agreement with the Echo Canyon preliminary…","p":[252]},
 {"i":"gh-miller-family-holdings","n":"G&H Miller Family Holdings, LLC","a":"","t":"org","c":"EN 200.520","w":"Party to the proposed Moonflower Development Agreement with the Echo Canyon preliminary municipality,…","p":[252]},
 {"i":"meadowbrook-apartments-lllp","n":"Meadowbrook Apartments, LLLP","a":"","t":"org","c":"EN 200.521","w":"The Housing Authority's 9th and Wall project, now Meadowbrook Apartments. Filed April 20, 2022 (state…","p":[23,85]},
-{"i":"heritage-land-development","n":"Heritage Land Development, LLC","a":"","t":"org","c":"EN 200.522","w":"Signed a 2021 \"Sewer Pioneering Agreement\" with Weber County for an oversized lift station in Taylor…","p":[23]},
+{"i":"heritage-land-development","n":"Heritage Land Development, LLC","a":"","t":"org","c":"EN 200.522","w":"Signed a 2021 \"Sewer Pioneering Agreement\" with Weber County for an oversized lift station in Taylor…","p":[23,916]},
 {"i":"liberty-village-llc","n":"Liberty Village LLC","a":"","t":"org","c":"EN 200.43","w":"Formed July 2022, dissolved June 2024. Members: Edenview, Co. (Dunleavy) and Lewis Group Holdings (Lewis).","p":[1]},
 {"i":"keep-our-valley-free","n":"Keep Our Valley Free","a":"","t":"org","c":"EN 200.44","w":"Committee that opposed Ogden Valley City's 2024 incorporation; directed by Laura Warburton; dissolved Nov.…","p":[0,15,74,82]},
 {"i":"nordic-village-pid","n":"Nordic Village PID No. 1","a":"","t":"org","c":"EN 200.45","w":"Public infrastructure district for Nordic Village (Ogden Valley). Weber County authorized up to $80…","p":[2,741,1,170,449,213,442,4,724]},
@@ -2211,4 +2212,10 @@ var ENC_NAMES = [{"i":"alan-arnold","n":"Alan Arnold","a":"","t":"person","c":"E
 {"i":"washington-county-water","n":"Washington County Water Conservancy District","a":"WCWCD","t":"org","c":"EN 200.578","w":"Public water district for Washington County, in southwest Utah. General manager: Zach Renstrom.","p":[219]},
 {"i":"weber-county-planning-commission","n":"Weber County Planning Commission","a":"WCPC","t":"org","c":"EN 200.579","w":"Seven-member board that advises the County Commission on land use in unincorporated Weber County.…","p":[4,742,3,757,27,914]},
 {"i":"awa-engineering","n":"AWA (Anderson Wahlen & Associates)","a":"AWA Engineering; Anderson, Wahlen & Associates","t":"org","c":"EN 200.580","w":"Salt Lake City engineering firm. Prepared the Hooper Crossing application summary. MIDA paid it $946,536 from 2018 to 2025.…","p":[915,897]},
-{"i":"galloway-company","n":"Galloway & Company","a":"","t":"org","c":"EN 200.581","w":"Denver architecture and engineering firm. Bought AWA on July 1, 2026.…","p":[915]}];
+{"i":"galloway-company","n":"Galloway & Company","a":"","t":"org","c":"EN 200.581","w":"Denver architecture and engineering firm. Bought AWA on July 1, 2026.…","p":[915]},
+{"i":"utah-geological-survey","n":"Utah Geological Survey","a":"UGS","t":"org","c":"EN 200.582","w":"State agency that maps ground hazards. Its 1994 map rates western Weber County high for…","p":[916]},
+{"i":"ogden-3-llc","n":"Ogden 3, LLC","a":"","t":"org","c":"EN 200.583","w":"Owner and developer on the Winston Park plats, phases 1 to 3. Wade Rumsey was the applicant in 2021.","p":[916]},
+{"i":"mcarthur-homes","n":"McArthur Homes, Inc.","a":"","t":"org","c":"EN 200.584","w":"Developer listed on the Stagecoach Estates phase 1 plat.","p":[916]},
+{"i":"cmt-engineering","n":"CMT Engineering (CMT Technical Services)","a":"CMT","t":"org","c":"EN 200.585","w":"Wrote the 2018 soil report used for Stagecoach Estates and the 2025 study cited for Martini Legacy.","p":[916]},
+{"i":"agec-engineers","n":"Applied Geotechnical Engineering Consultants (AGEC)","a":"AGEC","t":"org","c":"EN 200.586","w":"Wrote the 2016 soil report used for Winston Park.","p":[916]},
+{"i":"taylor-west-weber-water","n":"Taylor West Weber Water Improvement District","a":"TWWWID","t":"org","c":"EN 200.587","w":"Supplies drinking water in Taylor, West Weber and nearby areas from three wells plus Weber Basin…","p":[916]}];
