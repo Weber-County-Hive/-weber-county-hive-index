@@ -655,7 +655,7 @@ const ENTRIES = [
     {to:"slc-2034", rel:"Honorary vice chair", rec:"2034 Organizing Committee board list (announced Feb. 14, 2025)", url:R.oly2034Board},
     {to:"abby-osborne", rel:"His House chief of staff; co-officer of his leadership PAC; UIPA board chair", rec:"PAC registration; UIPA board page", url:R.speakerPac},
     {to:"utah-inland-port-authority", rel:"Board member until Dec. 8, 2023; primary sponsor of 2022 H.B. 443", rec:"Who Decides Part 4", url:R.uipaP4},
-    {to:"ben-nadolski", rel:"$5,000 to his campaign", date:"Jan. 7, 2024", rec:"Nadolski campaign disclosures", url:P.gib.u},
+    {to:"ben-nadolski", rel:"$5,000 to his campaign", date:"Dec. 7, 2023", rec:"Nadolski campaign disclosures", url:P.gib.u},
     {to:"doers-network", rel:"$500 from the Doers Network", date:"Sept. 2, 2026", rec:"Doers Network case file", url:R.doers},
     {to:"preserving-utah-values", rel:"Gave it $120,000 personally, its only documented contribution", date:"Nov. 30, 2024", rec:"PAC filings (HD-9 case file)", url:R.hd9},
     {to:"erik-craythorne", rel:"Business partners in Willow Tree LLC and Whitesides Place LLC", rec:"State business registry (Hive HD-13 case file)", url:""},
@@ -1025,7 +1025,7 @@ const ENTRIES = [
 { id:"melissa-schultz", call:"EN 100.43", type:"person", name:"Melissa Schultz",
   who:["Wife of Speaker Mike Schultz."],
   links:[
-    {to:"ben-nadolski", rel:"$5,000 to his campaign", date:"Dec. 27, 2023", rec:"Nadolski campaign disclosures", url:P.gib.u},
+    {to:"ben-nadolski", rel:"$5,000 to his campaign", date:"Dec. 7, 2023", rec:"Nadolski campaign disclosures", url:P.gib.u},
     {to:"mike-schultz", rel:"Wife", rec:"PAC reports", url:R.speakerPac},
     {to:"utah-forward", rel:"With Mike Schultz, gave the PAC $12,000", date:"Nov. 22, 2025", rec:"Chris Roybal case page", url:P.roybal.u},
     {to:"speaker-pac", rel:"\"Mike & Melissa Shultz\" paid $2,019.07 for travel", date:"Oct. 16, 2024", rec:"House Speaker Leadership PAC report", url:R.speakerPac}
@@ -2117,8 +2117,8 @@ const ENTRIES = [
     {to:"jason-coates", rel:"Gave his 2023 campaign $5,000", date:"2023", rec:"Standard-Examiner", url:R.hopeCase},
     {to:"slc-2034", rel:"Host Communities Committee member", rec:"2034 Organizing Committee committee lists (May 13, 2025)", url:R.oly2034Cmte},
     {to:"luis-lopez", rel:"Hired Xalisco co-owner Lopez as Community Engagement Director", date:"About July 2025", rec:"Gibson Family page", url:P.gib.u},
-    {to:"melissa-schultz", rel:"$5,000 from Melissa Schultz after the 2023 election", date:"Dec. 27, 2023", rec:"Nadolski campaign disclosures", url:P.gib.u},
-    {to:"mike-schultz", rel:"$5,000 from Speaker Schultz after the 2023 election", date:"Jan. 7, 2024", rec:"Nadolski campaign disclosures", url:P.gib.u},
+    {to:"melissa-schultz", rel:"$5,000 from Melissa Schultz after the 2023 election", date:"Dec. 7, 2023", rec:"Nadolski campaign disclosures", url:P.gib.u},
+    {to:"mike-schultz", rel:"$5,000 from Speaker Schultz after the 2023 election", date:"Dec. 7, 2023", rec:"Nadolski campaign disclosures", url:P.gib.u},
     {to:"kerry-gibson", rel:"Kerry Gibson registered to lobby for Ogden City", date:"From Jan. 19, 2024", rec:"State lobbyist register", url:R.lobby},
     {to:"xalisco", rel:"His campaign paid Xalisco $3,187.50 (Nov. 27, 2023); the city later made 37 payments, about $14,000", rec:"Campaign disclosure; Ogden City payment records", url:P.gib.u},
     {to:"utah-forward", rel:"$5,000 to his campaign", date:"Early 2023", rec:"Utah Forward PAC filings", url:P.gib.u},
