@@ -5,8 +5,297 @@
 // r = verified | partly | notfound | checking.  cats = elections money taxtools datacenters land boards surveillance.
 // link is optional; with no link, the map points to this tip's spot in the log.
 window.HIVE_TIP_LIST={
- "updated": "Nov. 19, 2026",
+ "updated": "Dec. 30, 2026",
  "tips": [
+  {
+   "id": "school-tax-growth-chart",
+   "date": "Dec. 22, 2026",
+   "how": "Shared public post",
+   "extra": "checked Dec. 22 and Dec. 30, 2026",
+   "area": "State",
+   "r": "verified",
+   "cats": [
+    "taxtools"
+   ],
+   "claim": "A chart shows how much school property tax growth goes to tax increment projects in each Utah district.",
+   "badge": "Verified",
+   "points": [
+    "<b>Confirmed:</b> the chart is from the State Board of Education's <a href=\"https://www.utah.gov/pmn/files/1494911.pdf\">Oct. 2, 2026 slides</a>. For tax year 2025, 282 projects across Utah were paid $169,575,640, and school districts kept $43,467,104.",
+    "<b>Weber School District:</b> 22 projects were paid $3,771,724. The district kept $2,474,495.",
+    "<b>Ogden School District:</b> 12 projects were paid $4,916,034. The district kept $383,665."
+   ],
+   "came": "Checked; result in the tips log"
+  },
+  {
+   "id": "gardner-institute-funding",
+   "date": "Dec. 22, 2026",
+   "how": "Private message",
+   "extra": "checked Dec. 22 and Dec. 30, 2026",
+   "area": "State",
+   "r": "partly",
+   "cats": [
+    "taxtools",
+    "money"
+   ],
+   "claim": "The institute that wrote a new report on Utah's development districts is funded by real estate developers.",
+   "badge": "Partly verified",
+   "points": [
+    "<b>Confirmed:</b> page 12 of the Kem C. Gardner Policy Institute's <a href=\"https://d36oiwf74r1rap.cloudfront.net/wp-content/uploads/2026/12/EconDev-Dec2026.pdf\">December 2026 report</a> lists The Gardner Company, The Boyer Company and the Clark and Christine Ivory Foundation among those who help support it.",
+    "<b>Also on the list:</b> Salt Lake City, Salt Lake County, the governor's economic development office, University of Utah Health, banks and news outlets.",
+    "<b>Not shown:</b> how much any of them gave."
+   ],
+   "came": "Checked; result in the tips log"
+  },
+  {
+   "id": "ogden-valley-name-initiative",
+   "date": "Dec. 22, 2026",
+   "how": "Public Facebook post",
+   "extra": "checked Dec. 26, 2026",
+   "area": "Weber",
+   "r": "notfound",
+   "cats": [
+    "elections"
+   ],
+   "claim": "A citizen initiative to put Ogden Valley City's name on the ballot may have started.",
+   "badge": "Not found in records",
+   "points": [
+    "<b>Checked:</b> we asked the city recorder for any initiative application about the city's name, and for any written response from the city.",
+    "<b>Result:</b> the city answered Dec. 26 that no application has been filed, so there is no written response. That covers filings as of that day."
+   ],
+   "link": "https://weber-county-hive.github.io/Transparency/records-we-asked-for.html#g1",
+   "linkText": "See the request and the answer →",
+   "came": "Records request answered Dec. 26, 2026"
+  },
+  {
+   "id": "hooper-crossing-who-pays",
+   "date": "Dec. 22, 2026",
+   "how": "Private message",
+   "extra": "checked Dec. 22–24, 2026",
+   "area": "Weber",
+   "r": "verified",
+   "cats": [
+    "taxtools",
+    "land"
+   ],
+   "claim": "Hooper wants a share of future property tax growth for a new Smith's project, and the president of the Utah Senate is tied to it.",
+   "badge": "Verified",
+   "points": [
+    "<b>Confirmed:</b> city records list the applicant as Stuart Adams, acting for the landowners. State records list him as the manager of Terra Strada LLC.",
+    "<b>Confirmed:</b> Hooper's hearing notice asks eight taxing bodies for an estimated $4,951,378 over 15 years. The Weber School District's part is the largest, $2,995,796.",
+    "<b>Since then:</b> the Weber County Commission approved its part 3–0 on Dec. 29, with terms added. Hooper's public hearing is Jan. 7, 2027, at 7 p.m."
+   ],
+   "link": "https://weber-county-hive.github.io/developments/hooper-crossing.html",
+   "linkText": "Read the case file →",
+   "came": "Case file built (Hooper Crossing), Dec. 24, 2026"
+  },
+  {
+   "id": "gibson-ave-appraisal",
+   "date": "Dec. 21, 2026",
+   "how": "Public comment",
+   "extra": "checked Dec. 21, 2026",
+   "area": "Weber",
+   "r": "partly",
+   "cats": [
+    "taxtools",
+    "land"
+   ],
+   "claim": "The $7.4 million appraisal of Ogden's Gibson Avenue land was for R-3 zoning, the city wanted R-2S, and the appraiser confirmed $5.1 million.",
+   "badge": "Partly verified",
+   "points": [
+    "<b>Confirmed:</b> the redevelopment agency's own Nov. 10 slides say the $7.4 million appraisal, dated March 20, 2026, used R-3 zoning, and that the builder will seek R-2S.",
+    "<b>Not in the slides:</b> a new appraisal at R-2S, or the appraiser's own written review. The slides give staff's summary of what the appraiser said.",
+    "<b>Also in the slides:</b> another offer at R-2S was $5,565,000, which is $465,000 more than the one chosen."
+   ],
+   "link": "https://weber-county-hive.github.io/Ogden-City/gibson-ave-lync.html",
+   "linkText": "Read the case file →",
+   "came": "Added to the 1781 Gibson Ave. case file"
+  },
+  {
+   "id": "powder-mountain-one-road",
+   "date": "Dec. 15, 2026",
+   "how": "Public comment",
+   "extra": "checked Dec. 2026",
+   "area": "Weber",
+   "r": "verified",
+   "cats": [
+    "land"
+   ],
+   "claim": "More homes are planned at Powder Mountain, and there is only one road up.",
+   "badge": "Verified",
+   "points": [
+    "<b>Confirmed:</b> every trip from the Ogden Valley side uses SR-158. The state transportation department says it has seven avalanche slide paths and can close for hours.",
+    "<b>In the 2015 agreement:</b> land was to be set aside for a second public road.",
+    "<b>In the draft rewrite:</b> that is taken out. The draft was not on the Planning Commission's Jan. 5, 2027 agenda."
+   ],
+   "link": "https://weber-county-hive.github.io/Transparency/powder-mountain-rewritten-agreement.html",
+   "linkText": "See what the rewrite would change →",
+   "came": "Case file (Powder Mountain rewrite)"
+  },
+  {
+   "id": "westbridge-water",
+   "date": "Dec. 15, 2026",
+   "how": "Public comment",
+   "extra": "checked Dec. 16–28, 2026",
+   "area": "Weber",
+   "r": "partly",
+   "cats": [
+    "land"
+   ],
+   "claim": "My household's water was cut 20% in two years. Where will the water come from for up to 13,200 new homes?",
+   "badge": "Partly verified",
+   "points": [
+    "<b>Confirmed:</b> the Westbridge Meadows agreement allows up to 13,200 homes. It says the developer has to find the water, not the county.",
+    "<b>We asked for a signed letter promising water.</b> The West Warren-Warren Water district answered Dec. 28 that no such record exists. That does not mean there is no water. The deadline is later in the process.",
+    "<b>Not confirmed:</b> the 20% cut. We would need to know which water provider it was."
+   ],
+   "link": "https://weber-county-hive.github.io/Transparency/westbridge-meadows.html",
+   "linkText": "Read the water section →",
+   "came": "Water section added (Westbridge Meadows)"
+  },
+  {
+   "id": "eagle-mountain-reactors",
+   "date": "Dec. 15, 2026",
+   "how": "Public comment",
+   "extra": "checked Dec. 24, 2026",
+   "area": "Utah",
+   "r": "partly",
+   "cats": [
+    "datacenters",
+    "land"
+   ],
+   "claim": "Eagle Mountain is voting on an ordinance that could allow nuclear reactors and waste near homes.",
+   "badge": "Partly verified",
+   "points": [
+    "<b>Confirmed:</b> the city adopted Ordinance O-57-2026 on Dec. 15. Small modular reactors stay an allowed project type, with a total cap of 3 gigawatts (<a href=\"https://www.utah.gov/pmn/files/1535081.pdf\">the ordinance</a>).",
+    "<b>On waste:</b> the city's hazardous waste removal schedule leaves out spent nuclear fuel and radioactive waste.",
+    "<b>Not yet:</b> the zone is not applied to any property and no nuclear application is pending (Daily Herald, Dec. 16, 2026)."
+   ],
+   "came": "Checked; result in the tips log"
+  },
+  {
+   "id": "nuclear-risk-waste-cost",
+   "date": "Dec. 14, 2026",
+   "how": "Private message (document)",
+   "extra": "checked Dec. 2026",
+   "area": "State",
+   "r": "partly",
+   "cats": [
+    "datacenters"
+   ],
+   "claim": "Nuclear power: how likely is an accident, what does the fuel do to land and people, and what does it cost taxpayers?",
+   "badge": "Partly verified",
+   "points": [
+    "<b>Accidents:</b> federal staff put the chance of at least one core-damage event at 100 U.S. reactors over 20 years at about 2% to 18%. The 1-in-100 example people share is a math exercise, not that estimate.",
+    "<b>Used fuel:</b> no permanent site is open. Taxpayers have paid $12.8 billion because the federal government missed its 1998 date to start taking it.",
+    "<b>Utah:</b> cleaning up one uranium mill, in Moab, is expected to cost about $1.16 billion in federal money."
+   ],
+   "link": "https://webercountyhive-coder.github.io/Nuclear-Energy/nuclear-questions.html",
+   "linkText": "Read the full answer →",
+   "came": "Page built (Nuclear Power: Risk, Waste and Cost)"
+  },
+  {
+   "id": "county-term-limits",
+   "date": "Dec. 12, 2026",
+   "how": "Public comment (question)",
+   "extra": "checked Dec. 2026",
+   "area": "State",
+   "r": "partly",
+   "cats": [
+    "elections"
+   ],
+   "claim": "How do we put term limits on county commissioners?",
+   "badge": "No term limit law found",
+   "points": [
+    "<b>Confirmed:</b> Utah passed a term limits law in 1994 and repealed it in 2003 with <a href=\"https://le.utah.gov/~2003/bills/static/SB0240.html\">S.B. 240</a>, signed March 17, 2003.",
+    "<b>What it covered:</b> the repealed sections were for state and federal officers. They don't name county commissioners.",
+    "<b>Not found:</b> any Utah county with term limits."
+   ],
+   "came": "Checked; result in the tips log"
+  },
+  {
+   "id": "lithium-short-form",
+   "date": "Dec. 10, 2026",
+   "how": "Tip form",
+   "extra": "checked Dec. 11 and Dec. 30, 2026",
+   "area": "Box Elder",
+   "r": "verified",
+   "cats": [
+    "land"
+   ],
+   "claim": "The federal government cleared the Great Salt Lake lithium project with a short form that doesn't look at water quality.",
+   "badge": "Verified",
+   "points": [
+    "<b>Confirmed:</b> the Energy Department signed <a href=\"https://www.energy.gov/sites/default/files/2026-10/CX-271103.pdf\">the form</a> Oct. 20, 2026. It used a category borrowed from the U.S. Coast Guard.",
+    "<b>What the form covers:</b> land use, traffic and two insects. It doesn't discuss water quality or what the plant would discharge, and its project description line is blank.",
+    "<b>Separate review:</b> the state handles the discharge permit."
+   ],
+   "link": "https://weber-county-hive.github.io/Great-Salt-Lake/weber-gsl-waterleaf-lithium.html",
+   "linkText": "Read the case file →",
+   "came": "Added to the lithium case file, Dec. 11, 2026"
+  },
+  {
+   "id": "harrisville-bond-petition",
+   "date": "Nov. 17, 2026",
+   "how": "Public Facebook comment",
+   "extra": "checked Nov. 18, 2026",
+   "area": "Weber",
+   "r": "partly",
+   "cats": [
+    "money",
+    "elections"
+   ],
+   "claim": "Harrisville residents turned in enough signatures in 2024 to force a vote on a $10 million bond, and the city dropped it.",
+   "badge": "Partly verified",
+   "points": [
+    "<b>Confirmed:</b> the city says it got a petition with enough signatures June 14, 2024. Staff recommended stopping the bond that July.",
+    "<b>Corrected:</b> it was a petition under the building authority bond law, which takes 20% of active voters. It was not a referendum.",
+    "<b>Not confirmed:</b> the exact number of signatures. We haven't found the official count."
+   ],
+   "link": "https://webercountyhive-coder.github.io/referendum/harrisville-2024-bond-petition.html",
+   "linkText": "Read the case file →",
+   "came": "Case file built (Harrisville bond petition), Nov. 18, 2026"
+  },
+  {
+   "id": "san-diego-plate-reader-shooting",
+   "date": "Nov. 2026",
+   "how": "Private message (shared post)",
+   "extra": "checked Nov. 17 and Dec. 29, 2026",
+   "area": "Outside",
+   "r": "partly",
+   "cats": [
+    "surveillance"
+   ],
+   "claim": "San Diego police shot a 19-year-old after a license plate reader wrongly flagged the car as stolen.",
+   "badge": "Partly verified",
+   "points": [
+    "<b>Confirmed it was filed:</b> a legal claim in August 2026 and then a lawsuit in November (<a href=\"https://timesofsandiego.com/crime/2026/11/23/man-shot-san-diego-police-officer-files-lawsuit/\">Times of San Diego</a>). The car's owner says it was not stolen.",
+    "<b>Where the alert came from:</b> a police spokesperson told the paper the stolen-car listing came from the FBI's national crime database.",
+    "<b>Not decided:</b> these are allegations. The court hasn't ruled."
+   ],
+   "came": "Checked; result in the tips log"
+  },
+  {
+   "id": "reagan-billboard-money",
+   "date": "Nov. 12, 2026",
+   "how": "Private message (documents)",
+   "extra": "checked Nov. 17, 2026",
+   "area": "State",
+   "r": "partly",
+   "cats": [
+    "money",
+    "elections"
+   ],
+   "claim": "A billboard company, Reagan Outdoor Advertising, put $269,681 into 2026 Utah politics.",
+   "badge": "Partly verified",
+   "points": [
+    "<b>Confirmed:</b> the tip's two tables matched the state's campaign finance site: $175,956 in gifts and $93,725.73 in payments.",
+    "<b>Corrected:</b> those are two different things. The gifts went from Reagan to campaigns. The payments went from campaigns to Reagan, almost all for advertising. They should not be added together.",
+    "<b>Added:</b> we found six more gifts under other spellings or filed later, for a total of $183,276."
+   ],
+   "link": "https://weber-county-hive.github.io/-weber-county-hive-ledger/marketing-in-utah-politics.html",
+   "linkText": "Read the case file →",
+   "came": "Case file built (The Ledger, Case 18)"
+  },
   {
    "id": "ivory-overland-school-trust",
    "date": "Nov. 13, 2026",
@@ -293,6 +582,134 @@ window.HIVE_TIP_LIST={
    "link": "https://weber-county-hive.github.io/Transparency/utah-amendments-2026.html#voters-vs-changes",
    "linkText": "See what voters passed vs. what changed →",
    "came": "Answered in the Amendments A and B case file"
+  },
+  {
+   "id": "fargo-face-match",
+   "date": "Oct. 7, 2026",
+   "how": "Private message (shared post)",
+   "extra": "checked Oct. 7 and Dec. 30, 2026, against news reports",
+   "area": "Outside",
+   "r": "partly",
+   "cats": [
+    "surveillance"
+   ],
+   "claim": "A Tennessee woman spent almost six months in jail after a face-matching program linked her to a North Dakota bank fraud case.",
+   "badge": "Partly verified",
+   "points": [
+    "<b>Confirmed it was filed:</b> a federal lawsuit in September 2026 against Fargo and a detective, seeking $10 million (<a href=\"https://mprnews.org/story/2026/09/16/angela-lipps-sues-fargo-over-ai-aided-arrest\">MPR News</a>). It says she had never been to North Dakota.",
+    "<b>From the police:</b> Fargo's chief said in March that the department made \"investigative errors\" (<a href=\"https://www.hawaiinewsnow.com/2026/09/17/woman-sues-city-detective-10-million-over-wrongful-arrest-tied-facial-recognition-error/\">KVLY</a>).",
+    "<b>Not decided:</b> the lawsuit's claims are allegations. We had no ruling when we checked."
+   ],
+   "came": "Checked; result in the tips log"
+  },
+  {
+   "id": "oshkosh-flock-contract",
+   "date": "Oct. 7, 2026",
+   "how": "Private message (shared post)",
+   "extra": "checked Oct. 7 and Dec. 30, 2026, against news reports",
+   "area": "Outside",
+   "r": "verified",
+   "cats": [
+    "surveillance"
+   ],
+   "claim": "Oshkosh, Wisconsin, canceled its Flock camera contract after the police chief learned the system can make heat maps.",
+   "badge": "Verified",
+   "points": [
+    "<b>Confirmed:</b> the council renewed the contract 5–2 on April 21, 2026, and voted 7–0 the next day to cancel it (<a href=\"https://duke.fm/?p=1306460\">WTAQ and WLUK</a>).",
+    "<b>Why:</b> the company had told the council its system doesn't make heat maps. The chief said his staff found that it does.",
+    "<b>Since then:</b> the police department has looked at other companies' plate readers (<a href=\"https://fox11online.com/news/local/story/oshkosh-looking-into-new-license-plate-reader-cameras-alternative-to-flock-alpr-license-plate-readers-safety-surveillance\">WLUK</a>)."
+   ],
+   "came": "Checked; result in the tips log"
+  },
+  {
+   "id": "flock-city-pd",
+   "date": "Oct. 7, 2026",
+   "how": "Private message (shared post)",
+   "extra": "checked Oct. 7 and Dec. 30, 2026, against news reports",
+   "area": "Outside",
+   "r": "verified",
+   "cats": [
+    "surveillance"
+   ],
+   "claim": "Flock set up a made-up police department and used it to search real cameras.",
+   "badge": "Verified",
+   "points": [
+    "<b>Confirmed:</b> audit logs show accounts named \"Flock City PD\" searched live cameras in Dunwoody, Georgia, and Bryan, Texas (<a href=\"https://404media.co/flock-city-pd-the-fake-flock-owned-police-department-that-searched-real-cameras-for-real-people\">404 Media, Sept. 17, 2026</a>).",
+    "<b>What the company says:</b> it was a name for demonstrations and testing, and some searches were run to show that the system would block them."
+   ],
+   "came": "Checked; result in the tips log"
+  },
+  {
+   "id": "dc-police-union-flock",
+   "date": "Oct. 7, 2026",
+   "how": "Private message (shared post)",
+   "extra": "checked Oct. 7 and Dec. 30, 2026, against news reports",
+   "area": "Outside",
+   "r": "verified",
+   "cats": [
+    "surveillance"
+   ],
+   "claim": "The police union in Washington, D.C., objected after the department used Flock data to look into its own officers.",
+   "badge": "Verified",
+   "points": [
+    "<b>Confirmed:</b> the union filed misconduct complaints and a grievance. The dispute was headed to arbitration, which is not a lawsuit (<a href=\"https://wjla.com/newsletter-daily/dc-police-union\">WJLA</a>).",
+    "<b>What the department says:</b> the plate reader search was appropriate and was part of an internal misconduct investigation."
+   ],
+   "came": "Checked; result in the tips log"
+  },
+  {
+   "id": "flock-protest-webinar",
+   "date": "Oct. 7, 2026",
+   "how": "Private message (shared post)",
+   "extra": "checked Oct. 7 and Dec. 30, 2026, against news reports",
+   "area": "Outside",
+   "r": "partly",
+   "cats": [
+    "surveillance"
+   ],
+   "claim": "A leaked video shows Flock teaching police how to watch a No Kings protest.",
+   "badge": "Partly verified",
+   "points": [
+    "<b>Confirmed:</b> a Flock webinar for police used a No Kings protest as an example, with a map of Denver on the screen (<a href=\"https://404media.co/flock-taught-cops-how-to-surveil-no-kings-protesters\">404 Media, September 2026</a>).",
+    "<b>Not confirmed:</b> that it was leaked. The report describes it as one of the company's own webinars from last year."
+   ],
+   "came": "Checked; result in the tips log"
+  },
+  {
+   "id": "flock-camera-files",
+   "date": "Oct. 7, 2026",
+   "how": "Private message (shared post)",
+   "extra": "checked Oct. 7 and Dec. 30, 2026, against news reports",
+   "area": "Outside",
+   "r": "verified",
+   "cats": [
+    "surveillance"
+   ],
+   "claim": "Hackers took down one Flock camera and found it had made 1.6 million pictures in 21 days.",
+   "badge": "Verified",
+   "points": [
+    "<b>Confirmed:</b> reporters from WIRED and 404 Media went through the files. The camera made about 1.6 million pictures of about 50,200 vehicles (<a href=\"https://katu.com/news/nation-world/hackers-breach-flock-camera-data-share-findings-with-media-surveillance-system-vehicle\">KATU</a>).",
+    "<b>What the company says:</b> taking a camera is illegal, and it didn't have enough detail to judge the claims."
+   ],
+   "came": "Checked; result in the tips log"
+  },
+  {
+   "id": "columbus-flock-hearing",
+   "date": "Oct. 7, 2026",
+   "how": "Private message (shared post)",
+   "extra": "checked Oct. 7 and Dec. 30, 2026, against news reports",
+   "area": "Outside",
+   "r": "verified",
+   "cats": [
+    "surveillance"
+   ],
+   "claim": "Columbus, Ohio, held a public hearing on whether to keep its Flock cameras.",
+   "badge": "Verified",
+   "points": [
+    "<b>Confirmed:</b> the city council held the hearing Aug. 10, 2026 (<a href=\"https://www.nbc4i.com/news/local-news/columbus/central-ohio-cities-debate-flock-camera-usage/amp/\">WCMH</a>). It came after a police audit found more than 15,000 searches that may have been about immigration.",
+    "<b>Both sides spoke:</b> the police chief gave examples of cases the cameras helped solve. Protesters asked the city to end the contract."
+   ],
+   "came": "Checked; result in the tips log"
   },
   {
    "id": "how-many-tax-increases",

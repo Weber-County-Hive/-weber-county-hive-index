@@ -338,32 +338,19 @@
           </filter>
         </defs>
         <polygon points="50,3 93,26 93,74 50,97 7,74 7,26"
-          fill="url(#hexFill)" stroke="#1a1508" stroke-width="2" filter="url(#hexShadow)"/>
-        <polygon points="50,14 84,32.5 84,67.5 50,86 16,67.5 16,32.5"
-          fill="none" stroke="#1a1508" stroke-width="1" stroke-opacity="0.35"/>
+          fill="#FAF7EF" stroke="url(#hexFill)" stroke-width="5" filter="url(#hexShadow)"/>
+        <polygon points="50,7.5 89,28.6 89,71.4 50,92.5 11,71.4 11,28.6"
+          fill="none" stroke="#14213D" stroke-width="1.2"/>
         <!-- bee -->
-        <g id="logoBee" transform="translate(50,55)">
-          <!-- wings -->
-          <ellipse cx="-13" cy="-14" rx="11" ry="16" fill="rgba(250,247,239,0.65)" stroke="#1a1508" stroke-width="1.2" transform="rotate(-18 -13 -14)"/>
-          <ellipse cx="13" cy="-14" rx="11" ry="16" fill="rgba(250,247,239,0.65)" stroke="#1a1508" stroke-width="1.2" transform="rotate(18 13 -14)"/>
-          <!-- body -->
+        <g id="logoBee" transform="translate(8.9,17.9) scale(.1484)" role="img" aria-label="Honeybee">
           <defs>
-            <clipPath id="beeBody"><ellipse cx="0" cy="4" rx="14" ry="17"/></clipPath>
+            <clipPath id="beeWL"><polygon points="0,80 60,76 150,102 229,146 231,170 205,196 165,222 60,222 0,150"/></clipPath>
+            <clipPath id="beeWR"><polygon points="554,80 494,76 404,102 325,146 323,170 349,196 389,222 494,222 554,150"/></clipPath>
+            <clipPath id="beeBD"><path clip-rule="evenodd" d="M0,0H554V432H0Z M0,80L60,76L150,102L229,146L231,170L205,196L165,222L60,222L0,150Z M554,80L494,76L404,102L325,146L323,170L349,196L389,222L494,222L554,150Z"/></clipPath>
           </defs>
-          <ellipse cx="0" cy="4" rx="14" ry="17" fill="#f2c94c" stroke="#1a1508" stroke-width="2"/>
-          <g clip-path="url(#beeBody)">
-            <rect x="-16" y="-6" width="32" height="4.2" fill="#1a1508"/>
-            <rect x="-16" y="3" width="32" height="4.2" fill="#1a1508"/>
-            <rect x="-16" y="12" width="32" height="4.2" fill="#1a1508"/>
-          </g>
-          <ellipse cx="0" cy="4" rx="14" ry="17" fill="none" stroke="#1a1508" stroke-width="2"/>
-          <!-- head -->
-          <circle cx="0" cy="-16" r="7.5" fill="#1a1508"/>
-          <!-- antennae -->
-          <path d="M-4,-22 C-7,-28 -9,-30 -8,-33" stroke="#1a1508" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-          <path d="M4,-22 C7,-28 9,-30 8,-33" stroke="#1a1508" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-          <circle cx="-8" cy="-33" r="1.8" fill="#1a1508"/>
-          <circle cx="8" cy="-33" r="1.8" fill="#1a1508"/>
+          <g class="wing-l"><g clip-path="url(#beeWL)"><image href="hive-bee-real.png" width="554" height="432"/></g></g>
+          <g class="wing-r"><g clip-path="url(#beeWR)"><image href="hive-bee-real.png" width="554" height="432"/></g></g>
+          <g clip-path="url(#beeBD)"><image href="hive-bee-real.png" width="554" height="432"/></g>
         </g>
       </svg>
     </div>
@@ -373,7 +360,7 @@
     </h1>
     <p class="hive-sub">Every investigation, docket, and interactive built by The Weber County Hive — one place to find any of it.</p>
     <p class="hive-sub" style="font-weight:700;margin-top:6px">The people's publication. We investigate what's best for the public as a whole, not any party or special interest.</p>
-    <div class="hl-dates">Posted Aug. 25, 2026 · Updated Dec. 20, 2026 · Call number HL 000.00</div>
+    <div class="hl-dates">Posted Aug. 25, 2026 · Updated Dec. 30, 2026 · Call number HL 000.00</div>
   </div>
 <div class="hl-ww"><div class="hl-where"><div class="hl-where-h"><div class="hl-lbl">WHERE</div><div class="pl">Utah — statewide, with Weber County at home</div></div><div class="hl-who"><div class="hl-who-h">WHO</div><ul><li><b>The Weber County Hive</b> — Weber County government, elections, money and development</li><li><b>Utah Hive Politics</b> — the statewide work: the Legislature, state boards and other counties</li><li><b>Every Hive project</b> — shelved below by subject; each card opens that project's own index</li><li><b>Readers</b> — <a href="tips.html">tips and comments we checked</a>; tipster names are never published</li><li><b>Our standards</b> — <a href="ethics.html">our code of ethics</a>: public records first, public corrections, and no money for coverage</li></ul></div></div></div>
 
@@ -441,6 +428,8 @@
         <a href="https://weber-county-hive.github.io/Bill-Tracker/bill-watch.html" style="display:flex;gap:12px;align-items:flex-start;min-height:80px;padding:15px 13px;background:#F5F1E6;color:#14213D;border-radius:8px;text-decoration:none;border:1px solid #D9C9A3" aria-label="Open 2027 Bill Watch"><span aria-hidden="true" style="font:26px/1 'Source Serif 4',serif;color:#A9822F;min-width:26px;text-align:center">§</span><span style="display:block"><strong style="display:block;font:700 15px/1.25 'Inter',Arial,sans-serif;color:#14213D">2027 Bill Watch ↗</strong><span style="display:block;margin-top:5px;font:14px/1.35 'Source Serif 4',Georgia,serif;color:#38465C">The bills we watch: numbers, hearings and votes, checked every hour.</span></span></a>
         <a href="https://webercountyhive-coder.github.io/Utah-Data-Center-Watch/related.html" style="display:flex;gap:12px;align-items:flex-start;min-height:80px;padding:15px 13px;background:#F5F1E6;color:#14213D;border-radius:8px;text-decoration:none;border:1px solid #D9C9A3" aria-label="Open Connected Investigations"><span aria-hidden="true" style="font:26px/1 'Source Serif 4',serif;color:#A9822F;min-width:26px;text-align:center">⟷</span><span style="display:block"><strong style="display:block;font:700 15px/1.25 'Inter',Arial,sans-serif;color:#14213D">Connected Investigations ↗</strong><span style="display:block;margin-top:5px;font:14px/1.35 'Source Serif 4',Georgia,serif;color:#38465C">Follow relationships between reports and source records.</span></span></a>
         <a href="https://webercountyhive-coder.github.io/Utah-Data-Center-Watch/requests.html" style="display:flex;gap:12px;align-items:flex-start;min-height:80px;padding:15px 13px;background:#F5F1E6;color:#14213D;border-radius:8px;text-decoration:none;border:1px solid #D9C9A3" aria-label="Open Records & Requests"><span aria-hidden="true" style="font:26px/1 'Source Serif 4',serif;color:#A9822F;min-width:26px;text-align:center">☷</span><span style="display:block"><strong style="display:block;font:700 15px/1.25 'Inter',Arial,sans-serif;color:#14213D">Records & Requests ↗</strong><span style="display:block;margin-top:5px;font:14px/1.35 'Source Serif 4',Georgia,serif;color:#38465C">Explore source records and public-record request resources.</span></span></a>
+        <a href="https://weber-county-hive.github.io/Transparency/records-we-asked-for.html" style="display:flex;gap:12px;align-items:flex-start;min-height:80px;padding:15px 13px;background:#F5F1E6;color:#14213D;border-radius:8px;text-decoration:none;border:1px solid #D9C9A3" aria-label="Open Records We Asked For"><span aria-hidden="true" style="font:26px/1 'Source Serif 4',serif;color:#A9822F;min-width:26px;text-align:center">›</span><span style="display:block"><strong style="display:block;font:700 15px/1.25 'Inter',Arial,sans-serif;color:#14213D">Records We Asked For ↗</strong><span style="display:block;margin-top:5px;font:14px/1.35 'Source Serif 4',Georgia,serif;color:#38465C">Who we asked, what we asked for, and what came back.</span></span></a>
+        <a href="https://weber-county-hive.github.io/Transparency/you-commented-we-checked.html" style="display:flex;gap:12px;align-items:flex-start;min-height:80px;padding:15px 13px;background:#F5F1E6;color:#14213D;border-radius:8px;text-decoration:none;border:1px solid #D9C9A3" aria-label="Open You Commented. We Checked."><span aria-hidden="true" style="font:26px/1 'Source Serif 4',serif;color:#A9822F;min-width:26px;text-align:center">›</span><span style="display:block"><strong style="display:block;font:700 15px/1.25 'Inter',Arial,sans-serif;color:#14213D">You Commented. We Checked. ↗</strong><span style="display:block;margin-top:5px;font:14px/1.35 'Source Serif 4',Georgia,serif;color:#38465C">Questions from your comments, answered from the records.</span></span></a>
         <a href="https://weber-county-hive.github.io/developments/" style="display:flex;gap:12px;align-items:flex-start;min-height:80px;padding:15px 13px;background:#F5F1E6;color:#14213D;border-radius:8px;text-decoration:none;border:1px solid #D9C9A3" aria-label="Open Weber Developments Map"><span aria-hidden="true" style="font:26px/1 'Source Serif 4',serif;color:#A9822F;min-width:26px;text-align:center">◇</span><span style="display:block"><strong style="display:block;font:700 15px/1.25 'Inter',Arial,sans-serif;color:#14213D">Weber Developments Map ↗</strong><span style="display:block;margin-top:5px;font:14px/1.35 'Source Serif 4',Georgia,serif;color:#38465C">Explore land developments and financing-district research.</span></span></a>
         <a href="https://weber-county-hive.github.io/Drawn-From-the-Record/" style="display:flex;gap:12px;align-items:flex-start;min-height:80px;padding:15px 13px;background:#F5F1E6;color:#14213D;border-radius:8px;text-decoration:none;border:1px solid #D9C9A3" aria-label="Open Hive Comics &amp; Illustrated Stories"><span aria-hidden="true" style="font:26px/1 'Source Serif 4',serif;color:#A9822F;min-width:26px;text-align:center">✎</span><span style="display:block"><strong style="display:block;font:700 15px/1.25 'Inter',Arial,sans-serif;color:#14213D">Hive Comics &amp; Illustrated Stories ↗</strong><span style="display:block;margin-top:5px;font:14px/1.35 'Source Serif 4',Georgia,serif;color:#38465C">Explore Drawn From the Record and other illustrated explainers.</span></span></a>
         <a href="https://weber-county-hive.github.io/sunday_buzz/" style="display:flex;gap:12px;align-items:flex-start;min-height:80px;padding:15px 13px;background:#F5F1E6;color:#14213D;border-radius:8px;text-decoration:none;border:1px solid #D9C9A3" aria-label="Open The Sunday Buzz"><span aria-hidden="true" style="font:26px/1 'Source Serif 4',serif;color:#A9822F;min-width:26px;text-align:center">✳</span><span style="display:block"><strong style="display:block;font:700 15px/1.25 'Inter',Arial,sans-serif;color:#14213D">The Sunday Buzz ↗</strong><span style="display:block;margin-top:5px;font:14px/1.35 'Source Serif 4',Georgia,serif;color:#38465C">Browse the Hive&#x27;s recurring roundup and related stories.</span></span></a>
@@ -485,7 +474,7 @@
 <div class="hl-shelfwrap"><div class="in"><div id="hive-shelf"></div></div></div>
 <div class="hb-foot"><img src="hive-bee-mark.png" alt=""><span class="hb-name">Weber County Hive</span><span class="hb-sub">Utah Hive Politics</span><span class="hb-tag">Local roots &middot; Statewide reporting &middot; Public records &middot; You decide</span><p class="hb-line">The Weber County Hive and Utah Hive Politics: the people's publication. We investigate what's best for the public as a whole, not for any party or special interest group. We report public records. You decide.</p><p class="hb-follow"><b>Follow the Hive:</b> <a href="https://webercountyhive.substack.com/subscribe">Subscribe free on Substack</a> · <a href="https://www.youtube.com/@uthive">YouTube @uthive</a> · <a href="https://www.instagram.com/uthivepolitics/">Instagram @uthivepolitics</a> · <a href="https://www.facebook.com/1143312335530461">Facebook: Weber County Hive</a> · <a href="https://www.tiktok.com/@uthivepolitics">TikTok @uthivepolitics</a> · <a href="https://bsky.app/profile/webercountyhive.bsky.social">Bluesky</a></p><p class="hb-tips"><a class="hb-btn" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">Send a tip</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html">Tips we checked</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">See a mistake? Tell us</a></p><p class="hb-small">We never name tipsters. When we correct a page, the fix and its date are shown on the page.</p><p class="hb-small"><a href="index.html" style="color:#d4af37">Hive library</a> · <a href="ethics.html" style="color:#d4af37">Code of ethics</a> · <a href="https://webercountyhive.substack.com/" style="color:#d4af37">Read on Substack</a></p></div>
 
-<script src="weber-hive-master-data.js?v=18"></script>
+<script src="weber-hive-master-data.js?v=19"></script>
 <script>
 const SHELVES = [
   { key:"money",       title:"Money & Elections",          note:"CAMPAIGNS, PACS, DONORS, BALLOT FIGHTS" },
@@ -652,21 +641,21 @@ window.addEventListener('load', callHit);
   try{ if(sessionStorage.getItem('hiveBeeFlown')) return; sessionStorage.setItem('hiveBeeFlown','1'); }catch(e){}
   var FLY_MS=12000, LAND_MS=1600;
   var flyer=document.createElementNS('http://www.w3.org/2000/svg','svg');
-  flyer.setAttribute('viewBox','-30 -40 60 64'); flyer.setAttribute('aria-hidden','true');
-  flyer.style.cssText='position:absolute;left:0;top:0;width:46px;height:49px;z-index:20;pointer-events:auto;cursor:pointer;will-change:transform;filter:drop-shadow(0 3px 3px rgba(0,0,0,.35))';
+  flyer.setAttribute('viewBox','-14 -14 582 460'); flyer.setAttribute('aria-hidden','true');
+  flyer.style.cssText='position:absolute;left:0;top:0;width:76px;height:60px;z-index:20;pointer-events:auto;cursor:pointer;will-change:transform;filter:drop-shadow(0 3px 3px rgba(0,0,0,.35))';
   var bee=logoBee.cloneNode(true); bee.removeAttribute('id'); bee.setAttribute('transform','');
-  var cp=bee.querySelector('clipPath'); if(cp){cp.id='beeBodyFly'; bee.querySelector('g[clip-path]').setAttribute('clip-path','url(#beeBodyFly)');}
-  var wings=[].slice.call(bee.querySelectorAll('ellipse')).slice(0,2);
+  ['beeWL','beeWR','beeBD'].forEach(function(n){ bee.querySelector('#'+n).id=n+'Fly'; bee.querySelector('g[clip-path="url(#'+n+')"]').setAttribute('clip-path','url(#'+n+'Fly)'); });
+  var wings=[bee.querySelector('.wing-l'),bee.querySelector('.wing-r')];
   flyer.appendChild(bee);
   if(getComputedStyle(hero).position==='static') hero.style.position='relative';
   hero.appendChild(flyer);
   logoBee.style.transition='opacity .35s'; logoBee.style.opacity='0';
   function home(){ var hr=hero.getBoundingClientRect(), mr=mark.getBoundingClientRect(); var sc=mr.width/100;
-    return {x:mr.left-hr.left+50*sc-23, y:mr.top-hr.top+55*sc-30, s:sc*46/46*1.0}; }
+    return {x:mr.left-hr.left+50*sc-38, y:mr.top-hr.top+50*sc-30, s:sc}; }
   var t0=null, done=false, early=false, landStart=null, from=null;
-  function wander(t){ var hr=hero.getBoundingClientRect(); var w=hr.width-46, h=Math.max(120,hr.height-60);
+  function wander(t){ var hr=hero.getBoundingClientRect(); var w=hr.width-76, h=Math.max(120,hr.height-60);
     var a=t/1000; return {x:w*(0.5+0.42*Math.sin(a*0.9)*Math.cos(a*0.37)), y:h*(0.45+0.35*Math.sin(a*1.3+1)*Math.cos(a*0.5)) + 6*Math.sin(a*9)}; }
-  function flap(t){ var k=Math.sin(t/32); wings[0]&&wings[0].setAttribute('transform','rotate('+(-18-28*k)+' -13 -14)'); wings[1]&&wings[1].setAttribute('transform','rotate('+(18+28*k)+' 13 -14)'); }
+  function flap(t){ var k=Math.sin(t/32); wings[0]&&wings[0].setAttribute('transform','rotate('+(9*k)+' 228 160)'); wings[1]&&wings[1].setAttribute('transform','rotate('+(-9*k)+' 326 160)'); }
   var last=null;
   function frame(ts){ if(t0===null) t0=ts; var t=ts-t0; var p;
     if(!early && t<FLY_MS){ p=wander(t); }
@@ -684,7 +673,7 @@ window.addEventListener('load', callHit);
 })();
 </script>
 
-<script src="tips-data.js"></script>
+<script src="tips-data.js?v=2"></script>
 <script src="tips-map.js"></script>
 <script>try{renderHiveTipsMap(document.getElementById("tips-map-root"));}catch(e){}</script>
 <script src="hive-shelves.js?v=1"></script>
@@ -702,7 +691,7 @@ window.addEventListener('load', callHit);
   function load(cb){
     if(typeof ENC_NAMES!=='undefined'){cb();return;}
     if(loading)return; loading=true;
-    var s=document.createElement('script'); s.src='encyclopedia-names.js?v=14'; s.onload=function(){cb();}; document.body.appendChild(s);
+    var s=document.createElement('script'); s.src='encyclopedia-names.js?v=15'; s.onload=function(){cb();}; document.body.appendChild(s);
   }
   function draw(){
     var q=input.value.trim().toLowerCase();

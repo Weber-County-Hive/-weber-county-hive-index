@@ -2218,4 +2218,5 @@ var ENC_NAMES = [{"i":"alan-arnold","n":"Alan Arnold","a":"","t":"person","c":"E
 {"i":"mcarthur-homes","n":"McArthur Homes, Inc.","a":"","t":"org","c":"EN 200.584","w":"Developer listed on the Stagecoach Estates phase 1 plat.","p":[916]},
 {"i":"cmt-engineering","n":"CMT Engineering (CMT Technical Services)","a":"CMT","t":"org","c":"EN 200.585","w":"Wrote the 2018 soil report used for Stagecoach Estates and the 2025 study cited for Martini Legacy.","p":[916]},
 {"i":"agec-engineers","n":"Applied Geotechnical Engineering Consultants (AGEC)","a":"AGEC","t":"org","c":"EN 200.586","w":"Wrote the 2016 soil report used for Winston Park.","p":[916]},
-{"i":"taylor-west-weber-water","n":"Taylor West Weber Water Improvement District","a":"TWWWID","t":"org","c":"EN 200.587","w":"Supplies drinking water in Taylor, West Weber and nearby areas from three wells plus Weber Basin…","p":[916]}];
+{"i":"taylor-west-weber-water","n":"Taylor West Weber Water Improvement District","a":"TWWWID","t":"org","c":"EN 200.587","w":"Supplies drinking water in Taylor, West Weber and nearby areas from three wells plus Weber Basin…","p":[916]},
+{"i":"westbridge-meadows","n":"Westbridge Meadows","a":"Westbridge Meadows LLC","t":"org","c":"EN 200.588","w":"Housing development in West Weber.","p":[27]}];

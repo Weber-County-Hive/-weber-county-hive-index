@@ -8,6 +8,8 @@
 // Nothing else on the page needs to change.
 
 const LATEST = [
+  { title:"You Commented. We Checked.: Questions From Your Comments, Answered From the Records (TR 100.37)", project:"Transparency", date:"Dec 29, 2026", url:"https://weber-county-hive.github.io/Transparency/you-commented-we-checked.html", tags:["comments","questions","fact check"] },
+  { title:"Records We Asked For: Every Request, What We Asked, and What Came Back (TR 100.36)", project:"Transparency", date:"Dec 29, 2026", url:"https://weber-county-hive.github.io/Transparency/records-we-asked-for.html", tags:["GRAMA","records requests","public records"] },
   { title:"Today at the Hive: Every Hive Story by Year and Topic", project:"The Hive Article Library", date:"Dec 29, 2026", url:"https://weber-county-hive.github.io/Hive-Article-Library/", tags:["articles","stories","Substack","topics","2026","2027"] },
   { title:"Powder Mountain's Rewritten Agreement: What It Keeps, Drops and Costs — the 2015 Deal vs. the 2026 Rewrite, the Money, and Summit Pass Road (TR 100.25)", project:"Transparency", date:"Dec 6, 2026", url:"https://weber-county-hive.github.io/Transparency/powder-mountain-rewritten-agreement.html", tags:["Powder Mountain","Development agreement","Summit Pass Road","Huntsville"] },
   { title:"Westbridge Meadows: About 417 More Acres Up for a Hearing — the McFarland and Price Rezones, Who Pays, and How the Dates Moved (TR 100.27)", project:"Transparency", date:"Dec 6, 2026", url:"https://weber-county-hive.github.io/Transparency/westbridge-meadows.html", tags:["Westbridge Meadows","West Weber","Rezone","Impact fees"] },
