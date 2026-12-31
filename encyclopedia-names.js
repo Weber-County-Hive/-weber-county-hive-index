@@ -1,5 +1,5 @@
 // ===== HIVE ENCYCLOPEDIA — NAME LIST FOR THE MASTER INDEX SEARCH =====
-// Made from encyclopedia-data.js (updated Dec. 29, 2026). Remake this file whenever the Encyclopedia is updated.
+// Made from encyclopedia-data.js (updated Dec. 31, 2026). Remake this file whenever the Encyclopedia is updated.
 // ENC_PAGES: every Hive page an Encyclopedia entry appears on. ENC_NAMES: one line per person or organization; p = the pages it appears on.
 var ENC_PAGES = [["Unelected Power: Laura Warburton","https://weber-county-hive.github.io/Unelected-Power/laura-warburton.html"],
 ["Follow the Deed: The Trustee Signed His Own Deal","https://weber-county-hive.github.io/followthedeed/weber-hive-nordic-village-froerer.html"],
@@ -917,7 +917,8 @@ var ENC_PAGES = [["Unelected Power: Laura Warburton","https://weber-county-hive.
 ["Transparency: Records We Asked For","https://weber-county-hive.github.io/Transparency/records-we-asked-for.html"],
 ["Transparency: Westbridge Meadows, in plain words","https://weber-county-hive.github.io/Transparency/westbridge-meadows-plain.html"],
 ["The Ledger: Four Firms, Many Governments","https://weber-county-hive.github.io/-weber-county-hive-ledger/consultants-hooper-crossing.html"],
-["Developments: Who Checks the Ground Under West Weber's New Homes?","https://weber-county-hive.github.io/developments/west-weber-ground.html"]];
+["Developments: Who Checks the Ground Under West Weber's New Homes?","https://weber-county-hive.github.io/developments/west-weber-ground.html"],
+["Transparency: Pleasant View railroad crossing land","https://weber-county-hive.github.io/Transparency/pleasant-view-railroad-crossing-land.html"]];
 var ENC_NAMES = [{"i":"alan-arnold","n":"Alan Arnold","a":"","t":"person","c":"EN 100.695","w":"Riverdale City Council member. On Dec. 15, 2026 voted yes on the fire agreements and no on the letter…","p":[780]},
 {"i":"bart-stevens","n":"Bart Stevens","a":"","t":"person","c":"EN 100.696","w":"Riverdale City Council member. Voted yes on the fire agreements and the tax letter, Dec. 15, 2026.","p":[780]},
 {"i":"anne-hansen","n":"Anne Hansen","a":"","t":"person","c":"EN 100.697","w":"Riverdale City Council member. Voted yes on the fire agreements and the tax letter, Dec. 15, 2026.","p":[780]},
@@ -1618,7 +1619,7 @@ var ENC_NAMES = [{"i":"alan-arnold","n":"Alan Arnold","a":"","t":"person","c":"E
 {"i":"uhrec","n":"Utah House Republican Election Committee","a":"","t":"org","c":"EN 200.19","w":"House Republicans' campaign PAC. Officers: Speaker Mike Schultz, Majority Leader Casey Snider, Majority…","p":[117,136,163,100,198,120,61,245,123,175,203,113,544,12,346,541,174,284,11]},
 {"i":"lincoln-hill","n":"Lincoln Hill Partners PAC","a":"","t":"org","c":"EN 200.20","w":"Gives to all three leadership PACs: the Speaker's PAC, the Adams Leadership PAC and the House Republican…","p":[202,119,207,205,203,65,154,204,174,190,250,338,200,79,52,210,179,8,173,35,405,244,417,180,121,152,146,12,129,117,147,164,66,175,710,711]},
 {"i":"mida","n":"MIDA (Military Installation Development Authority)","a":"","t":"org","c":"EN 200.21","w":"State development authority (Falcon Hill, Deer Valley East Village, Stratos and other project areas).…","p":[28,15,69,30,31,33,143,193,186,103,213,29,151,212,25,93,7,154,534,187,189,9,97,256,374,604,131,433,138,49,10,263,119,477,203,202,712,713,296,297,462,714,245,127,715,194,56,266,526,716,98,94,0,347,376,302,360,361,206,26,150,137,188,100,192,158,605,717,432,295,718,551,43,217,32,301,44,161,84,719,35,562,331,720,721,279,244,214,216,85,707,722,723,16,724,725,565,726,205,426,639,128,638,346,230,210,232,338,727,728,359,258,197,379,729,322,730,731,732,733,734,735,736,737,738,915]},
-{"i":"pleasant-view-council","n":"Pleasant View City Council","a":"","t":"org","c":"EN 200.22","w":"In 2026: Mayor Steve Gibson (Kerry Gibson's cousin, Jon Beesley's brother-in-law), Ann Arrington (Bryan…","p":[5,6,69,442,644,707,708]},
+{"i":"pleasant-view-council","n":"Pleasant View City Council","a":"","t":"org","c":"EN 200.22","w":"In 2026: Mayor Steve Gibson (Kerry Gibson's cousin, Jon Beesley's brother-in-law), Ann Arrington (Bryan…","p":[5,6,69,442,644,707,708,917]},
 {"i":"adams-company","n":"The Adams Company (Kaysville)","a":"","t":"org","c":"EN 200.23","w":"Real estate, construction and development firm. Partners: founder David E. Adams (Stuart Adams's father),…","p":[26]},
 {"i":"irish-elk-llc","n":"Irish Elk LLC","a":"","t":"org","c":"EN 200.24","w":"Company paid by NUPAC; our research database ties it to Kyle Palmer.","p":[61,177,123,121,175,145,137,178,176,78,136,12,179,142,119,120,190,181,157,182]},
 {"i":"doers-network","n":"Doers Network","a":"","t":"org","c":"EN 200.25","w":"Political network that endorses candidates it calls \"Doers\" (38 endorsed in 2026). Three legal entities…","p":[139,140,141,390,128,163,117,250,79,153,89,284,214,147,226,309,175,663,244,181,494,276,411,420,386,476,169,291]},
@@ -2219,4 +2220,10 @@ var ENC_NAMES = [{"i":"alan-arnold","n":"Alan Arnold","a":"","t":"person","c":"E
 {"i":"cmt-engineering","n":"CMT Engineering (CMT Technical Services)","a":"CMT","t":"org","c":"EN 200.585","w":"Wrote the 2018 soil report used for Stagecoach Estates and the 2025 study cited for Martini Legacy.","p":[916]},
 {"i":"agec-engineers","n":"Applied Geotechnical Engineering Consultants (AGEC)","a":"AGEC","t":"org","c":"EN 200.586","w":"Wrote the 2016 soil report used for Winston Park.","p":[916]},
 {"i":"taylor-west-weber-water","n":"Taylor West Weber Water Improvement District","a":"TWWWID","t":"org","c":"EN 200.587","w":"Supplies drinking water in Taylor, West Weber and nearby areas from three wells plus Weber Basin…","p":[916]},
-{"i":"westbridge-meadows","n":"Westbridge Meadows","a":"Westbridge Meadows LLC","t":"org","c":"EN 200.588","w":"Housing development in West Weber.","p":[27]}];
+{"i":"westbridge-meadows","n":"Westbridge Meadows","a":"Westbridge Meadows LLC","t":"org","c":"EN 200.588","w":"Housing development in West Weber.","p":[27]},
+{"i":"pleasant-view-townhomes-llc","n":"Pleasant View Townhomes LLC","a":"","t":"org","c":"EN 200.589","w":"Owner of the 6.42 acres by a deed recorded Oct. 31, 2024.","p":[917]},
+{"i":"pronaia-victory-ranch-llc","n":"Pronaia Victory Ranch LLC","a":"","t":"org","c":"EN 200.590","w":"Got one third of the land by quitclaim deed Nov. 25, 2026.","p":[917]},
+{"i":"triad-development","n":"Triad Development","a":"","t":"org","c":"EN 200.591","w":"Offered Pleasant View the Feb. 28, 2026 land trade.","p":[917]},
+{"i":"wacog","n":"Weber Area Council of Governments (WACOG)","a":"WACOG","t":"org","c":"EN 200.592","w":"The group of local governments that ranks county road money.","p":[917]},
+{"i":"planning-outpost-llc","n":"Planning Outpost, LLC","a":"","t":"org","c":"EN 200.593","w":"Planning consultant hired by Davis County.","p":[]},
+{"i":"jeff-oyler","n":"Jeff Oyler","a":"","t":"person","c":"EN 100.720","w":"Planning Manager, Davis County Community and Economic Development.","p":[]}];
