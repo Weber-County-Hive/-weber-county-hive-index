@@ -21,3 +21,5 @@
     else{var s=document.createElement('script');s.src=BASE+'story-media.js?v=2';s.onload=box;document.body.appendChild(s);}
   }
 })();
+// the line back to the exact tip on Tips We Checked, on any page a tip links to (Dec. 31, 2026)
+(function () { if (window.__hiveTipLoad || !document.head) return; window.__hiveTipLoad = true; var s = document.createElement('script'); s.src = 'https://weber-county-hive.github.io/-weber-county-hive-index/tip-line.js'; document.head.appendChild(s); })();

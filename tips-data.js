@@ -68,6 +68,7 @@ window.HIVE_TIP_LIST={
   },
   {
    "id": "hooper-crossing-who-pays",
+   "start": true,
    "date": "Dec. 22, 2026",
    "how": "Private message",
    "extra": "checked Dec. 22–24, 2026",
@@ -87,6 +88,28 @@ window.HIVE_TIP_LIST={
    "link": "https://weber-county-hive.github.io/developments/hooper-crossing.html",
    "linkText": "Read the case file →",
    "came": "Case file built (Hooper Crossing), Dec. 24, 2026"
+  },
+  {
+   "id": "wolf-creek-sewer-line",
+   "date": "Dec. 21, 2026",
+   "how": "Public comment",
+   "extra": "checked Dec. 21 and Dec. 31, 2026",
+   "area": "Weber",
+   "r": "partly",
+   "cats": [
+    "land"
+   ],
+   "claim": "The Wolf Creek water district got federal relief money for a sewer line to Eden businesses still on septic, and the line was never built.",
+   "badge": "Partly verified",
+   "points": [
+    "<b>Confirmed:</b> on Nov. 28, 2023, the county commission approved a <a href=\"https://www.webercountyutah.gov/commission/documents/uploads/Wolf%20Creek%20Snowcrest%20SLFRF.pdf\">$2,102,000 agreement</a> for the line, from Snowcrest Jr. High to the Maverik 4-way stop and the New Eden area.",
+    "<b>Confirmed:</b> on June 13, 2024, the district board voted 5–0 to sign papers ending that grant (<a href=\"https://www.utah.gov/pmn/sitemap/notice/925041.html\">district minutes</a>).",
+    "<b>Corrected:</b> the $4,324,646 the district was paid came from other agreements. It was listed for a well ($750,000) and a reuse pond ($3,574,646), not the sewer line.",
+    "<b>Not settled:</b> the tip also said the district's demands on landowners are unlawful. We found no court ruling on that."
+   ],
+   "link": "https://weber-county-hive.github.io/Transparency/who-got-the-arpa-money.html#wolfcreek",
+   "linkText": "Read the Wolf Creek section →",
+   "came": "Section added to the pandemic relief money case file"
   },
   {
    "id": "gibson-ave-appraisal",
@@ -109,6 +132,28 @@ window.HIVE_TIP_LIST={
    "link": "https://weber-county-hive.github.io/Ogden-City/gibson-ave-lync.html",
    "linkText": "Read the case file →",
    "came": "Added to the 1781 Gibson Ave. case file"
+  },
+  {
+   "id": "sb34-police-technology",
+   "date": "Dec. 18, 2026",
+   "how": "Private message",
+   "extra": "checked Dec. 18–31, 2026",
+   "area": "State",
+   "r": "partly",
+   "cats": [
+    "surveillance"
+   ],
+   "claim": "People should know about S.B. 34, a 2027 bill on license plate readers. Its sponsor works in real estate and has ties to the Realtors' lobbyist.",
+   "badge": "Partly verified",
+   "points": [
+    "<b>Confirmed:</b> <a href=\"https://le.utah.gov/Session/2027/bills/introduced/SB0034.pdf\">the bill</a> would set rules for police tools, including plate readers: a check for misuse at least every three months, a policy posted online, and no selling the data. Agencies would have to follow it starting July 1, 2027.",
+    "<b>Confirmed:</b> the primary sponsor, Sen. Calvin Musselman, works in real estate and is a past president of the Northern Wasatch and Utah Realtors associations (<a href=\"https://senate.utah.gov/wp-content/uploads/MUSSECR_bio.pdf\">Senate biography</a>). Mike Ostermiller has led the first group and is a registered lobbyist for the second (<a href=\"https://weber-county-hive.github.io/Unelected-Power/mike-ostermiller.html\">our case file</a>).",
+    "<b>Not shown:</b> any link between those ties and this bill. Its text doesn't mention real estate.",
+    "<b>Where it stands:</b> a legislative committee recommended it 11–0, with 3 absent. It has not become law."
+   ],
+   "link": "https://weber-county-hive.github.io/Surveillance/weber-hive-plate-data-grama.html",
+   "linkText": "See where plate data goes →",
+   "came": "Covered in Where the Plate Data Goes"
   },
   {
    "id": "powder-mountain-one-road",
@@ -174,6 +219,7 @@ window.HIVE_TIP_LIST={
   },
   {
    "id": "nuclear-risk-waste-cost",
+   "start": true,
    "date": "Dec. 14, 2026",
    "how": "Private message (document)",
    "extra": "checked Dec. 2026",
@@ -235,6 +281,7 @@ window.HIVE_TIP_LIST={
   },
   {
    "id": "harrisville-bond-petition",
+   "start": true,
    "date": "Nov. 17, 2026",
    "how": "Public Facebook comment",
    "extra": "checked Nov. 18, 2026",
@@ -276,6 +323,7 @@ window.HIVE_TIP_LIST={
   },
   {
    "id": "reagan-billboard-money",
+   "start": true,
    "date": "Nov. 12, 2026",
    "how": "Private message (documents)",
    "extra": "checked Nov. 17, 2026",
@@ -298,6 +346,7 @@ window.HIVE_TIP_LIST={
   },
   {
    "id": "ivory-overland-school-trust",
+   "start": true,
    "date": "Nov. 13, 2026",
    "how": "Email",
    "extra": "checked Nov. 16–19, 2026",
@@ -864,6 +913,7 @@ window.HIVE_TIP_LIST={
   },
   {
    "id": "edcutah-master-plan",
+   "start": true,
    "date": "Oct. 7, 2026",
    "how": "Private message",
    "extra": "",
