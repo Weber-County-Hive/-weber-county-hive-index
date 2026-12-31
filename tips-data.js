@@ -5,7 +5,7 @@
 // r = verified | partly | notfound | checking.  cats = elections money taxtools datacenters land boards surveillance.
 // link is optional; with no link, the map points to this tip's spot in the log.
 window.HIVE_TIP_LIST={
- "updated": "Dec. 30, 2026",
+ "updated": "Dec. 31, 2026",
  "tips": [
   {
    "id": "school-tax-growth-chart",
@@ -501,7 +501,7 @@ window.HIVE_TIP_LIST={
     "Republicans voted against B too: 2 senators and 4 representatives (Ballotpedia).",
     "The 2018 school-tax initiative was funded by Utah business leaders (disclosures.utah.gov)."
    ],
-   "link": "https://weber-county-hive.github.io/Transparency/utah-amendments-2026.html#comments",
+   "link": "https://weber-county-hive.github.io/Transparency/utah-amendments-2026-part-3.html#comments",
    "linkText": "See the full answer →",
    "came": "Answered in the Amendments A and B case file"
   },
@@ -521,7 +521,7 @@ window.HIVE_TIP_LIST={
     "Arizona (2022) and Florida (2006) both use 60% voter thresholds.",
     "Salt Lake County is about 34.5% of Utah; a county signature rule was struck down in 2002."
    ],
-   "link": "https://weber-county-hive.github.io/Transparency/utah-amendments-2026.html#comments",
+   "link": "https://weber-county-hive.github.io/Transparency/utah-amendments-2026-part-3.html#comments",
    "linkText": "See the full answer →",
    "came": "Answered in the Amendments A and B case file"
   },
@@ -540,7 +540,7 @@ window.HIVE_TIP_LIST={
    "points": [
     "Right (Art. VI, Sec. 22). Statewide initiatives only run in even-year November elections, and the governor can't veto them."
    ],
-   "link": "https://weber-county-hive.github.io/Transparency/utah-amendments-2026.html#comments",
+   "link": "https://weber-county-hive.github.io/Transparency/utah-amendments-2026-part-3.html#comments",
    "linkText": "See the full answer →",
    "came": "Answered in the Amendments A and B case file"
   },
@@ -560,7 +560,7 @@ window.HIVE_TIP_LIST={
     "S.B. 134 (Jan. 2026) confirmed, with objections from the chief justice and the State Bar.",
     "The rule is 26 of 29 Senate districts, not counties."
    ],
-   "link": "https://weber-county-hive.github.io/Transparency/utah-amendments-2026.html#comments",
+   "link": "https://weber-county-hive.github.io/Transparency/utah-amendments-2026-part-3.html#comments",
    "linkText": "See the full answer →",
    "came": "Answered in the Amendments A and B case file"
   },
@@ -579,7 +579,7 @@ window.HIVE_TIP_LIST={
    "points": [
     "Prop 2: no tax; medical cannabis is tax-exempt. Prop 3: 0.15% sales tax, kept in full when coverage was cut."
    ],
-   "link": "https://weber-county-hive.github.io/Transparency/utah-amendments-2026.html#voters-vs-changes",
+   "link": "https://weber-county-hive.github.io/Transparency/utah-amendments-2026-part-2.html#voters-vs-changes",
    "linkText": "See what voters passed vs. what changed →",
    "came": "Answered in the Amendments A and B case file"
   },
@@ -600,6 +600,8 @@ window.HIVE_TIP_LIST={
     "<b>From the police:</b> Fargo's chief said in March that the department made \"investigative errors\" (<a href=\"https://www.hawaiinewsnow.com/2026/09/17/woman-sues-city-detective-10-million-over-wrongful-arrest-tied-facial-recognition-error/\">KVLY</a>).",
     "<b>Not decided:</b> the lawsuit's claims are allegations. We had no ruling when we checked."
    ],
+   "link": "https://weber-county-hive.github.io/Surveillance/weber-hive-facial-recognition-dillon.html",
+   "linkText": "See other face-match cases →",
    "came": "Checked; result in the tips log"
   },
   {
@@ -619,6 +621,8 @@ window.HIVE_TIP_LIST={
     "<b>Why:</b> the company had told the council its system doesn't make heat maps. The chief said his staff found that it does.",
     "<b>Since then:</b> the police department has looked at other companies' plate readers (<a href=\"https://fox11online.com/news/local/story/oshkosh-looking-into-new-license-plate-reader-cameras-alternative-to-flock-alpr-license-plate-readers-safety-surveillance\">WLUK</a>)."
    ],
+   "link": "https://weber-county-hive.github.io/Surveillance/weber-hive-questions-residents-ask.html",
+   "linkText": "See what residents asked in other cities →",
    "came": "Checked; result in the tips log"
   },
   {
@@ -637,6 +641,8 @@ window.HIVE_TIP_LIST={
     "<b>Confirmed:</b> audit logs show accounts named \"Flock City PD\" searched live cameras in Dunwoody, Georgia, and Bryan, Texas (<a href=\"https://404media.co/flock-city-pd-the-fake-flock-owned-police-department-that-searched-real-cameras-for-real-people\">404 Media, Sept. 17, 2026</a>).",
     "<b>What the company says:</b> it was a name for demonstrations and testing, and some searches were run to show that the system would block them."
    ],
+   "link": "https://weber-county-hive.github.io/Surveillance/weber-hive-what-changed.html",
+   "linkText": "See the timeline of what changed →",
    "came": "Checked; result in the tips log"
   },
   {
@@ -691,6 +697,8 @@ window.HIVE_TIP_LIST={
     "<b>Confirmed:</b> reporters from WIRED and 404 Media went through the files. The camera made about 1.6 million pictures of about 50,200 vehicles (<a href=\"https://katu.com/news/nation-world/hackers-breach-flock-camera-data-share-findings-with-media-surveillance-system-vehicle\">KATU</a>).",
     "<b>What the company says:</b> taking a camera is illegal, and it didn't have enough detail to judge the claims."
    ],
+   "link": "https://weber-county-hive.github.io/Surveillance/weber-hive-what-changed.html",
+   "linkText": "See the timeline of what changed →",
    "came": "Checked; result in the tips log"
   },
   {
@@ -709,6 +717,8 @@ window.HIVE_TIP_LIST={
     "<b>Confirmed:</b> the city council held the hearing Aug. 10, 2026 (<a href=\"https://www.nbc4i.com/news/local-news/columbus/central-ohio-cities-debate-flock-camera-usage/amp/\">WCMH</a>). It came after a police audit found more than 15,000 searches that may have been about immigration.",
     "<b>Both sides spoke:</b> the police chief gave examples of cases the cameras helped solve. Protesters asked the city to end the contract."
    ],
+   "link": "https://weber-county-hive.github.io/Surveillance/weber-hive-questions-residents-ask.html",
+   "linkText": "See what residents asked in other cities →",
    "came": "Checked; result in the tips log"
   },
   {
@@ -727,7 +737,7 @@ window.HIVE_TIP_LIST={
     "No official total exists. From le.utah.gov: 7 bills raised a rate or created a tax, and 2 created new taxing powers (2015–2026).",
     "The same Legislature cut the income tax each year from 2022 to 2026."
    ],
-   "link": "https://weber-county-hive.github.io/Transparency/utah-amendments-2026.html#comments",
+   "link": "https://weber-county-hive.github.io/Transparency/utah-amendments-2026-part-3.html#comments",
    "linkText": "See the full answer →",
    "came": "Answered in the Amendments A and B case file"
   },
@@ -747,7 +757,7 @@ window.HIVE_TIP_LIST={
     "Most recent: Prop 3 (2018), 0.15% sales tax, about 53%. It would have failed under 60%.",
     "No citizen initiative has qualified for the statewide ballot since 2018 (Ballotpedia)."
    ],
-   "link": "https://weber-county-hive.github.io/Transparency/utah-amendments-2026.html#comments",
+   "link": "https://weber-county-hive.github.io/Transparency/utah-amendments-2026-part-3.html#comments",
    "linkText": "See the full answer →",
    "came": "Answered in the Amendments A and B case file"
   },
@@ -767,7 +777,7 @@ window.HIVE_TIP_LIST={
     "Amendments pass with a simple majority of voters (Utah Const. Art. XXIII, Sec. 1).",
     "Repealing B would need two-thirds of the Legislature first; citizens can't put amendments on the ballot."
    ],
-   "link": "https://weber-county-hive.github.io/Transparency/utah-amendments-2026.html#comments",
+   "link": "https://weber-county-hive.github.io/Transparency/utah-amendments-2026-part-3.html#comments",
    "linkText": "See the full answer →",
    "came": "Answered in the Amendments A and B case file"
   },
@@ -787,7 +797,7 @@ window.HIVE_TIP_LIST={
     "B's 60% rule applies to a tax increase in an initiative whoever pays it, businesses included.",
     "Legislators pass taxes by a majority of members elected (Art. VI, Sec. 22); no 60% rule for them is on the ballot."
    ],
-   "link": "https://weber-county-hive.github.io/Transparency/utah-amendments-2026.html#comments",
+   "link": "https://weber-county-hive.github.io/Transparency/utah-amendments-2026-part-3.html#comments",
    "linkText": "See the full answer →",
    "came": "Answered in the Amendments A and B case file"
   },
@@ -807,7 +817,7 @@ window.HIVE_TIP_LIST={
     "<b>Right:</b> lawmakers raise taxes by a majority either way, and an initiative that only cuts a tax would still need a simple majority under Amendment B.",
     "<b>Correction:</b> a veto override takes two-thirds, not 60%. The 2019 food tax was stopped by a referendum, which B doesn't change."
    ],
-   "link": "https://weber-county-hive.github.io/Transparency/utah-amendments-2026.html#terms",
+   "link": "https://weber-county-hive.github.io/Transparency/utah-amendments-2026-part-4.html#terms",
    "linkText": "See \"initiative vs. referendum\" →",
    "came": "Answered in the Amendments A and B case file"
   },
@@ -827,7 +837,7 @@ window.HIVE_TIP_LIST={
     "<b>Right:</b> \"tax change\" was too broad, since plain tax cuts still need a simple majority. The graphic now says \"tax increase, as S.J.R. 2 defines it.\"",
     "<b>Partly right:</b> the Utah Supreme Court (July 11, 2024) said the Legislature can still amend a government-reform initiative if the change doesn't impair the reform, and a change that impairs it must be narrowly tailored to a compelling government interest. The ruling doesn't limit amending other initiatives. Our NO column now names that limit."
    ],
-   "link": "https://weber-county-hive.github.io/Transparency/utah-amendments-2026.html#yesno",
+   "link": "https://weber-county-hive.github.io/Transparency/utah-amendments-2026-part-2.html#yesno",
    "linkText": "See the corrected YES / NO →",
    "came": "We corrected our graphic"
   },
@@ -848,7 +858,7 @@ window.HIVE_TIP_LIST={
     "<b>Checked:</b> Axios (Oct. 7, 2026) and the PAC's Statement of Organization on disclosures.utah.gov.",
     "<b>Result:</b> Taxpayer Shield PAC (created Dec. 1, 2025) lists Sen. Lincoln Fillmore, S.J.R. 2's primary sponsor, as Chairman. Axios names it as backing Amendment B. Its first report shows no Amendment B spending yet."
    ],
-   "link": "https://weber-county-hive.github.io/Transparency/utah-amendments-2026.html#people",
+   "link": "https://weber-county-hive.github.io/Transparency/utah-amendments-2026-part-4.html#people",
    "linkText": "See it on the amendments page →",
    "came": "Added to the Amendments A and B case file"
   },
@@ -890,7 +900,7 @@ window.HIVE_TIP_LIST={
     "<b>Confirmed:</b> Prop 2 replaced by H.B. 3001 (Dec. 2018); Prop 3 changed by S.B. 96 (Feb. 2019); Prop 4 replaced by S.B. 200; 2024 Amendment D voided by the Utah Supreme Court.",
     "<b>Not confirmed:</b> the post's mention of a project near Price \"involving hundreds of small nuclear reactors.\""
    ],
-   "link": "https://weber-county-hive.github.io/Transparency/utah-amendments-2026.html#timeline",
+   "link": "https://weber-county-hive.github.io/Transparency/utah-amendments-2026-part-2.html#timeline",
    "linkText": "See the timeline →",
    "came": "Answered in the Amendments A and B case file"
   },
@@ -910,7 +920,7 @@ window.HIVE_TIP_LIST={
    "points": [
     "<b>Result:</b> each comment is shown with initials and marked myth, fact, partly true, or open, with the record named next to it."
    ],
-   "link": "https://weber-county-hive.github.io/Transparency/utah-amendments-2026.html#comments",
+   "link": "https://weber-county-hive.github.io/Transparency/utah-amendments-2026-part-3.html#comments",
    "linkText": "See the comments and responses →",
    "came": "Answered in the Amendments A and B case file"
   },
@@ -931,6 +941,8 @@ window.HIVE_TIP_LIST={
     "<b>Confirmed:</b> Trust Lands posted a 640-acre parcel near Wellington for bids (July 8, 2026) and listed a lease with Valar Atomics on its Aug. 20 agenda. Carbon County's own website says the commission signs NDAs with prospective companies.",
     "<b>Not found in public records:</b> the claims about a named farm family, an eminent domain threat, and an ended grazing lease. They stay out until a record backs them."
    ],
+   "link": "https://webercountyhive-coder.github.io/Nuclear-Energy/carbon-county-lease.html",
+   "linkText": "Read the Carbon County lease case file →",
    "came": "Checked; result in the tips log"
   },
   {
@@ -950,6 +962,8 @@ window.HIVE_TIP_LIST={
     "<b>Checked:</b> Weber County assessor owner searches, state business filings, and UIPA's West Weber project area plan.",
     "<b>Result:</b> the large landholding traced to PCC Land LLC (Gardner and Stephens network), not to the commissioner personally. The plan confirms the Northwestern Band of the Shoshone Nation's history in the area. A claim about burial grounds was not confirmed in any record."
    ],
+   "link": "https://weber-county-hive.github.io/followthedeed/weber-hive-west-weber-network.html",
+   "linkText": "Read who owns the West Weber land →",
    "came": "Checked; result in the tips log"
   },
   {
