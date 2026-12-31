@@ -5378,11 +5378,12 @@ const ENTRIES = [
     {to:"roy-city", rel:"City official", rec:"Roy city records", url:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"}],
   pages:[{t:"Referendum Docket: Roy Prop 10", u:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"}] },
 { id:"matt-andrews", call:"EN 100.454", type:"person", name:"Matt Andrews",
-  who:["Roy city manager."],
+  who:["Roy city manager.","Named Dec. 15, 2026 to the five-person group that picks finalists for the Roy/Weber County Justice Court judge.","2025 pay and benefits: $243,054.09 (wages $159,563.51, benefits $83,490.58), per Transparent Utah."],
   links:[
+    {to:"trent-nelson", rel:"Named to the group that picks finalists for the judge's seat, 4-0 vote", date:"Dec. 15, 2026", rec:"Roy City Council draft minutes, p. 8", url:"https://www.utah.gov/pmn/files/1537901.pdf#page=8"},
     {to:"rf-roy-prop-10", rel:"Roy city manager", date:"2026", rec:"Roy minutes and letters, as read on our page", url:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"},
     {to:"roy-city", rel:"City official", rec:"Roy city records", url:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"}],
-  pages:[{t:"Referendum Docket: Roy Prop 10", u:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"}, {t:"Unelected Power: Falcon Hill and Roy", u:"https://weber-county-hive.github.io/Unelected-Power/falcon-hill-roy.html"}] },
+  pages:[{t:"Candidates 2026: Judge Trent Nelson — 2026 Retention Case File", u:"https://weber-county-hive.github.io/candidates2026/judge-trent-nelson.html"},{t:"Referendum Docket: Roy Prop 10", u:"https://webercountyhive-coder.github.io/referendum/roy-prop-10-tax-referendum.html"}, {t:"Unelected Power: Falcon Hill and Roy", u:"https://weber-county-hive.github.io/Unelected-Power/falcon-hill-roy.html"}] },
 { id:"nancy-inman", call:"EN 100.455", type:"person", name:"Nancy Inman",
   who:["Roy Prop 10: 2026 referendum organizer (KSL and FOX 13)."],
   links:[
@@ -6220,8 +6221,9 @@ const ENTRIES = [
     {to:"rachel-kahler", rel:"Both 2026 Wasatch County Council Seat A candidates", date:"2026", rec:"Candidate filings, as read on our pages", url:"https://weber-county-hive.github.io/Letters-Essays-to-the-Collective/L-2026-002.html"}],
   pages:[{t:"Letter L-2026-002", u:"https://weber-county-hive.github.io/Letters-Essays-to-the-Collective/L-2026-002.html"}, {t:"Candidates 2026: What the Park Email Left Out", u:"https://weber-county-hive.github.io/candidates2026/rachel-kahler-wasatch-seat-a.html"}, {t:"Candidates 2026: Wasatch County Voter Guide 2026", u:"https://weber-county-hive.github.io/candidates2026/wasatch-2026-voter-guide.html"}] },
 { id:"trent-nelson", call:"EN 100.597", type:"person", name:"Judge Trent Nelson",
-  who:["Weber County justice court judge named in 2016 by the Weber County Nominating Commission and certified by the Utah Judicial Council. The only one of 57 judges on 2026 ballots that JPEC found does not meet standards."],
+  who:["Weber County justice court judge named in 2016 by the Weber County Nominating Commission and certified by the Utah Judicial Council. The only one of 57 judges on 2026 ballots that JPEC found does not meet standards.","Nov. 3, 2026: voters did not keep him. 28,779 Yes (44.02%), 36,602 No (55.98%). His seat opens Jan. 4, 2027."],
   links:[
+    {to:"", name:"Weber County voters", rel:"Did not keep him: 55.98% No", date:"Nov. 3, 2026", rec:"Weber County final results", url:"https://electionresults.utah.gov/results/public/weber-county-ut/elections/general11032026"},
     {to:"jpec", rel:"JPEC found he does not meet performance standards (2026)", date:"2026", rec:"JPEC 2026 findings, as read on our page", url:"https://weber-county-hive.github.io/candidates2026/judges-index.html"},
     {to:"utah-judicial-council", rel:"Certified by the council (2016)", date:"2016", rec:"Our judges page", url:"https://weber-county-hive.github.io/candidates2026/how-judges-get-on-your-ballot.html"}],
   pages:[{t:"How judges get on your ballot", u:"https://weber-county-hive.github.io/candidates2026/how-judges-get-on-your-ballot.html"}, {t:"The 57 judges", u:"https://weber-county-hive.github.io/candidates2026/judges-index.html"}, {t:"Candidates 2026: Judge Trent Nelson — 2026 Retention Case File", u:"https://weber-county-hive.github.io/candidates2026/judge-trent-nelson.html"}] },
@@ -14107,10 +14109,13 @@ const ENTRIES = [
     {to:"pleasant-view-townhomes-llc", rel:"Jordan Watson was the applicant for it", date:"April 8, 2025", rec:"City minutes", url:"https://www.pleasantviewut.gov/AgendaCenter/ViewFile/Minutes/_04082025-111"}],
   pages:[{t:"Transparency: Pleasant View railroad crossing land", u:"https://weber-county-hive.github.io/Transparency/pleasant-view-railroad-crossing-land.html"}] },
 { id:"wacog", call:"EN 200.592", type:"org", name:"Weber Area Council of Governments (WACOG)", aka:"WACOG",
-  who:["The group of local governments that ranks county road money. Approved Pleasant View's crossing application Nov. 4, 2024."],
+  who:["The group of local governments that ranks county road money. Approved Pleasant View's crossing application Nov. 4, 2024.","Also fills seats on other boards. The mayors' pick for the Roy judge nominating group was on its Dec. 7, 2026 agenda; we have not found the name. Those minutes are up for approval Jan. 4, 2027."],
   links:[
-    {to:"pleasant-view-council", rel:"Approved the city's crossing application", date:"Nov. 4, 2024", rec:"City and county agreement, p. 1", url:"https://www.webercountyutah.gov/commission/documents/uploads/PV%20Skyline.pdf"}],
-  pages:[{t:"Transparency: Pleasant View railroad crossing land", u:"https://weber-county-hive.github.io/Transparency/pleasant-view-railroad-crossing-land.html"}] },
+    {to:"pleasant-view-council", rel:"Approved the city's crossing application", date:"Nov. 4, 2024", rec:"City and county agreement, p. 1", url:"https://www.webercountyutah.gov/commission/documents/uploads/PV%20Skyline.pdf"},
+    {to:"trent-nelson", rel:"Its agenda listed a pick for the group that chooses finalists for his seat", date:"Dec. 7, 2026", rec:"WACOG agenda, item G.1", url:"https://www.utah.gov/pmn/sitemap/notice/1128669.html"},
+    {to:"weber-commission", rel:"Its pick, Ryan Baker, was appointed to the Weber-Morgan Board of Health by the commission", date:"Jan. 20, 2026", rec:"County commission minutes, Resolution 04-2026", url:"https://webercountyutah.gov/commission/documents/minutes/min_01202026.pdf"}],
+  pages:[{t:"Transparency: Pleasant View railroad crossing land", u:"https://weber-county-hive.github.io/Transparency/pleasant-view-railroad-crossing-land.html"},
+    {t:"Candidates 2026: Judge Trent Nelson — 2026 Retention Case File", u:"https://weber-county-hive.github.io/candidates2026/judge-trent-nelson.html"}] },
 { id:"planning-outpost-llc", call:"EN 200.593", type:"org", name:"Planning Outpost, LLC",
   who:["Planning consultant. Davis County hired it to update the county's General Plan and Resource Management Plan and to revise Titles 14 and 15 of the county code.","Utah company filed April 5, 2021, no. 12246453-0160. Valerie Claussen signed the county contract as president, and Morgan County minutes from Aug. 5, 2025 call her owner."],
   links:[
@@ -14127,7 +14132,24 @@ const ENTRIES = [
     {to:"planning-outpost-llc", rel:"The minutes name him for the county's work on the update", date:"Dec. 16, 2025", rec:"Davis County Commission minutes, item 12", url:"https://www.utah.gov/pmn/files/1372999.pdf"},
     {to:"planning-outpost-llc", rel:"The minutes say Oyler and Valerie Claussen \"have worked together for years\"", date:"Jan. 27, 2026", rec:"Davis County work session minutes", url:"https://www.utah.gov/pmn/files/1390629.pdf"},
     {to:"", name:"Davis County", rel:"2025 wages and benefits, $213,431.75", date:"2025", rec:"Transparent Utah", url:"https://transparent.utah.gov/"}],
-  pages:[] }
+  pages:[] },
+{ id:"matt-wilson-roy", call:"EN 100.721", type:"person", name:"Matt Wilson", aka:"Matthew Wilson",
+  who:["Roy city attorney. One of two people the Roy City Council named on Dec. 15, 2026 to the five-person group that picks finalists for the Roy/Weber County Justice Court judge.","2025 pay and benefits: $204,501.03 (wages $133,547.10, benefits $70,953.93), per Transparent Utah."],
+  links:[
+    {to:"roy-city", rel:"City attorney", date:"2026", rec:"Roy City website", url:"https://www.royutah.gov/departments/legal/city_attorney.php"},
+    {to:"trent-nelson", rel:"Named to the group that picks finalists for the judge's seat, 4-0 vote", date:"Dec. 15, 2026", rec:"Roy City Council draft minutes, p. 8", url:"https://www.utah.gov/pmn/files/1537901.pdf#page=8"},
+    {to:"matt-andrews", rel:"Named to the same group in Resolution 26-36", date:"Dec. 15, 2026", rec:"Roy City Council draft minutes, p. 8", url:"https://www.utah.gov/pmn/files/1537901.pdf#page=8"},
+    {to:"weber-commission", rel:"Told the council he had been the county's pick on earlier judge nominating groups, and that he has not applied for this judge's job", date:"Dec. 15, 2026", rec:"Roy City video, 1:38:05 (read from captions)", url:"https://www.youtube.com/watch?v=cXrC_XUJutw&t=5885s"},
+    {to:"roy-city", rel:"2025 wages and benefits, $204,501.03", date:"2025", rec:"Transparent Utah", url:"https://transparent.utah.gov/employees/employee-search"}],
+  pages:[{t:"Candidates 2026: Judge Trent Nelson — 2026 Retention Case File", u:"https://weber-county-hive.github.io/candidates2026/judge-trent-nelson.html"}] },
+{ id:"rachel-snow", call:"EN 100.722", type:"person", name:"Rachel Snow",
+  who:["Deputy county attorney (criminal), Weber County. The county commission's pick, Dec. 15, 2026, for the five-person group that picks finalists for the Roy/Weber County Justice Court judge.","2025 pay and benefits: $188,791.70 (wages $140,127.20, benefits $48,664.50), per Transparent Utah."],
+  links:[
+    {to:"weber-commission", rel:"Named to the group by Resolution 54-2026, 3-0", date:"Dec. 15, 2026", rec:"Weber County video, 49:05 (read from captions)", url:"https://www.youtube.com/watch?v=-AdGXFvdInY&t=2945s"},
+    {to:"chris-allred", rel:"He recommended her and another prosecutor for the seat", date:"Dec. 14, 2026", rec:"County work session minutes, p. 3", url:"https://www.webercountyutah.gov/commission/documents/work_session/min_pdf/min_12142026.pdf#page=3"},
+    {to:"trent-nelson", rel:"Sits on the group that picks finalists for his seat", date:"Dec. 15, 2026", rec:"Weber County video, 49:05 (read from captions)", url:"https://www.youtube.com/watch?v=-AdGXFvdInY&t=2945s"},
+    {to:"", name:"Weber County", rel:"2025 wages and benefits, $188,791.70", date:"2025", rec:"Transparent Utah", url:"https://transparent.utah.gov/employees/employee-search"}],
+  pages:[{t:"Candidates 2026: Judge Trent Nelson — 2026 Retention Case File", u:"https://weber-county-hive.github.io/candidates2026/judge-trent-nelson.html"}] }
 ];
 
 // Lobbying clients from the state lobbyist register (our Oct. 27, 2026 copy). active = registered then; ended = past registrations (years).

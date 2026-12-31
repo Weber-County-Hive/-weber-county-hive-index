@@ -1401,7 +1401,7 @@ var ENC_NAMES = [{"i":"alan-arnold","n":"Alan Arnold","a":"","t":"person","c":"E
 {"i":"bryon-saxton","n":"Bryon Saxton","a":"","t":"person","c":"EN 100.451","w":"Roy council member; voted no on Resolution 26-24.","p":[7,780]},
 {"i":"ann-jackson","n":"Ann Jackson","a":"","t":"person","c":"EN 100.452","w":"Roy mayor; did not vote; said she never supported the original 55% proposal.","p":[7]},
 {"i":"brittany-fowers","n":"Brittany Fowers","a":"","t":"person","c":"EN 100.453","w":"Roy city recorder; signed the 2025 and Oct. 20, 2026 letters ruling the petitions insufficient.","p":[7]},
-{"i":"matt-andrews","n":"Matt Andrews","a":"","t":"person","c":"EN 100.454","w":"Roy city manager.","p":[7,33]},
+{"i":"matt-andrews","n":"Matt Andrews","a":"","t":"person","c":"EN 100.454","w":"Roy city manager.","p":[7,33,684]},
 {"i":"nancy-inman","n":"Nancy Inman","a":"","t":"person","c":"EN 100.455","w":"Roy Prop 10: 2026 referendum organizer (KSL and FOX 13).","p":[7]},
 {"i":"ty-chaston","n":"Ty Chaston","a":"","t":"person","c":"EN 100.456","w":"Roy Prop 10: 2026 referendum organizer and sponsor (news reports; city's Oct. 20 letter).","p":[7]},
 {"i":"deanne-chaston","n":"Deanne Chaston","a":"","t":"person","c":"EN 100.457","w":"Roy Prop 10: 2026 referendum sponsor (city's Oct. 20 letter).","p":[7]},
@@ -2224,6 +2224,8 @@ var ENC_NAMES = [{"i":"alan-arnold","n":"Alan Arnold","a":"","t":"person","c":"E
 {"i":"pleasant-view-townhomes-llc","n":"Pleasant View Townhomes LLC","a":"","t":"org","c":"EN 200.589","w":"Owner of the 6.42 acres by a deed recorded Oct. 31, 2024.","p":[917]},
 {"i":"pronaia-victory-ranch-llc","n":"Pronaia Victory Ranch LLC","a":"","t":"org","c":"EN 200.590","w":"Got one third of the land by quitclaim deed Nov. 25, 2026.","p":[917]},
 {"i":"triad-development","n":"Triad Development","a":"","t":"org","c":"EN 200.591","w":"Offered Pleasant View the Feb. 28, 2026 land trade.","p":[917]},
-{"i":"wacog","n":"Weber Area Council of Governments (WACOG)","a":"WACOG","t":"org","c":"EN 200.592","w":"The group of local governments that ranks county road money.","p":[917]},
+{"i":"wacog","n":"Weber Area Council of Governments (WACOG)","a":"WACOG","t":"org","c":"EN 200.592","w":"The group of local governments that ranks county road money.","p":[917,684]},
 {"i":"planning-outpost-llc","n":"Planning Outpost, LLC","a":"","t":"org","c":"EN 200.593","w":"Planning consultant hired by Davis County.","p":[]},
-{"i":"jeff-oyler","n":"Jeff Oyler","a":"","t":"person","c":"EN 100.720","w":"Planning Manager, Davis County Community and Economic Development.","p":[]}];
+{"i":"jeff-oyler","n":"Jeff Oyler","a":"","t":"person","c":"EN 100.720","w":"Planning Manager, Davis County Community and Economic Development.","p":[]},
+{"i":"matt-wilson-roy","n":"Matt Wilson","a":"Matthew Wilson","t":"person","c":"EN 100.721","w":"Roy city attorney; on the group that picks finalists for the Roy/Weber judge.","p":[684]},
+{"i":"rachel-snow","n":"Rachel Snow","a":"","t":"person","c":"EN 100.722","w":"Weber County deputy county attorney; the county's pick for the group that chooses Roy/Weber judge finalists.","p":[684]}];
