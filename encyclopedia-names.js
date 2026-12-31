@@ -918,7 +918,8 @@ var ENC_PAGES = [["Unelected Power: Laura Warburton","https://weber-county-hive.
 ["Transparency: Westbridge Meadows, in plain words","https://weber-county-hive.github.io/Transparency/westbridge-meadows-plain.html"],
 ["The Ledger: Four Firms, Many Governments","https://weber-county-hive.github.io/-weber-county-hive-ledger/consultants-hooper-crossing.html"],
 ["Developments: Who Checks the Ground Under West Weber's New Homes?","https://weber-county-hive.github.io/developments/west-weber-ground.html"],
-["Transparency: Pleasant View railroad crossing land","https://weber-county-hive.github.io/Transparency/pleasant-view-railroad-crossing-land.html"]];
+["Transparency: Pleasant View railroad crossing land","https://weber-county-hive.github.io/Transparency/pleasant-view-railroad-crossing-land.html"],
+["Substack: The Day After the Water Lawsuit, the County Voted on The Bridges","https://webercountyhive.substack.com/p/the-day-after-the-water-lawsuit-the"]];
 var ENC_NAMES = [{"i":"alan-arnold","n":"Alan Arnold","a":"","t":"person","c":"EN 100.695","w":"Riverdale City Council member. On Dec. 15, 2026 voted yes on the fire agreements and no on the letter…","p":[780]},
 {"i":"bart-stevens","n":"Bart Stevens","a":"","t":"person","c":"EN 100.696","w":"Riverdale City Council member. Voted yes on the fire agreements and the tax letter, Dec. 15, 2026.","p":[780]},
 {"i":"anne-hansen","n":"Anne Hansen","a":"","t":"person","c":"EN 100.697","w":"Riverdale City Council member. Voted yes on the fire agreements and the tax letter, Dec. 15, 2026.","p":[780]},
@@ -1327,6 +1328,9 @@ var ENC_NAMES = [{"i":"alan-arnold","n":"Alan Arnold","a":"","t":"person","c":"E
 {"i":"powder-haven-real-estate","n":"Powder Haven Real Estate (Powder Brokerage LLC)","a":"","t":"org","c":"EN 200.514","w":"Real estate brokerage selling homes and homesites inside Powder Haven, the private side of Powder…","p":[3,646,2]},
 {"i":"jennifer-mahon","n":"Jennifer Mahon","a":"","t":"person","c":"EN 100.655","w":"Listed as Governing Person, with Brandi Hammon as Manager, on four Powder Mountain companies, all at 3923…","p":[646]},
 {"i":"jennifer-stickler","n":"Jennifer Stickler","a":"","t":"person","c":"EN 100.654","w":"Said in a public comment on the Weber County Hive Facebook page (Dec. 10, 2026): \"I have been the…","p":[3,646,2]},
+{"i":"joe-buchanan","n":"Joe Buchanan","a":"","t":"person","c":"EN 100.723","w":"Miami lawyer. A 2018 Florida report lists him and Atlee Wampler as officers of the same law firm.","p":[918]},
+{"i":"buchanan-family-wcrh","n":"Buchanan Family WCRH, LLC","a":"","t":"org","c":"EN 200.594","w":"Utah limited liability company, entity 10772607-0160, formed Mar. 27, 2018. Governing person:…","p":[918]},
+{"i":"gage-froerer-associates","n":"Gage Froerer & Associates Inc","a":"","t":"org","c":"EN 200.595","w":"Real estate brokerage and property management company. Gage Froerer listed himself as owner and…","p":[85]},
 {"i":"wampler-family-wcrh","n":"Wampler Family WCRH, LLC","a":"","t":"org","c":"EN 200.513","w":"Utah limited liability company, entity 10772609-0160, formed Mar. 27, 2018. Active; last renewed Mar. 31,…","p":[647]},
 {"i":"janet-wampler","n":"Janet Wampler","a":"","t":"person","c":"EN 100.381","w":"Mayor of Ogden Valley City; wrote budget updates in Ogden Valley News.","p":[2,645,15,780]},
 {"i":"corbin-gordon","n":"Corbin Gordon","a":"","t":"person","c":"EN 100.382","w":"Ogden Valley City attorney (Gordon Law Group), handling its Tax Commission appeal pro bono.","p":[645]},
