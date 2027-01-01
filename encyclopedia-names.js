@@ -1,5 +1,5 @@
 // ===== HIVE ENCYCLOPEDIA — NAME LIST FOR THE MASTER INDEX SEARCH =====
-// Made from encyclopedia-data.js (updated Dec. 31, 2026). Remake this file whenever the Encyclopedia is updated.
+// Made from encyclopedia-data.js (updated Jan. 1, 2027). Remake this file whenever the Encyclopedia is updated.
 // ENC_PAGES: every Hive page an Encyclopedia entry appears on. ENC_NAMES: one line per person or organization; p = the pages it appears on.
 var ENC_PAGES = [["Unelected Power: Laura Warburton","https://weber-county-hive.github.io/Unelected-Power/laura-warburton.html"],
 ["Follow the Deed: The Trustee Signed His Own Deal","https://weber-county-hive.github.io/followthedeed/weber-hive-nordic-village-froerer.html"],

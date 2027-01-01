@@ -5,7 +5,7 @@
 // pages: Hive pages where this entry appears.
 // To add someone: copy an entry, give it a new id and the next call number.
 
-const ENC_UPDATED = "Dec. 31, 2026";
+const ENC_UPDATED = "Jan. 1, 2027";
 
 const R = {
   nvLom:    "https://emma.msrb.org/P31542312.pdf",
@@ -173,6 +173,7 @@ const ENTRIES = [
 { id:"atlee-wampler", call:"EN 100.685", type:"person", name:"Atlee Wampler",
   who:["Father of Ogden Valley City Mayor Janet Wampler. Listed as Governing Person of Wampler Family WCRH, LLC, a Utah company formed Mar. 27, 2018. The filings show Cameron Daw as its registered agent first, and John Lewis since May 2021.", "The mayor has said her father and Lewis worked together in the past and no longer do. The state record does not say what the company owns."],
   links:[
+    {"to": "joe-buchanan", "rel": "Officers of the same Miami law firm", "date": "2018", "rec": "Florida corporation annual report filed Mar. 7, 2018", "url": "https://search.sunbiz.org/Inquiry/CorporationSearch/GetDocument?aggregateId=domp-m97128-bc6d2651-b146-49da-b96f-d4f59225156c&formatType=PDF&transactionId=m97128-27cafe90-62d3-421e-8b02-85c91ec09762"},
     {to:"wampler-family-wcrh", rel:"Governing Person", date:"2018\u20132026", rec:"Utah Division of Corporations, entity 10772609-0160", url:R.utBiz},
     {to:"janet-wampler", rel:"Her father", rec:"Our June 7 story", url:"https://webercountyhive.substack.com/p/who-is-building-ogden-valley-city"},
     {to:"john-lewis", rel:"Registered agent of his company", date:"May 2021\u20132026", rec:"Utah Division of Corporations, entity 10772609-0160", url:R.utBiz},
@@ -482,6 +483,8 @@ const ENTRIES = [
 { id:"gage-froerer", call:"EN 100.19", type:"person", name:"Gage Froerer",
   who:["Weber County commissioner (chair in 2026); MIDA board member; Weber Housing Authority trustee.", "Manager of J&G Investment Partnership, one of the two companies that managed Nordic Valley Land Associates. Filed no written disclosure for it from 2018 until Nov. 20, 2022, after a citizen complaint to the State Auditor; filed none before the Nov. 20, 2024 Nordic Village PID vote (Nordic Village case file).", "Debt votes (Dec. 7, 2026 page): as county commissioner, voted yes on PID limits totaling $690 million (Mount Ogden $300M, Nordic Village up to $240M, Promontory $150M); $39.38 million borrowed so far (Nordic Village 2025). On the MIDA board, voted yes on bond and pledge resolutions tied to $528.1 million in bonds issued (2021\u20132025) and to create two districts that later borrowed $210.1 million; excused from the vote tied to the $300 million 2024 bonds."],
   links:[
+    {"to": "gage-froerer-associates", "rel": "Owner and broker, as he listed it", "date": "Jan. 2, 2018", "rec": "Legislative disclosure form", "url": "https://le.utah.gov/house2/cofI/COFIFROERG.pdf"},
+    {"to": "joe-buchanan", "rel": "$5,000 to Froerer's campaign", "date": "Sept. 29, 2021", "rec": "County candidate reports, 2022, p. 41 (listed as \"J. Buchanan,\" Miami)", "url": "https://municipal.utah.gov/weber/2022/Weber%20County%20Candidates%20General%20Election%2022%20Financial%20Disclosures.pdf#page=41"},
     {to:"udot", rel:"Said UDOT's regional office preferred an eastern highway line, not the western one in county plans", date:"Mar. 3, 2026", rec:"Joint county meeting minutes, Mar. 3, 2026", url:"https://www.utah.gov/pmn/files/1413209.pdf"},
     {to:"hooper-city", rel:"Heard its request for an estimated $967,803 in tax growth; no vote", date:"Dec. 21, 2026", rec:"County video", url:"https://www.youtube.com/watch?v=wIQKr3OYsTs"},
     {to:"osprey-ranch-llc", rel:"As chair, voted aye (consent) on the Osprey Ranch, LLC ARPA agreement", date:"Nov. 28, 2023", rec:"Commission minutes, Nov. 28, 2023", url:R.arpa},
@@ -2080,6 +2083,8 @@ const ENTRIES = [
 { id:"john-lewis", call:"EN 100.87", type:"person", name:"John Lewis",
   who:["Ogden Valley developer (Wolf Creek Resort, Eden Crossing, Osprey Ranch, Cobabe Ranch).", "Chaired the county-era Ogden Valley Planning Commission (2020 to mid-2022).", "His partnership with Shane Dunleavy filed a $19.5 million lawsuit in May 2025 against the Wolf Creek Water and Sewer Improvement District."],
   links:[
+    {"to": "buchanan-family-wcrh", "rel": "Registered agent", "date": "Read Dec. 22, 2026", "rec": "Business record, entity 10772607-0160 (OpenCorporates copy of the state record, read Dec. 22, 2026)", "url": "https://opencorporates.com/companies/us_ut/10772607-0160"},
+    {"to": "joe-buchanan", "rel": "Registered agent of Buchanan's Utah company", "date": "Read Dec. 22, 2026", "rec": "Business record, entity 10772607-0160 (OpenCorporates copy of the state record, read Dec. 22, 2026)", "url": "https://opencorporates.com/companies/us_ut/10772607-0160"},
     {to:"wolf-creek-ifd", rel:"Board chair", date:"Elected Jan. 28, 2025", rec:"District minutes, as read on our case page", url:"https://webercountyhive-coder.github.io/GOVERNMENT-IN-COURT/wolf-creek-v-water-district.html"},
     {to:"wolf-creek-resort-holdings", rel:"Development partner in Wolf Creek Resort Holdings", rec:"Hive case files (Unelected Power: Laura Warburton)", url:"https://weber-county-hive.github.io/Unelected-Power/laura-warburton.html"},
     {to:"nordic-village-venture", rel:"Owns 5%", rec:"Limited offering memorandum, Nordic Village PID No. 1, May 29, 2025, p. 81", url:R.nvLom},
@@ -4815,6 +4820,7 @@ const ENTRIES = [
 { id:"gloria-froerer", call:"EN 100.372", type:"person", name:"Gloria Froerer",
   who:["Trustee of the Weber Housing Authority, with her husband, Commissioner Gage Froerer."],
   links:[
+    {"to": "gage-froerer-associates", "rel": "His form lists it as her employer in the year before", "date": "Jan. 2, 2018", "rec": "Spouse section, legislative disclosure form", "url": "https://le.utah.gov/house2/cofI/COFIFROERG.pdf"},
     {to:"weber-housing-authority", rel:"Trustee, Weber Housing Authority", rec:"Housing Authority records", url:"https://weber-county-hive.github.io/Transparency/weber-housing-authority.html"},
     {to:"gage-froerer", rel:"Spouse; both are Housing Authority trustees", rec:"Our Housing Authority case file", url:"https://weber-county-hive.github.io/Transparency/weber-housing-authority.html"}],
   pages:[{t:"Transparency: The Housing Authority", u:"https://weber-county-hive.github.io/Transparency/weber-housing-authority.html"}] },
@@ -4912,6 +4918,7 @@ const ENTRIES = [
 { id:"wampler-family-wcrh", call:"EN 200.513", type:"org", name:"Wampler Family WCRH, LLC",
   who:["Utah limited liability company, entity 10772609-0160, formed Mar. 27, 2018. Active; last renewed Mar. 31, 2026; renew by Mar. 31, 2027.", "Governing Person: Atlee Wampler, Mayor Janet Wampler's father. Registered agent: John Lewis, since May 2021; the filings show Cameron Daw first. Lewis, Wampler, and the company, at 3718 N. Wolf Creek Dr., Eden (updated Sept. 13, 2024).", "The record does not say what WCRH stands for or what the company owns."],
   links:[
+    {"to": "buchanan-family-wcrh", "rel": "Similar name, formed the same day, same registered agent when read", "date": "Mar. 27, 2018", "rec": "Business records for both companies, read Dec. 22, 2026", "url": "https://opencorporates.com/companies/us_ut/10772607-0160"},
     {to:"atlee-wampler", rel:"Governing Person", rec:"Utah Division of Corporations, entity 10772609-0160", url:R.utBiz},
     {to:"john-lewis", rel:"Registered agent", rec:"Utah Division of Corporations, entity 10772609-0160 (read on the rendered page Dec. 7, 2026)", url:"https://businessregistration.utah.gov/EntitySearch/OnlineEntitySearch"},
     {to:"janet-wampler", rel:"Her father, Atlee Wampler, is its Governing Person", rec:"Utah Division of Corporations, entity 10772609-0160 (read on the rendered page Dec. 7, 2026)", url:"https://businessregistration.utah.gov/EntitySearch/OnlineEntitySearch"}],
@@ -6947,6 +6954,7 @@ const ENTRIES = [
 { id:"utah-forward", call:"EN 200.09", type:"org", name:"Utah Forward PAC",
   who:["Lists Laura Warburton (manager), Katrina Gibson (registered agent) and Chris Roybal among its officers."],
   links:[
+    {"to": "joe-buchanan", "rel": "Gave it $5,000", "date": "Apr. 17, 2022", "rec": "State campaign finance filings", "url": "https://disclosures.utah.gov/Search/PublicSearch"},
     {to:"atlee-wampler", rel:"Gave it $5,000", date:"Apr. 17, 2022", rec:"PAC reports, as listed on our Laura Warburton page", url:R.warb},
     {to:"janet-wampler", rel:"Her father, Atlee Wampler, gave $5,000 (Apr. 17, 2022)", date:"Apr. 17, 2022", rec:"Utah Forward PAC reports, as listed on our Laura Warburton page", url:"https://weber-county-hive.github.io/Unelected-Power/laura-warburton.html"},
     {to:"forward-party-utah", rel:"Not the same as the Forward Party", rec:"Our Gibson family page", url:"https://webercountyhive-coder.github.io/-Political-Pedigrees/gibson-family.html"},
@@ -11184,6 +11192,7 @@ const ENTRIES = [
 { id:"weber-housing-authority", call:"EN 200.305", type:"org", name:"Weber Housing Authority",
   who:["Public housing authority. Commissioner Gage Froerer and his wife Gloria both sit as trustees; when the board was expanded in 2019 his colleagues said on the record it was not a conflict. County warrant reports show it paid $2,035 in 2024 to RESCOM INC, a company on his 2025 form (corrected Dec. 28, 2026; an earlier $154,777 figure included a separate company that state records do not list him as managing)."],
   links:[
+    {"to": "gage-froerer-associates", "rel": "Paid it $11,200: $10,000 labeled \"Land\" and $1,200 labeled \"Housing Payments\"", "date": "June 5 and Dec. 18, 2020", "rec": "County warrant reports, warrants 449994 and 455471", "url": "https://www.webercountyutah.gov/user/upload/WC%20Warrant%20Report%202020-06-05.pdf#page=5"},
     {to:"meadowbrook-apartments-lllp", rel:"ARPA money for the 9th and Wall project routed through the Friends of the Weber Housing Authority to Meadowbrook Apartments, LLLP", date:"2023–2024", rec:"Commission minutes, Nov. 21, 2023; warrant reports", url:R.arpa},
     {to:"gage-froerer", rel:"Trustee", date:"2019", rec:"Housing Authority and County Commission records", url:"https://weber-county-hive.github.io/Transparency/weber-housing-authority.html"},
     {to:"gloria-froerer", rel:"Trustee", rec:"Housing Authority records", url:"https://weber-county-hive.github.io/Transparency/weber-housing-authority.html"}],
