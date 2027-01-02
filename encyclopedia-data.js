@@ -8105,7 +8105,7 @@ const ENTRIES = [
     {to:"larry-h-miller-company", rel:"Gail Miller gave $140,500 personally", rec:"State campaign finance (disclosures.utah.gov)", url:R.cmv}],
   pages:[{t:"Transparency: Who Gathers the Signatures", u:"https://weber-county-hive.github.io/Transparency/gathering-signatures.html"}] },
 { id:"h3-pac", call:"EN 200.68", type:"org", name:"H3 PAC (Triple H PAC)",
-  who:["Created July 21, 2023 by Greg and Jeff Hartley as successor to Utahns for Safer Communities; $134,400 in and $122,165 out (2023–2025), to 56+ Republican candidates. Dissolved July 10, 2026; its predecessor's name ran 2026 legislative ads.", "Its predecessor's 2022 reports list $125,000 under the name \"Mike Schultz\" ($25,000 June 2; $100,000 Sept. 26)."],
+  who:["Created July 21, 2023 by Greg and Jeff Hartley as successor to Utahns for Safer Communities; $134,400 in and $122,165 out (2023–2025). Through July 2026 it paid 66 campaign accounts $64,815 and seven parties and PACs $69,485. Dissolved July 10, 2026; its predecessor's name ran 2026 legislative ads.", "Its predecessor's 2022 reports list $125,000 under the name \"Mike Schultz\" ($25,000 June 2; $100,000 Sept. 26)."],
   links:[
     {to:"jefferson-burton", rel:"Gave $750 (2 payments, 2024–2025; filed as \"Jefferson Burton Campaign\")", rec:"The Ledger: The Biggest Donors, So Far", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/biggest-donors-flip.html"},
     {to:"tracy-miller", rel:"Gave $250, per its state reports", rec:"The Ledger: The Biggest Donors, So Far", url:"https://weber-county-hive.github.io/-weber-county-hive-ledger/biggest-donors-flip.html"},
